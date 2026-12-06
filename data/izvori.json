@@ -580,5 +580,35 @@
     "izdavac": "Boom93",
     "url": "https://boom93.rs/article/27731/za-novogodisnje-praznike-znatno-povecan-broj-pokusaja-prevare-sms-porukama-u-ime-poste",
     "objavljeno": null
+  },
+  {
+    "id": "mup-registracije-rts",
+    "izdavac": "RTS",
+    "url": "https://rts.rs/lat/vesti/drustvo/5040394/mup-pao-sistem-za-registraciju-vozila.html",
+    "objavljeno": "2022-12-01"
+  },
+  {
+    "id": "mup-registracije-ozon",
+    "izdavac": "OzonPress",
+    "url": "https://www.ozonpress.net/hronika/pao-sistem-nema-registracije-motornih-vozila/",
+    "objavljeno": null
+  },
+  {
+    "id": "notari-2026-rts",
+    "izdavac": "RTS",
+    "url": "https://rts.rs/vesti/drustvo/5968992/notari-overe-dokumenata-sistem.html",
+    "objavljeno": "2026-06-08"
+  },
+  {
+    "id": "notari-2026-sn",
+    "izdavac": "Srpske novine",
+    "url": "https://srpske.rs/vesti/politika/2026/08/11/pravosudni-sistem-pao-krajem-maja-dijaspora-i-dalje-ne-moze-do",
+    "objavljeno": "2026-08-11"
+  },
+  {
+    "id": "pravosudje-2025-katastar-obnova",
+    "izdavac": "RTS",
+    "url": "https://rts.rs/lat/vesti/drustvo/5773168/katastar-ponovo-radi.html",
+    "objavljeno": null
   }
 ]

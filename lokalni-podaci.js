@@ -215,7 +215,8 @@ globalThis.lokalniPodaci = [
         "pravosudje-2025-1",
         "pravosudje-2025-2",
         "pravosudje-rgz",
-        "pravosudje-euronews"
+        "pravosudje-euronews",
+        "pravosudje-2025-katastar-obnova"
       ],
       "forum": [
         {
@@ -232,7 +233,8 @@ globalThis.lokalniPodaci = [
         "razlog": "Prekid mrežne komunikacije uticao je na rad pravosudnih organa, javnih beležnika i izvršitelja.",
         "izvor": "pravosudje-rgz",
         "utvrdjenaStetaRSD": null
-      }
+      },
+      "trajanje": "RTS je izvestio da je sistem RGZ-a ponovo radio posle skoro dva meseca zastoja."
     },
     {
       "id": "sef-epp-2025",
@@ -1760,6 +1762,65 @@ globalThis.lokalniPodaci = [
         "izvor": "posta-praznici-cert",
         "utvrdjenaStetaRSD": null
       }
+    },
+    {
+      "id": "mup-registracija-2022",
+      "datum": "2022-12-01",
+      "naslov": "Prekid rada sistema za registraciju vozila",
+      "institucija": "Ministarstvo unutrašnjih poslova",
+      "sektor": "Unutrašnji poslovi",
+      "nivo": "Republički",
+      "mesto": "Širi obuhvat",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Prekid usluge",
+      "potvrda": "Medijski izveštaji",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "mup-registracije-rts",
+        "mup-registracije-ozon"
+      ],
+      "uticaj": "Dokumentovana posledica",
+      "sazetak": "RTS je izvestio o padu sistema za registraciju vozila. OzonPress je zabeležio da vlasnici vozila nisu mogli da završe postupak preko agencija ili šaltera policijskih uprava, uključujući izdavanje tablica i nalepnica.",
+      "mera": "Uvesti javno obaveštenje o statusu registracije i definisati kako se po oporavku obrađuju započeti zahtevi.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Dokumentovan prekid",
+        "razlog": "Medijski izveštaji potvrđuju obustavu obrade registracija. Trajanje celog prekida i broj zahteva nisu utvrđeni.",
+        "izvor": "mup-registracije-rts",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "notari-ogranicene-overe-2026",
+      "datum": "2026-05",
+      "naslov": "Ograničene elektronske overe i poslovi kod notara",
+      "institucija": "Ministarstvo pravde i javni beležnici",
+      "sektor": "Pravosuđe",
+      "nivo": "Republički",
+      "mesto": "Širi obuhvat",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Prekid usluge",
+      "potvrda": "Ministarstvo pravde i mediji",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "notari-2026-rts",
+        "notari-2026-sn"
+      ],
+      "uticaj": "Dokumentovana posledica",
+      "sazetak": "Početkom juna RTS je izvestio da građani deset dana ne mogu da overe određene ugovore i druga dokumenta u vezi s nepokretnostima. Ministarstvo pravde potvrdilo je ograničenu funkciju pojedinih servisa. U avgustu su Srpske novine izvestile da su neke funkcije još ograničene i da za deo poslova postoje drugi kanali.",
+      "trajanje": "RTS je 8. juna zabeležio deset dana problema. U avgustu su i dalje prijavljivana ograničenja pojedinih funkcija.",
+      "mera": "Objavljivati stanje svakog servisa i uputstva za poslove koje građani mogu da završe alternativnim putem.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Utvrđena ograničenja usluga",
+        "razlog": "Ministarstvo je potvrdilo ograničenu funkciju servisa, a mediji beleže konkretne poslove koje građani nisu mogli da obave.",
+        "izvor": "notari-2026-rts",
+        "utvrdjenaStetaRSD": null
+      }
     }
   ],
   [
@@ -2343,6 +2404,36 @@ globalThis.lokalniPodaci = [
       "id": "posta-praznici-boom93",
       "izdavac": "Boom93",
       "url": "https://boom93.rs/article/27731/za-novogodisnje-praznike-znatno-povecan-broj-pokusaja-prevare-sms-porukama-u-ime-poste",
+      "objavljeno": null
+    },
+    {
+      "id": "mup-registracije-rts",
+      "izdavac": "RTS",
+      "url": "https://rts.rs/lat/vesti/drustvo/5040394/mup-pao-sistem-za-registraciju-vozila.html",
+      "objavljeno": "2022-12-01"
+    },
+    {
+      "id": "mup-registracije-ozon",
+      "izdavac": "OzonPress",
+      "url": "https://www.ozonpress.net/hronika/pao-sistem-nema-registracije-motornih-vozila/",
+      "objavljeno": null
+    },
+    {
+      "id": "notari-2026-rts",
+      "izdavac": "RTS",
+      "url": "https://rts.rs/vesti/drustvo/5968992/notari-overe-dokumenata-sistem.html",
+      "objavljeno": "2026-06-08"
+    },
+    {
+      "id": "notari-2026-sn",
+      "izdavac": "Srpske novine",
+      "url": "https://srpske.rs/vesti/politika/2026/08/11/pravosudni-sistem-pao-krajem-maja-dijaspora-i-dalje-ne-moze-do",
+      "objavljeno": "2026-08-11"
+    },
+    {
+      "id": "pravosudje-2025-katastar-obnova",
+      "izdavac": "RTS",
+      "url": "https://rts.rs/lat/vesti/drustvo/5773168/katastar-ponovo-radi.html",
       "objavljeno": null
     }
   ],

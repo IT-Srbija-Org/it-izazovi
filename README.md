@@ -19,6 +19,8 @@ Otvori `index.html` direktno sa diska za lokalni pregled. Posle izmene JSON poda
 
 Stranica može da se servira i preko statičkog HTTP hostinga, gde učitava podatke iz direktorijuma `data/`. Putanje su relativne i rade i kada je GitHub Pages projekat u poddirektorijumu domena.
 
+Posle izmena u zbirci, na Windowsu pokreni i `./napravi-sliku-deljenja.ps1` da osvežiš sliku za deljenje sa brojem dosijea po gradovima.
+
 ## Doprinos i licenca
 
 Novi slučajevi i ispravke su dobrodošli. U [GitHub prijavi](https://github.com/IT-Srbija-Org/it-izazovi/issues/new) navedi instituciju, datum, opis, dokumentovane posledice i javne izvore.
