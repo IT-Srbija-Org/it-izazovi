@@ -193,12 +193,12 @@ function start(events, sources) {
       list.append(item);
     }
     body.append(list);
-    body.append(node("h4", "Bezbedan Balkan"));
+    if (event.forum.length) body.append(node("h4", "Bezbedan Balkan"));
     if (!event.forum.length && event.redovi.length) {
       const related = node("a", "Povezana prijava: " + event.redovi.join(", "));
       related.href = "./prijave.html?q=" + encodeURIComponent(event.redovi[0]);
       body.append(related);
-    } else if (!event.forum.length) body.append(node("p", "Odgovarajuća forumska tema nije identifikovana."));
+    }
     for (const topic of event.forum) {
       const a = node("a", "Prijava " + topic.red + " · " + event.poklapanje);
       a.href = topic.url;
