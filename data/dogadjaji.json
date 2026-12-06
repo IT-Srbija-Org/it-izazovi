@@ -1644,5 +1644,61 @@
       "izvor": "smederevo-2023-novosti",
       "utvrdjenaStetaRSD": null
     }
+  },
+  {
+    "id": "cacak-esdnevnik-2026",
+    "datum": "2026-12-01",
+    "naslov": "Neslaganja u elektronskom dnevniku Tehničke škole u Čačku",
+    "institucija": "Tehnička škola u Čačku",
+    "sektor": "Obrazovanje",
+    "nivo": "Lokalni",
+    "mesto": "Čačak",
+    "vrsta": "Problem u radu sistema",
+    "posledica": "Neslaganje evidencije ocena",
+    "potvrda": "Izjava direktora škole u medijima",
+    "poklapanje": "nov",
+    "redovi": [],
+    "forum": [],
+    "izvori": [
+      "cacak-dnevnik-b92"
+    ],
+    "sazetak": "Mediji su zabeležili neslaganja između ocena upisanih u dnevnik i evidencije nastavnika. Direktor je potvrdio da su pokrenuti disciplinski postupci i da su obavešteni nadležni. Uzrok i obim izmena još nisu utvrđeni.",
+    "uticaj": "Dokumentovana posledica",
+    "mera": "Čuvati revizijski trag promena ocena i nastavnicima omogućiti pregled neuobičajenih izmena.",
+    "procena": {
+      "tip": "Integritet podataka",
+      "kriterijum": "Dokumentovano neslaganje evidencija",
+      "razlog": "Škola je pokrenula postupke zbog uočenih nepravilnosti. Veza sa kasnijom nedostupnošću sistema na nivou Srbije nije utvrđena.",
+      "izvor": "cacak-dnevnik-b92",
+      "utvrdjenaStetaRSD": null
+    }
+  },
+  {
+    "id": "iskra-obracun-2024",
+    "datum": "2024-03-07",
+    "naslov": "Problemi sa obračunom zarada u zdravstvu kroz ISKRA",
+    "institucija": "Ministarstvo finansija i zdravstvene ustanove",
+    "sektor": "Javne finansije",
+    "nivo": "Republički",
+    "mesto": "Širi obuhvat",
+    "vrsta": "Problem u radu sistema",
+    "posledica": "Poteškoće pri obračunu zarada",
+    "potvrda": "Dokumentacija sindikata",
+    "poklapanje": "nov",
+    "redovi": [],
+    "forum": [],
+    "izvori": [
+      "iskra-nezavisnost"
+    ],
+    "sazetak": "Sindikat Nezavisnost je na sastanku sa resornim ministarstvima naveo različit obračun zarada između zdravstvenih ustanova, otežan unos i nepregledne platne liste. Dogovoreno je prikupljanje primedbi radi korekcije sistema.",
+    "uticaj": "Dokumentovana posledica",
+    "mera": "Proveravati rezultate obračuna na reprezentativnim platnim listama pre uvođenja izmena i voditi evidenciju prijavljenih odstupanja.",
+    "procena": {
+      "tip": "Rad usluga",
+      "kriterijum": "Dokumentovani problemi pri obračunu",
+      "razlog": "Sindikat je zabeležio konkretne probleme i zaključak sastanka. Ukupna šteta i datum otklanjanja nisu utvrđeni.",
+      "izvor": "iskra-nezavisnost",
+      "utvrdjenaStetaRSD": null
+    }
   }
 ]

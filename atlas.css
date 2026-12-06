@@ -86,7 +86,7 @@ main { padding-block:20px 65px; }
 .section-links a { display:flex; align-items:center; min-height:44px; padding:.3rem .65rem; color:white; text-decoration:none; }
 .section-links a:hover, .section-links a:focus-visible { background:#2a4353; text-decoration:underline; }
 #sections-open[aria-expanded="false"] + .section-links { display:none; }
-@media (min-width: 1024px) {
+@media (min-width: 1080px) {
   .section-navigation { order:0; }
   #sections-open { display:none; }
   #sections-open[aria-expanded] + .section-links { position:static; display:flex; width:auto; padding:0; border:0; box-shadow:none; }
@@ -104,6 +104,26 @@ main { padding-block:20px 65px; }
 .open-topic-entry article + article { border-block-start:1px solid var(--line); }
 .open-topic-entry h3, .open-topic-entry p { margin:.3rem 0; }
 #open-topics-more { margin-top:.85rem; }
+.topic-page {
+  --line:#cdd8ce;
+  box-sizing:border-box;
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:16px/1.55 system-ui,sans-serif;
+}
+.topic-page *, .topic-page *::before, .topic-page *::after { box-sizing:inherit; }
+.topic-page .wrap { width:min(100% - 2rem, 64rem); margin-inline:auto; }
+.topic-page .chart { padding:clamp(1rem,4vw,2rem); background:white; border:1px solid var(--line); }
+.topic-page h2 { margin:0; font-size:clamp(1.6rem,4vw,2.4rem); scroll-margin-top:4rem; }
+.topic-page-nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem 1rem; padding:.7rem max(1rem, calc((100vw - 64rem) / 2)); background:#182d3b; }
+.topic-page-nav a { color:white; padding:.35rem 0; }
+.topic-page label { display:grid; gap:.35rem; font-weight:650; }
+.topic-page input, .topic-page select, .topic-page button { min-height:44px; padding:.45rem .7rem; background:white; color:inherit; font:inherit; border:1px solid var(--line); border-radius:.45rem; }
+.topic-page summary, .topic-page button { cursor:pointer; }
+.topic-page article details summary { padding:.35rem 0; }
+.topic-page a { color:#125e74; }
+.topic-page .topic-page-nav a { color:white; }
 main h2[id] { scroll-margin-top:80px; }
 button,input,select { min-height:44px; }
 #view-menu, #event-picker { padding:0; color:var(--ink); background:var(--paper); border:0; border-radius:16px; width:min(94vw,540px); max-height:90dvh; }

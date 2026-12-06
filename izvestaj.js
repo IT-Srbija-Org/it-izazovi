@@ -8,7 +8,7 @@ const fields = {
   posledica: ["Posledica", "Sve posledice"],
   nivo: ["Nivo ili tip ustanove", "Svi nivoi i tipovi"],
   potvrda: ["Vrsta potvrde", "Sve potvrde"],
-  poklapanje: ["Veza sa Excelom", "Svi događaji"],
+  poklapanje: ["Veza sa forumom", "Svi događaji"],
 };
 
 const get = id => document.getElementById(id);
@@ -40,7 +40,7 @@ sectionsButton.onclick = () => setSectionsOpen(!sectionsOpen());
 sectionsMenu.querySelectorAll("a").forEach(link => {
   link.addEventListener("click", () => {
     setSectionsOpen(false);
-    get(link.hash.slice(1)).focus({ preventScroll: true });
+    if (link.getAttribute("href").startsWith("#")) get(link.hash.slice(1)).focus({ preventScroll: true });
   });
 });
 document.addEventListener("click", event => {
@@ -194,9 +194,9 @@ function start(events, sources) {
     }
     body.append(list);
     body.append(node("h4", "Bezbedan Balkan"));
-    if (!event.forum.length) body.append(node("p", "Odgovarajuća tema nije identifikovana u tabeli."));
+    if (!event.forum.length) body.append(node("p", "Odgovarajuća forumska tema nije identifikovana."));
     for (const topic of event.forum) {
-      const a = node("a", "Tema iz reda " + topic.red + " · " + event.poklapanje);
+      const a = node("a", "Prijava " + topic.red + " · " + event.poklapanje);
       a.href = topic.url;
       body.append(a);
     }
@@ -288,7 +288,8 @@ function start(events, sources) {
       ["Subotica",19.67,46.10,-1], ["Bečej",20.03,45.62,0],
       ["Novi Sad",19.84,45.26,0], ["Stara Pazova",20.16,44.99,2],
       ["Beograd",20.46,44.81,5], ["Smederevo",20.93,44.66,16],
-      ["Niš",21.90,43.32,0], ["Vladičin Han",22.06,42.71,0,-1]
+      ["Čačak",20.35,43.89,0,-1], ["Niš",21.90,43.32,0],
+      ["Vladičin Han",22.06,42.71,0,-1]
     ];
     const projection = d3.geoMercator().fitExtent([[10,8],[197,200]], globalThis.obris);
     const byCity = d3.group(context, e => e.mesto);
@@ -409,108 +410,14 @@ const data = location.protocol === "file:"
   : Promise.all([read("./data/dogadjaji.json"), read("./data/izvori.json")]);
 
 data
-  .then(([events, sources]) => start(events, sources))
+  .then(([events, sources]) => {
+    start(events, sources);
+    const detail = location.hash.startsWith("#dosije-") && get(location.hash.slice(1));
+    if (detail) {
+      detail.open = true;
+      detail.scrollIntoView({ block: "start" });
+    }
+  })
   .catch(() => {
     get("count").textContent = "Podaci nisu učitani. Proveri da li su svi fajlovi izveštaja u istom direktorijumu.";
   });
-
-function showOpenTopics(groups) {
-  const query = get("open-topics-query");
-  const type = get("open-topics-type");
-  const status = get("open-topics-status");
-  const list = get("open-topics-list");
-  const more = get("open-topics-more");
-  const pageSize = 24;
-  const rowCount = groups.reduce((sum, group) => sum + group.redovi.length, 0);
-  const types = new Set(groups.flatMap(group => group.redovi.map(row => row.vrsta)));
-  [...types].sort(compare).forEach(label => type.add(new Option(label, label)));
-
-  function topic(group) {
-    const entry = node("details", undefined, "open-topic-entry");
-    const numbers = group.redovi.map(row => row.red).join(", ");
-    const first = group.redovi[0];
-    entry.append(node("summary", [first.naslov, first.godina, "Excel " + numbers, group.veza].filter(Boolean).join(" · ")));
-    for (const row of group.redovi) {
-      const article = node("article");
-      const heading = node("h3", "Red " + row.red + (group.veza ? " · " + row.naslov : ""));
-      const found = node("p", "Utvrđeno — " + row.nalaz);
-      const missing = node("p", "Nedostaje — " + row.nedostaje);
-      const provenance = node("p", "Izvor prijave — Bezbedan Balkan, red " + row.red +
-        (row.forumOtvoren ? ". Tema je otvorena pri proveri." : ". Tema je bila nedostupna pri proveri."));
-      article.append(heading, found, missing, provenance);
-      if (row.dodatniIzvor) article.append(node("p", "Dodatni izvor — " + row.dodatniIzvor));
-      for (const [label, href] of row.izvori || []) {
-        const link = node("a", label);
-        link.href = href;
-        const paragraph = node("p");
-        paragraph.append(link);
-        article.append(paragraph);
-      }
-      if (row.dosije) {
-        const link = node("a", "Srodni dosije i izvori");
-        link.href = "#dosije-" + row.dosije;
-        link.addEventListener("click", event => {
-          const detail = get("dosije-" + row.dosije);
-          if (detail) detail.open = true;
-          else {
-            event.preventDefault();
-            get("clear").click();
-            const resetDetail = get("dosije-" + row.dosije);
-            if (resetDetail) {
-              resetDetail.open = true;
-              resetDetail.querySelector("summary").focus();
-              resetDetail.scrollIntoView({ block: "start" });
-            }
-          }
-        });
-        const paragraph = node("p");
-        paragraph.append(link);
-        article.append(paragraph);
-      }
-      entry.append(article);
-    }
-    return entry;
-  }
-
-  let matching = [];
-  let shown = 0;
-  function appendPage(moveFocus = false) {
-    const entries = matching.slice(shown, shown + pageSize).map(topic);
-    list.append(...entries);
-    shown += entries.length;
-    more.hidden = shown >= matching.length;
-    if (moveFocus) entries[0]?.querySelector("summary").focus();
-  }
-
-  function update() {
-    const words = normalize(query.value.trim()).split(/\s+/);
-    matching = groups.filter(group => {
-      if (status.value === "grouped" && !group.veza) return false;
-      return group.redovi.some(row => {
-        const context = Boolean(row.izvori?.length || row.dosije || row.dodatniIzvor);
-        if (type.value && row.vrsta !== type.value) return false;
-        if (status.value === "context" && !context || status.value === "unconfirmed" && context) return false;
-        const text = normalize([row.red, row.godina, row.naslov, row.nalaz, row.nedostaje].join(" "));
-        return words.every(word => text.includes(word));
-      });
-    });
-    const matchedRows = matching.reduce((sum, group) => sum + group.redovi.length, 0);
-    get("open-topics-count").textContent = matchedRows + " od " + rowCount + " Excel redova";
-    list.replaceChildren();
-    shown = 0;
-    appendPage();
-  }
-
-  query.addEventListener("input", update);
-  type.addEventListener("change", update);
-  status.addEventListener("change", update);
-  more.addEventListener("click", () => appendPage(true));
-  update();
-}
-
-const openTopics = location.protocol === "file:"
-  ? Promise.resolve(globalThis.lokalniPodaci?.[2])
-  : read("./data/otvorene-teme.json");
-openTopics.then(showOpenTopics).catch(() => {
-  get("open-topics-count").textContent = "Excel teme trenutno nisu dostupne.";
-});

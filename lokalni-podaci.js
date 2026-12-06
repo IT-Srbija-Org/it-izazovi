@@ -1645,6 +1645,62 @@ globalThis.lokalniPodaci = [
         "izvor": "smederevo-2023-novosti",
         "utvrdjenaStetaRSD": null
       }
+    },
+    {
+      "id": "cacak-esdnevnik-2026",
+      "datum": "2026-12-01",
+      "naslov": "Neslaganja u elektronskom dnevniku Tehničke škole u Čačku",
+      "institucija": "Tehnička škola u Čačku",
+      "sektor": "Obrazovanje",
+      "nivo": "Lokalni",
+      "mesto": "Čačak",
+      "vrsta": "Problem u radu sistema",
+      "posledica": "Neslaganje evidencije ocena",
+      "potvrda": "Izjava direktora škole u medijima",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "cacak-dnevnik-b92"
+      ],
+      "sazetak": "Mediji su zabeležili neslaganja između ocena upisanih u dnevnik i evidencije nastavnika. Direktor je potvrdio da su pokrenuti disciplinski postupci i da su obavešteni nadležni. Uzrok i obim izmena još nisu utvrđeni.",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Čuvati revizijski trag promena ocena i nastavnicima omogućiti pregled neuobičajenih izmena.",
+      "procena": {
+        "tip": "Integritet podataka",
+        "kriterijum": "Dokumentovano neslaganje evidencija",
+        "razlog": "Škola je pokrenula postupke zbog uočenih nepravilnosti. Veza sa kasnijom nedostupnošću sistema na nivou Srbije nije utvrđena.",
+        "izvor": "cacak-dnevnik-b92",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "iskra-obracun-2024",
+      "datum": "2024-03-07",
+      "naslov": "Problemi sa obračunom zarada u zdravstvu kroz ISKRA",
+      "institucija": "Ministarstvo finansija i zdravstvene ustanove",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "mesto": "Širi obuhvat",
+      "vrsta": "Problem u radu sistema",
+      "posledica": "Poteškoće pri obračunu zarada",
+      "potvrda": "Dokumentacija sindikata",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "iskra-nezavisnost"
+      ],
+      "sazetak": "Sindikat Nezavisnost je na sastanku sa resornim ministarstvima naveo različit obračun zarada između zdravstvenih ustanova, otežan unos i nepregledne platne liste. Dogovoreno je prikupljanje primedbi radi korekcije sistema.",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Proveravati rezultate obračuna na reprezentativnim platnim listama pre uvođenja izmena i voditi evidenciju prijavljenih odstupanja.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Dokumentovani problemi pri obračunu",
+        "razlog": "Sindikat je zabeležio konkretne probleme i zaključak sastanka. Ukupna šteta i datum otklanjanja nisu utvrđeni.",
+        "izvor": "iskra-nezavisnost",
+        "utvrdjenaStetaRSD": null
+      }
     }
   ],
   [
@@ -2199,6 +2255,18 @@ globalThis.lokalniPodaci = [
       "izdavac": "N1",
       "url": "https://n1info.rs/vesti/inf-grupa-hapsenje-hakeri-krali-podatke-drzavnih-institucija-kompanija-licne-podatke-gradjana/",
       "objavljeno": "2026-08-27"
+    },
+    {
+      "id": "cacak-dnevnik-b92",
+      "izdavac": "B92 / RINA",
+      "url": "https://www.b92.net/lokal/cacak/drustvo/289770/ucenici-tehnicke-skole-u-cacku-hakovali-elektronski-dnevnik-i-menjali-ocene/vest",
+      "objavljeno": "2026-12-01"
+    },
+    {
+      "id": "iskra-nezavisnost",
+      "izdavac": "GS ZSZ Nezavisnost",
+      "url": "https://www.gszsz-nezavisnost.org/novosti/iskra-informcioni-sistem-za-obracun-zarada/",
+      "objavljeno": "2024-03-09"
     }
   ],
   [
@@ -2245,7 +2313,8 @@ globalThis.lokalniPodaci = [
           "forumOtvoren": true,
           "nalaz": "Nacionalni CERT je dokumentovao sličnu kampanju iz novembra 2022.",
           "nedostaje": "Identifikacija stranice iz teme i potvrda da je reč o istoj kampanji.",
-          "dosije": "nbs-dina-2022"
+          "dosije": "nbs-dina-2022",
+          "forumUrl": "https://bezbedanbalkan.net/thread-1005.html"
         }
       ]
     },
@@ -2396,7 +2465,7 @@ globalThis.lokalniPodaci = [
           "red": 2,
           "godina": 2022,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · zdravstvena ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -2461,7 +2530,7 @@ globalThis.lokalniPodaci = [
           "red": 7,
           "godina": 2022,
           "vrsta": "Prevare",
-          "naslov": "Carina phishing nagradna igra",
+          "naslov": "Lažna nagradna igra u ime Carine",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -2500,7 +2569,7 @@ globalThis.lokalniPodaci = [
           "red": 11,
           "godina": 2022,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -2539,7 +2608,7 @@ globalThis.lokalniPodaci = [
           "red": 14,
           "godina": 2022,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Prijava promene sadržaja sajta Doma zdravlja Novi Sad",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -2552,7 +2621,7 @@ globalThis.lokalniPodaci = [
           "red": 15,
           "godina": 2022,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Prijava problema na sajtu Opštine Irig",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -2565,7 +2634,7 @@ globalThis.lokalniPodaci = [
           "red": 16,
           "godina": 2022,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava problema na sajtu Fakulteta političkih nauka",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -2578,7 +2647,7 @@ globalThis.lokalniPodaci = [
           "red": 17,
           "godina": 2022,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Prijava IT ili bezbednosnog problema · javno preduzeće",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -2591,7 +2660,7 @@ globalThis.lokalniPodaci = [
           "red": 18,
           "godina": 2022,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Reklame za satove na sajtu za obnovu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -2604,7 +2673,7 @@ globalThis.lokalniPodaci = [
           "red": 19,
           "godina": 2022,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava problema na sajtu Opštine Požega",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -2682,7 +2751,7 @@ globalThis.lokalniPodaci = [
           "red": 29,
           "godina": 2022,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · javno preduzeće",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -2708,7 +2777,7 @@ globalThis.lokalniPodaci = [
           "red": 31,
           "godina": 2022,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Lažan zahtev za uplatu troškova dostave",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -2721,7 +2790,7 @@ globalThis.lokalniPodaci = [
           "red": 32,
           "godina": 2022,
           "vrsta": "Prevare",
-          "naslov": "Novi Phishing Poste Srbije (Latinica)",
+          "naslov": "Lažne poruke Pošte Srbije na latinici",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -2773,7 +2842,7 @@ globalThis.lokalniPodaci = [
           "red": 36,
           "godina": 2023,
           "vrsta": "Prevare",
-          "naslov": "Pošta phishing via Viber",
+          "naslov": "Lažne poruke u ime Pošte Srbije preko Vibera",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -2786,7 +2855,7 @@ globalThis.lokalniPodaci = [
           "red": 37,
           "godina": 2023,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · javno preduzeće",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -2799,7 +2868,7 @@ globalThis.lokalniPodaci = [
           "red": 38,
           "godina": 2023,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · lokalna samouprava",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -2812,7 +2881,7 @@ globalThis.lokalniPodaci = [
           "red": 39,
           "godina": 2023,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -2903,7 +2972,7 @@ globalThis.lokalniPodaci = [
           "red": 46,
           "godina": 2023,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · javno preduzeće",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -2916,7 +2985,7 @@ globalThis.lokalniPodaci = [
           "red": 47,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · lokalna samouprava",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -2955,7 +3024,7 @@ globalThis.lokalniPodaci = [
           "red": 50,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava problema sa elektronskim dnevnikom",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -2981,7 +3050,7 @@ globalThis.lokalniPodaci = [
           "red": 52,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3059,7 +3128,7 @@ globalThis.lokalniPodaci = [
           "red": 58,
           "godina": 2023,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · javno preduzeće",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -3085,7 +3154,7 @@ globalThis.lokalniPodaci = [
           "red": 60,
           "godina": 2023,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · javno preduzeće",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -3098,7 +3167,7 @@ globalThis.lokalniPodaci = [
           "red": 61,
           "godina": 2023,
           "vrsta": "Prevare",
-          "naslov": "Prijava lažnog predstavljanja ili internet prevare",
+          "naslov": "Lažni sajt koji se predstavlja kao eUprava",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -3111,7 +3180,7 @@ globalThis.lokalniPodaci = [
           "red": 62,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · zdravstvena ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3150,7 +3219,7 @@ globalThis.lokalniPodaci = [
           "red": 65,
           "godina": 2023,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Poruka predstavljena kao pismo gradonačelnika Beograda",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -3163,7 +3232,7 @@ globalThis.lokalniPodaci = [
           "red": 66,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3176,7 +3245,7 @@ globalThis.lokalniPodaci = [
           "red": 68,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · zdravstvena ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3189,7 +3258,7 @@ globalThis.lokalniPodaci = [
           "red": 69,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · javno preduzeće",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3241,7 +3310,7 @@ globalThis.lokalniPodaci = [
           "red": 73,
           "godina": 2023,
           "vrsta": "Prevare",
-          "naslov": "Posta SMS Phishing (svinjetina)",
+          "naslov": "Lažna poruka Pošte Srbije o pošiljci",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -3254,7 +3323,7 @@ globalThis.lokalniPodaci = [
           "red": 74,
           "godina": 2023,
           "vrsta": "Prevare",
-          "naslov": "Pošta e-mail scam: Pošta vas obaveštava da pošiljka još uvek čeka vaša uputstva",
+          "naslov": "Lažan mejl o potvrdi uputstava za pošiljku",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -3267,7 +3336,7 @@ globalThis.lokalniPodaci = [
           "red": 75,
           "godina": 2023,
           "vrsta": "Prevare",
-          "naslov": "Lažne vesti o Siniši Malom i jednokratnoj pomoći",
+          "naslov": "Lažna vest o jednokratnoj novčanoj pomoći",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -3423,7 +3492,7 @@ globalThis.lokalniPodaci = [
           "red": 87,
           "godina": 2023,
           "vrsta": "Prevare",
-          "naslov": "Pošta prevara koja cilja iphone korisnike preko iMessage",
+          "naslov": "Lažne poruke Pošte Srbije preko iMessage-a",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -3553,7 +3622,7 @@ globalThis.lokalniPodaci = [
           "red": 97,
           "godina": 2023,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Prijava IT ili bezbednosnog problema · obrazovna ustanova, Novom Sadu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -3566,7 +3635,7 @@ globalThis.lokalniPodaci = [
           "red": 98,
           "godina": 2023,
           "vrsta": "Prevare",
-          "naslov": "Slučajnost ili nešto više? Pošta scam SMS stiže primaocu dan nakon slanja pošiljke",
+          "naslov": "Lažna poruka o tek poslatoj pošiljci",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -3579,7 +3648,7 @@ globalThis.lokalniPodaci = [
           "red": 99,
           "godina": 2023,
           "vrsta": "Prevare",
-          "naslov": "pošta scam",
+          "naslov": "Lažna stranica za praćenje pošiljke Pošte Srbije",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -3618,7 +3687,7 @@ globalThis.lokalniPodaci = [
           "red": 102,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3631,7 +3700,7 @@ globalThis.lokalniPodaci = [
           "red": 103,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3644,7 +3713,7 @@ globalThis.lokalniPodaci = [
           "red": 104,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · lokalna samouprava",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3735,7 +3804,7 @@ globalThis.lokalniPodaci = [
           "red": 112,
           "godina": 2023,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -3839,7 +3908,7 @@ globalThis.lokalniPodaci = [
           "red": 120,
           "godina": 2023,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · lokalna samouprava",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -3891,7 +3960,7 @@ globalThis.lokalniPodaci = [
           "red": 124,
           "godina": 2023,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · javno preduzeće",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -3904,7 +3973,7 @@ globalThis.lokalniPodaci = [
           "red": 125,
           "godina": 2023,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Prijava ponovljenih lažnih poruka Pošte Srbije",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -3930,7 +3999,7 @@ globalThis.lokalniPodaci = [
           "red": 127,
           "godina": 2023,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Nova verzija lažnih poruka Pošte Srbije",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -3995,10 +4064,11 @@ globalThis.lokalniPodaci = [
           "red": 133,
           "godina": 2024,
           "vrsta": "Prevare",
-          "naslov": "sumnjiv domen - telekom srbija nagradna igra",
+          "naslov": "Sumnjiva nagradna igra u ime Telekoma Srbija",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete.",
+          "forumUrl": "https://bezbedanbalkan.net/thread-1100.html"
         }
       ]
     },
@@ -4099,7 +4169,7 @@ globalThis.lokalniPodaci = [
           "red": 141,
           "godina": 2024,
           "vrsta": "Prevare",
-          "naslov": "Air Serbia pokušaj prevare kada se na twitteru zatraži pomoć od zvaničnog profila",
+          "naslov": "Lažno pružanje korisničke podrške u ime Air Serbia",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -4203,7 +4273,7 @@ globalThis.lokalniPodaci = [
           "red": 149,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Beogradu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4216,7 +4286,7 @@ globalThis.lokalniPodaci = [
           "red": 150,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Beogradu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4229,7 +4299,7 @@ globalThis.lokalniPodaci = [
           "red": 151,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Beogradu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4255,7 +4325,7 @@ globalThis.lokalniPodaci = [
           "red": 154,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · javno preduzeće",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4333,7 +4403,7 @@ globalThis.lokalniPodaci = [
           "red": 160,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · vranje",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4359,7 +4429,7 @@ globalThis.lokalniPodaci = [
           "red": 162,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · vranje",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4411,7 +4481,7 @@ globalThis.lokalniPodaci = [
           "red": 166,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4424,7 +4494,7 @@ globalThis.lokalniPodaci = [
           "red": 167,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · zdravstvena ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4450,7 +4520,7 @@ globalThis.lokalniPodaci = [
           "red": 169,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4606,7 +4676,7 @@ globalThis.lokalniPodaci = [
           "red": 182,
           "godina": 2024,
           "vrsta": "Prevare",
-          "naslov": "Lažni parking servis na google maps",
+          "naslov": "Lažni servis za plaćanje parkinga na Google mapama",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -4658,7 +4728,7 @@ globalThis.lokalniPodaci = [
           "red": 186,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4707,7 +4777,7 @@ globalThis.lokalniPodaci = [
           "red": 266,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4733,7 +4803,7 @@ globalThis.lokalniPodaci = [
           "red": 191,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4746,7 +4816,7 @@ globalThis.lokalniPodaci = [
           "red": 192,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4759,7 +4829,7 @@ globalThis.lokalniPodaci = [
           "red": 193,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4772,7 +4842,7 @@ globalThis.lokalniPodaci = [
           "red": 194,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4785,7 +4855,7 @@ globalThis.lokalniPodaci = [
           "red": 195,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4811,7 +4881,7 @@ globalThis.lokalniPodaci = [
           "red": 197,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4824,7 +4894,7 @@ globalThis.lokalniPodaci = [
           "red": 198,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4837,7 +4907,7 @@ globalThis.lokalniPodaci = [
           "red": 199,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4877,19 +4947,21 @@ globalThis.lokalniPodaci = [
           "red": 202,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Prijava kompromitovanja naloga sistema ISKRA",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+          "nalaz": "Sindikat je dokumentovao odvojene probleme pri obračunu zarada. To ne potvrđuje kompromitovanje naloga.",
+          "nedostaje": "Potvrda incidenta na nalogu i razgraničenje od problema sa obračunom zarada.",
+          "dosije": "iskra-obracun-2024"
         },
         {
           "red": 204,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Prijava kompromitovanja naloga sistema ISKRA",
           "forumOtvoren": false,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+          "nalaz": "Sindikat je dokumentovao odvojene probleme pri obračunu zarada. To ne potvrđuje kompromitovanje naloga.",
+          "nedostaje": "Potvrda incidenta na nalogu i razgraničenje od problema sa obračunom zarada.",
+          "dosije": "iskra-obracun-2024"
         }
       ]
     },
@@ -4899,7 +4971,7 @@ globalThis.lokalniPodaci = [
           "red": 203,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Neželjeni sadržaj uz rezultate pretrage portala eUprava",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -4925,7 +4997,7 @@ globalThis.lokalniPodaci = [
           "red": 206,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Kragujevcu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -4990,7 +5062,7 @@ globalThis.lokalniPodaci = [
           "red": 211,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · lokalna samouprava",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5042,7 +5114,7 @@ globalThis.lokalniPodaci = [
           "red": 216,
           "godina": 2024,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · zdravstvena ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -5068,7 +5140,7 @@ globalThis.lokalniPodaci = [
           "red": 218,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Beogradu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -5081,7 +5153,7 @@ globalThis.lokalniPodaci = [
           "red": 219,
           "godina": 2024,
           "vrsta": "Prevare",
-          "naslov": "pošta scam preko mejla (bonus: otkrio telegram bota od lopova)",
+          "naslov": "Lažni mejl o dostavi pošiljke Pošte Srbije",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -5094,7 +5166,7 @@ globalThis.lokalniPodaci = [
           "red": 220,
           "godina": 2024,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Lažna potvrda prijave u ime CROSO",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -5107,7 +5179,7 @@ globalThis.lokalniPodaci = [
           "red": 221,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova, Nišu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5172,7 +5244,7 @@ globalThis.lokalniPodaci = [
           "red": 226,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · lokalna samouprava",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5185,7 +5257,7 @@ globalThis.lokalniPodaci = [
           "red": 227,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Beogradu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -5198,7 +5270,7 @@ globalThis.lokalniPodaci = [
           "red": 228,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Novom Sadu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -5224,7 +5296,7 @@ globalThis.lokalniPodaci = [
           "red": 230,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Kragujevcu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -5237,7 +5309,7 @@ globalThis.lokalniPodaci = [
           "red": 231,
           "godina": 2024,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · obrazovna ustanova, Nišu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -5289,7 +5361,7 @@ globalThis.lokalniPodaci = [
           "red": 235,
           "godina": 2024,
           "vrsta": "Prevare",
-          "naslov": "Narodna Banka Srbije - Poštanska Štedionica fišing + gomila lažnih NBS profila na FB",
+          "naslov": "Lažni profili NBS i Poštanske štedionice",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -5302,7 +5374,7 @@ globalThis.lokalniPodaci = [
           "red": 236,
           "godina": 2024,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · obrazovna ustanova, Nišu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -5315,7 +5387,7 @@ globalThis.lokalniPodaci = [
           "red": 237,
           "godina": 2024,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · javno preduzeće",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5354,7 +5426,7 @@ globalThis.lokalniPodaci = [
           "red": 240,
           "godina": 2025,
           "vrsta": "Prevare",
-          "naslov": "MTS Moj nalog SMS fišing",
+          "naslov": "Lažne SMS poruke o nalogu MTS",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -5367,7 +5439,7 @@ globalThis.lokalniPodaci = [
           "red": 241,
           "godina": 2025,
           "vrsta": "Dostupnost",
-          "naslov": "Prijava mogućeg prekida ili incidenta koji utiče na dostupnost",
+          "naslov": "Prijava nedostupnosti sajta Auto-moto saveza Srbije",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda pogođene usluge, trajanja prekida i uzroka."
@@ -5432,7 +5504,7 @@ globalThis.lokalniPodaci = [
           "red": 246,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · javno preduzeće",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5445,7 +5517,7 @@ globalThis.lokalniPodaci = [
           "red": 247,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmenjenog prikaza lista čekanja RFZO",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5458,7 +5530,7 @@ globalThis.lokalniPodaci = [
           "red": 249,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · Sombor",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5471,7 +5543,7 @@ globalThis.lokalniPodaci = [
           "red": 250,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na sajtu Grada Kraljeva",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5484,7 +5556,7 @@ globalThis.lokalniPodaci = [
           "red": 252,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5497,7 +5569,7 @@ globalThis.lokalniPodaci = [
           "red": 253,
           "godina": 2025,
           "vrsta": "Prevare",
-          "naslov": "NIS prevara sa \"Akcijama NISa\"",
+          "naslov": "Lažna ponuda akcija NIS-a",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -5510,7 +5582,7 @@ globalThis.lokalniPodaci = [
           "red": 254,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5536,7 +5608,7 @@ globalThis.lokalniPodaci = [
           "red": 256,
           "godina": 2025,
           "vrsta": "Podaci",
-          "naslov": "Navod o izlaganju ili objavi podataka",
+          "naslov": "Lažni račun za usluge MTS",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
@@ -5588,7 +5660,7 @@ globalThis.lokalniPodaci = [
           "red": 262,
           "godina": 2025,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · lokalna samouprava",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -5614,7 +5686,7 @@ globalThis.lokalniPodaci = [
           "red": 264,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na sajtu Grada Niša",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5640,7 +5712,7 @@ globalThis.lokalniPodaci = [
           "red": 267,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5653,7 +5725,7 @@ globalThis.lokalniPodaci = [
           "red": 268,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5666,7 +5738,7 @@ globalThis.lokalniPodaci = [
           "red": 269,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5679,7 +5751,7 @@ globalThis.lokalniPodaci = [
           "red": 270,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5692,7 +5764,7 @@ globalThis.lokalniPodaci = [
           "red": 271,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5744,7 +5816,7 @@ globalThis.lokalniPodaci = [
           "red": 275,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5757,7 +5829,7 @@ globalThis.lokalniPodaci = [
           "red": 276,
           "godina": 2025,
           "vrsta": "Prevare",
-          "naslov": "Prijava lažnog predstavljanja ili internet prevare",
+          "naslov": "Lažne SMS poruke predstavljene kao zvanična obaveštenja MTS-a",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -5796,7 +5868,7 @@ globalThis.lokalniPodaci = [
           "red": 281,
           "godina": 2025,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Lažna bezbednosna upozorenja u ime policije",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -5822,7 +5894,7 @@ globalThis.lokalniPodaci = [
           "red": 283,
           "godina": 2025,
           "vrsta": "Prevare",
-          "naslov": "\"Vaša poreska prijava je uspešno obrađena\" - Poreska Uprava (PURS) fišing",
+          "naslov": "Lažna potvrda obrade poreske prijave",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -5835,7 +5907,7 @@ globalThis.lokalniPodaci = [
           "red": 286,
           "godina": 2025,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Prijava neprimerenog sadržaja na parking automatu u Subotici",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -5848,7 +5920,7 @@ globalThis.lokalniPodaci = [
           "red": 287,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5874,7 +5946,7 @@ globalThis.lokalniPodaci = [
           "red": 291,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · Subotici",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -5900,7 +5972,7 @@ globalThis.lokalniPodaci = [
           "red": 293,
           "godina": 2025,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6056,7 +6128,7 @@ globalThis.lokalniPodaci = [
           "red": 311,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja u rezultatima pretrage Turističke organizacije Srbije",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6121,7 +6193,7 @@ globalThis.lokalniPodaci = [
           "red": 317,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6134,7 +6206,7 @@ globalThis.lokalniPodaci = [
           "red": 318,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6147,7 +6219,7 @@ globalThis.lokalniPodaci = [
           "red": 319,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6160,7 +6232,7 @@ globalThis.lokalniPodaci = [
           "red": 320,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6186,7 +6258,7 @@ globalThis.lokalniPodaci = [
           "red": 323,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6199,7 +6271,7 @@ globalThis.lokalniPodaci = [
           "red": 324,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6251,7 +6323,7 @@ globalThis.lokalniPodaci = [
           "red": 332,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6290,7 +6362,7 @@ globalThis.lokalniPodaci = [
           "red": 335,
           "godina": 2026,
           "vrsta": "Podaci",
-          "naslov": "Navod o izlaganju ili objavi podataka",
+          "naslov": "Prijava neželjenog sadržaja u rezultatima pretrage sajta Poverenika",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
@@ -6303,7 +6375,7 @@ globalThis.lokalniPodaci = [
           "red": 337,
           "godina": 2026,
           "vrsta": "Dostupnost",
-          "naslov": "Prijava mogućeg prekida ili incidenta koji utiče na dostupnost",
+          "naslov": "Prijava nedostupnosti sajta Gradske opštine Mladenovac",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda pogođene usluge, trajanja prekida i uzroka."
@@ -6316,7 +6388,7 @@ globalThis.lokalniPodaci = [
           "red": 338,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene sadržaja sajta Pozorišta mladih",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6329,7 +6401,7 @@ globalThis.lokalniPodaci = [
           "red": 339,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6342,7 +6414,7 @@ globalThis.lokalniPodaci = [
           "red": 341,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6355,7 +6427,7 @@ globalThis.lokalniPodaci = [
           "red": 342,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na sajtu Ministarstva državne uprave i lokalne samouprave",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6368,7 +6440,7 @@ globalThis.lokalniPodaci = [
           "red": 343,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6395,7 +6467,7 @@ globalThis.lokalniPodaci = [
           "red": 345,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6417,7 +6489,7 @@ globalThis.lokalniPodaci = [
           "red": 346,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6431,7 +6503,7 @@ globalThis.lokalniPodaci = [
           "red": 347,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6440,7 +6512,7 @@ globalThis.lokalniPodaci = [
           "red": 348,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6453,7 +6525,7 @@ globalThis.lokalniPodaci = [
           "red": 349,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6466,7 +6538,7 @@ globalThis.lokalniPodaci = [
           "red": 350,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom · lokalna samouprava",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6479,7 +6551,7 @@ globalThis.lokalniPodaci = [
           "red": 351,
           "godina": 2026,
           "vrsta": "Ostalo",
-          "naslov": "Prijava IT ili bezbednosnog problema",
+          "naslov": "Prijava IT ili bezbednosnog problema · javno preduzeće",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
@@ -6505,7 +6577,7 @@ globalThis.lokalniPodaci = [
           "red": 353,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6518,7 +6590,7 @@ globalThis.lokalniPodaci = [
           "red": 354,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6544,7 +6616,7 @@ globalThis.lokalniPodaci = [
           "red": 356,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6557,7 +6629,7 @@ globalThis.lokalniPodaci = [
           "red": 357,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6570,7 +6642,7 @@ globalThis.lokalniPodaci = [
           "red": 358,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6583,7 +6655,7 @@ globalThis.lokalniPodaci = [
           "red": 359,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6596,7 +6668,7 @@ globalThis.lokalniPodaci = [
           "red": 360,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu · lokalna samouprava",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6609,7 +6681,7 @@ globalThis.lokalniPodaci = [
           "red": 361,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu · lokalna samouprava",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6635,7 +6707,7 @@ globalThis.lokalniPodaci = [
           "red": 363,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6648,7 +6720,7 @@ globalThis.lokalniPodaci = [
           "red": 364,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6661,7 +6733,7 @@ globalThis.lokalniPodaci = [
           "red": 365,
           "godina": 2026,
           "vrsta": "Nalozi i pristup",
-          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+          "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu · javno preduzeće",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
@@ -6674,7 +6746,7 @@ globalThis.lokalniPodaci = [
           "red": 366,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6700,7 +6772,7 @@ globalThis.lokalniPodaci = [
           "red": 369,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6726,7 +6798,7 @@ globalThis.lokalniPodaci = [
           "red": 371,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6739,7 +6811,7 @@ globalThis.lokalniPodaci = [
           "red": 373,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava promene sadržaja sajta Grada Novog Sada",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6778,7 +6850,7 @@ globalThis.lokalniPodaci = [
           "red": 379,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6791,7 +6863,7 @@ globalThis.lokalniPodaci = [
           "red": 380,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · lokalna samouprava, Beogradu",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6804,7 +6876,7 @@ globalThis.lokalniPodaci = [
           "red": 382,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · lokalna samouprava, Novi Sad",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6817,7 +6889,7 @@ globalThis.lokalniPodaci = [
           "red": 383,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6830,7 +6902,7 @@ globalThis.lokalniPodaci = [
           "red": 385,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6843,7 +6915,7 @@ globalThis.lokalniPodaci = [
           "red": 386,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6856,7 +6928,7 @@ globalThis.lokalniPodaci = [
           "red": 388,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Lažna stranica koja se predstavlja kao sajt MTS",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6869,7 +6941,7 @@ globalThis.lokalniPodaci = [
           "red": 389,
           "godina": 2026,
           "vrsta": "Prevare",
-          "naslov": "- sumnjiv domen za fišing eID portala za elektronsku identifikaciju",
+          "naslov": "Lažna stranica za prijavu na portal za elektronsku identifikaciju",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
@@ -6882,7 +6954,7 @@ globalThis.lokalniPodaci = [
           "red": 390,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6895,7 +6967,7 @@ globalThis.lokalniPodaci = [
           "red": 391,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6921,7 +6993,7 @@ globalThis.lokalniPodaci = [
           "red": 394,
           "godina": 2026,
           "vrsta": "Javni sajtovi",
-          "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+          "naslov": "Prijava izmene javnog sadržaja",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
@@ -6934,7 +7006,7 @@ globalThis.lokalniPodaci = [
           "red": 395,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6947,7 +7019,7 @@ globalThis.lokalniPodaci = [
           "red": 396,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6960,7 +7032,7 @@ globalThis.lokalniPodaci = [
           "red": 397,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · javno preduzeće",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6973,7 +7045,7 @@ globalThis.lokalniPodaci = [
           "red": 398,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · obrazovna ustanova",
           "forumOtvoren": true,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
@@ -6986,7 +7058,7 @@ globalThis.lokalniPodaci = [
           "red": 399,
           "godina": 2026,
           "vrsta": "Sumnjiva aktivnost",
-          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+          "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · obrazovna ustanova",
           "forumOtvoren": false,
           "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
           "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."

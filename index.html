@@ -38,7 +38,7 @@
   .detail p { margin:.4em 0; }
   a { color:var(--green); text-underline-offset:3px; }
 </style>
-<link rel="stylesheet" href="./atlas.css?v=7">
+<link rel="stylesheet" href="./atlas.css?v=8">
 <div class="mast"><div class="wrap mast-row">
   <span class="community">IT Zajednica Srbije</span>
   <div class="section-navigation">
@@ -49,7 +49,7 @@
       <a href="#chart-title">Kategorije</a>
       <a href="#geo-title">Lokacije</a>
       <a href="#list-title">Dosijei</a>
-      <a href="#open-topics-title">Excel teme</a>
+      <a href="./prijave.html">Prijave</a>
       <a href="#about-title">O izveštaju</a>
     </nav>
   </div>
@@ -115,23 +115,7 @@
     </div>
     <div id="events"></div>
   </section>
-  <section class="chart open-topics" aria-labelledby="open-topics-title">
-    <h2 id="open-topics-title" tabindex="-1">Excel teme za dodatnu proveru</h2>
-    <p>Prijave iz tabele koje još nemaju potvrđenu vezu sa dosijeom. Godina označava objavu teme. Grupisani redovi mogu da opisuju isti slučaj. U javnom pregledu tehnički detalji su sažeti, a broj reda upućuje na originalnu prijavu. <a href="https://bezbedanbalkan.net/">Forum Bezbedan Balkan</a></p>
-    <div class="open-topic-filters">
-      <label>Pretraga <input id="open-topics-query" type="search" placeholder="Broj reda, godina ili pojam"></label>
-      <label>Vrsta prijave <select id="open-topics-type"><option value="">Sve vrste</option></select></label>
-      <label>Ishod <select id="open-topics-status">
-        <option value="">Svi ishodi</option>
-        <option value="context">Sa dodatnim javnim nalazom</option>
-        <option value="unconfirmed">Bez dodatne potvrde</option>
-        <option value="grouped">Grupisani redovi</option>
-      </select></label>
-    </div>
-    <p id="open-topics-count" role="status">Učitavanje Excel tema…</p>
-    <div id="open-topics-list"></div>
-    <button id="open-topics-more" type="button" hidden>Prikaži još</button>
-  </section>
+  <p id="open-topics-title"><a href="./prijave.html">Pogledaj prijave za dodatnu proveru</a></p>
   <section class="chart" aria-labelledby="about-title">
     <h2 id="about-title" tabindex="-1">Zašto postoji ovaj izveštaj</h2>
     <p>Želimo da na jednom mestu okupimo važne, javno dokumentovane probleme sa IT sistemima u javnom sektoru Srbije. Iz tih slučajeva možemo da učimo, unapredimo način na koji planiramo i održavamo sisteme i posvetimo više pažnje i resursa njihovoj pouzdanosti i bezbednosti. To je sve važnije kako primena veštačke inteligencije raste.</p>
@@ -146,8 +130,8 @@
     <a href="https://bezbedanbalkan.net/" title="Forum Bezbedan Balkan"><img src="./assets/bezbedan-balkan.png" alt="Forum Bezbedan Balkan" width="139" height="39"></a>
   </nav>
 </footer>
-<script defer src="./lokalni-podaci.js?v=2"></script>
+<script defer src="./lokalni-podaci.js?v=3"></script>
 <script defer src="./vendor/dist/d3.min.js"></script>
 <script defer src="./vendor/karta.js"></script>
-<script defer src="./izvestaj.js?v=6"></script>
+<script defer src="./izvestaj.js?v=7"></script>
 </html>
