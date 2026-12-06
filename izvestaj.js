@@ -231,7 +231,7 @@ function start(events, sources) {
     ];
     const projection = d3.geoMercator().fitExtent([[10,8],[197,200]], globalThis.obris);
     const totals = d3.rollup(context, rows => rows.length, e => e.mesto);
-    const svg = d3.select("#map").selectAll("svg").data([null]).join("svg").attr("viewBox","0 0 260 210").attr("aria-label","Gradovi sa lokalnim događajima");
+    const svg = d3.select("#map").selectAll("svg").data([null]).join("svg").attr("viewBox","27 0 174 210").attr("aria-label","Gradovi sa lokalnim događajima");
     svg.selectAll("path").data([globalThis.obris]).join("path").attr("d",d3.geoPath(projection)).attr("fill","#e4e9df").attr("stroke","#9bada8");
     const marks = svg.selectAll("g").data(locations).join("g").attr("role","button").attr("tabindex",0)
       .attr("aria-pressed", ([city]) => String(controls.mesto.value === city))
