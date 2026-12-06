@@ -1,0 +1,1913 @@
+globalThis.lokalniPodaci = [
+  [
+    {
+      "id": "rgz-2022",
+      "datum": "2022-06-14",
+      "naslov": "Napad na katastar",
+      "institucija": "RGZ",
+      "sektor": "Katastar",
+      "nivo": "Republički",
+      "vrsta": "Sajber napad",
+      "posledica": "Prekid usluge",
+      "potvrda": "Institucija",
+      "poklapanje": "postojeći",
+      "redovi": [
+        10
+      ],
+      "sazetak": "RGZ je prijavio napad na svoju IT infrastrukturu. Pristup eŠalteru vraćan je postepeno. Obustava servisa otežala je rad javnih beležnika i promet nepokretnosti. Prema BIRN-u, pojedini servisi vraćeni su 20. juna, elektronska pošta 7. jula, a katastar vodova 11. jula.",
+      "izvori": [
+        "rgz-2022-1",
+        "rgz-2022-2",
+        "rgz-oporavak",
+        "rgz-rts-zastoj",
+        "rgz-birn"
+      ],
+      "forum": [
+        {
+          "red": 10,
+          "url": "https://bezbedanbalkan.net/thread-63.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Širok dokumentovan uticaj",
+      "mera": "Uvežbati povratak servisa iz rezervne kopije i unapred odrediti redosled obnove usluga.",
+      "trajanje": "Skoro mesec dana do punog kapaciteta svih službi (RTS).",
+      "uzrok": "RGZ je naveo napad ucenjivačkim softverom i preventivno zaključavanje sistema. BIRN je posebno dokumentovao kompromitovane mejlove zaposlenih; njihova veza sa početkom napada nije potvrđena.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Više službi ili grupa",
+        "razlog": "Zastoj eŠaltera preneo se na poslove geodetskih organizacija i advokatskih kancelarija.",
+        "izvor": "rgz-2022-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "rts-2023",
+      "datum": "2023-09-30",
+      "naslov": "Otežan rad sajta i aplikacije RTS-a",
+      "institucija": "RTS",
+      "sektor": "Mediji",
+      "nivo": "Javni servis",
+      "vrsta": "Sajber napad",
+      "posledica": "Otežan pristup",
+      "potvrda": "Institucija",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "RTS je prijavio otežan pristup sajtu i aplikaciji zbog napada na svoju infrastrukturu.",
+      "izvori": [
+        "rts-2023-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uvežbati povratak servisa iz rezervne kopije i unapred odrediti redosled obnove usluga.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "RTS je zabeležio otežano informisanje preko sajta i aplikacije. Broj čitalaca koji nisu uspeli da pristupe sadržaju ostaje nepoznat.",
+        "izvor": "rts-2023-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "eps-2023",
+      "datum": "2023-12",
+      "naslov": "Napad na EPS i zastoj portala za račune",
+      "institucija": "EPS",
+      "sektor": "Energetika",
+      "nivo": "Javno preduzeće",
+      "vrsta": "Sajber napad",
+      "posledica": "Prekid usluge",
+      "potvrda": "Institucija",
+      "poklapanje": "postojeći",
+      "redovi": [
+        128
+      ],
+      "sazetak": "Korisnici nisu mogli redovno da preuzimaju račune na portalu. EPS je objavio kada je portal ponovo postao dostupan. Tokom oporavka zaposleni su upućeni kući, a šalteri su bili van funkcije. RSE je kasnije pregledao objavljena poslovna dokumenta i lične podatke zaposlenih u HE Bajina Bašta.",
+      "izvori": [
+        "eps-2023-1",
+        "eps-2023-2",
+        "eps-rse-ucena",
+        "eps-rse-bajina-basta",
+        "eps-danas-salteri"
+      ],
+      "forum": [
+        {
+          "red": 128,
+          "url": "https://bezbedanbalkan.net/thread-1074.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Širok dokumentovan uticaj",
+      "mera": "Uvežbati povratak servisa iz rezervne kopije i unapred odrediti redosled obnove usluga.",
+      "obim": "RSE je u julu 2024. izvestio o više od 130 GB objavljene dokumentacije, uključujući skenirane lične isprave. Broj pogođenih osoba ostaje neutvrđen.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Više službi ili grupa",
+        "razlog": "Zastoj je zahvatio šaltere za građane i rad zaposlenih tokom oporavka. Dokumenti pregledani u odvojenoj istrazi RSE pokazuju i izloženost ličnih podataka zaposlenih.",
+        "izvor": "eps-danas-salteri",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "sef-eid-2024",
+      "datum": "2024-01-26",
+      "naslov": "Poteškoće pri prijavi na eFakture",
+      "institucija": "Ministarstvo finansija",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Tehnički problem",
+      "posledica": "Otežan pristup",
+      "potvrda": "Institucija",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Korisnici su imali problema pri pristupu eFakturama. Istog dana objavljeno je da su servisi ponovo operativni po stabilizaciji portala eID.",
+      "izvori": [
+        "sef-eid-2024-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Testirati kritičan korisnički postupak pre izmene i objaviti rezervni način rada tokom zastoja.",
+      "trajanje": "Pristup je obnovljen istog dana.",
+      "uzrok": "Zvanično obaveštenje povezuje oporavak sa stabilizacijom servisa eID.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Prijava na eFakture bila je otežana do stabilizacije eID istog dana.",
+        "izvor": "sef-eid-2024-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "ezdravlje-2024",
+      "datum": "2024-04",
+      "naslov": "Nedostupni nalazi iz pojedinih ustanova",
+      "institucija": "Portal eZdravlje",
+      "sektor": "Zdravstvo",
+      "nivo": "Republički",
+      "vrsta": "Tehnički problem",
+      "posledica": "Nepotpuni podaci",
+      "potvrda": "Institucija",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Portal navodi da posle prelaska pojedinih ustanova na novu infrastrukturu od aprila 2024. deo njihovih podataka može biti nevidljiv zbog ograničenja u prenosu. Datum označava početak prelaska.",
+      "izvori": [
+        "ezdravlje-2024-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Posle migracije uporediti broj prenetih nalaza sa izvornom evidencijom po ustanovi.",
+      "uzrok": "Portal navodi ograničenja prenosa pri prelasku ustanova na novu infrastrukturu.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Portal opisuje nalaze koji korisnicima mogu nedostajati posle migracije. Dostupni izvor ne utvrđuje gubitak medicinske dokumentacije.",
+        "izvor": "ezdravlje-2024-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "sef-pdv-2024",
+      "datum": "2024-09",
+      "naslov": "Odloženo elektronsko evidentiranje prethodnog PDV-a",
+      "institucija": "Ministarstvo finansija",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Problem pri uvođenju",
+      "posledica": "Odložena funkcija",
+      "potvrda": "Medij",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Forbes Srbija izvestio je da nova funkcija evidentiranja prethodnog poreza u SEF-u nije bila dostupna kako je prvobitno planirano.",
+      "izvori": [
+        "sef-pdv-2024-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Testirati kritičan korisnički postupak pre izmene i objaviti rezervni način rada tokom zastoja.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Uvođenje funkcije za poresku evidenciju je odloženo. Broj korisnika sa dodatnim ručnim poslom nije utvrđen.",
+        "izvor": "sef-pdv-2024-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "pravosudje-2025",
+      "datum": "2025-07-04",
+      "naslov": "Napad na pravosudni informacioni sistem",
+      "institucija": "Ministarstvo pravde",
+      "sektor": "Pravosuđe",
+      "nivo": "Republički",
+      "vrsta": "Sajber napad",
+      "posledica": "Prekid usluge",
+      "potvrda": "Institucija",
+      "poklapanje": "moguće poklapanje",
+      "redovi": [
+        304
+      ],
+      "sazetak": "Ministarstvo je prijavilo napade od 4. jula. Mrežni pristup bio je preventivno prekinut, a krajem jula objavljeno je da je u toku postepeni oporavak. Radi izolacije pretnje prekinute su mrežne veze između pravosudnih organa. Zastoj povezanih servisa otežao je poslove javnih beležnika i izvršitelja.",
+      "izvori": [
+        "pravosudje-2025-1",
+        "pravosudje-2025-2",
+        "pravosudje-rgz",
+        "pravosudje-euronews"
+      ],
+      "forum": [
+        {
+          "red": 304,
+          "url": "https://bezbedanbalkan.net/thread-2342.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Širok dokumentovan uticaj",
+      "mera": "Uvežbati povratak servisa iz rezervne kopije i unapred odrediti redosled obnove usluga.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Više službi ili grupa",
+        "razlog": "Prekid mrežne komunikacije uticao je na rad pravosudnih organa, javnih beležnika i izvršitelja.",
+        "izvor": "pravosudje-rgz",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "sef-epp-2025",
+      "datum": "2025-10-08",
+      "naslov": "Otežan pristup poreskom modulu eFaktura",
+      "institucija": "Ministarstvo finansija",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Otežan pristup",
+      "potvrda": "Institucija",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Portal je prijavio otežan pristup modulu Elektronske evidencije prethodnog poreza.",
+      "izvori": [
+        "sef-epp-2025-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Testirati kritičan korisnički postupak pre izmene i objaviti rezervni način rada tokom zastoja.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Korisnicima je bio otežan pristup konkretnoj poreskoj evidenciji.",
+        "izvor": "sef-epp-2025-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "mala-matura-2026",
+      "datum": "2026",
+      "naslov": "Podaci sa rang-liste završili u javnosti",
+      "institucija": "Filološka gimnazija i Ministarstvo prosvete",
+      "sektor": "Obrazovanje",
+      "nivo": "Republički",
+      "vrsta": "Privatnost",
+      "posledica": "Izlaganje podataka",
+      "potvrda": "Sporan izvor podataka",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Radar je izvestio o pojavi spiska sa ličnim podacima kandidata. Ministarstvo je osporilo da je dokument potekao iz sistema i podnelo krivičnu prijavu.",
+      "izvori": [
+        "mala-matura-2026-1"
+      ],
+      "forum": [],
+      "mesto": "Beograd",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Ograničiti pristup evidenciji, beležiti izvoz i proveravati obim podataka pre deljenja.",
+      "procena": {
+        "tip": "Privatnost",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Objavljen je spisak sa podacima kandidata. Poreklo dokumenta je sporno, a ukupan broj osoba nije utvrđen.",
+        "izvor": "mala-matura-2026-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "rfzo-2026",
+      "datum": "2026-08",
+      "naslov": "Curenje podataka iz RFZO-a",
+      "institucija": "RFZO",
+      "sektor": "Zdravstvo",
+      "nivo": "Republički",
+      "vrsta": "Privatnost",
+      "posledica": "Izlaganje podataka",
+      "potvrda": "Medij sa uvidom u prijavu",
+      "poklapanje": "verovatno poklapanje",
+      "redovi": [
+        372
+      ],
+      "sazetak": "RSE je imao uvid u prijavu Fonda Povereniku koja potvrđuje curenje dela ličnih podataka. Izvor odvojeno navodi i drugi navodni incident za koji nema iste potvrde.",
+      "izvori": [
+        "rfzo-2026-1"
+      ],
+      "forum": [
+        {
+          "red": 372,
+          "url": "https://bezbedanbalkan.net/thread-2684.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Ograničiti pristup evidenciji, beležiti izvoz i proveravati obim podataka pre deljenja.",
+      "trag": "Četiri dana od povrede do otkrivanja (13–17. avgust, prijava RFZO koju prenosi RSE).",
+      "obim": "JMBG i LBO pacijenata, kao i podaci o izabranim lekarima. Ukupan broj osoba nije potvrđen.",
+      "procena": {
+        "tip": "Privatnost",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Prijava RFZO potvrđuje izlaganje ličnih identifikatora i podataka o izabranim lekarima. Obim prvog incidenta nije kvantifikovan.",
+        "izvor": "rfzo-2026-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "subotica-2024",
+      "datum": "2024-02",
+      "naslov": "Zastoj informacionog sistema Gradske uprave",
+      "institucija": "Grad Subotica",
+      "sektor": "Lokalna uprava",
+      "nivo": "Lokalni",
+      "vrsta": "Sajber napad",
+      "posledica": "Prekid usluge",
+      "potvrda": "Institucija",
+      "poklapanje": "postojeći",
+      "redovi": [
+        152
+      ],
+      "sazetak": "Grad je potvrdio napad na svoju serversku i mrežnu infrastrukturu. RTV je izvestio o privremenom prekidu interne komunikacije i rada službenih mejlova.",
+      "izvori": [
+        "subotica-2024-1",
+        "subotica-2024-2"
+      ],
+      "forum": [
+        {
+          "red": 152,
+          "url": "https://bezbedanbalkan.net/thread-1225.html"
+        }
+      ],
+      "mesto": "Subotica",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uvežbati povratak servisa iz rezervne kopije i unapred odrediti redosled obnove usluga.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Gradska uprava ostala je bez dela interne komunikacije, uključujući službenu poštu.",
+        "izvor": "subotica-2024-2",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "novi-sad-2020",
+      "datum": "2020-03-01",
+      "naslov": "Prekid rada novosadskih gradskih službi",
+      "institucija": "JKP Informatika Novi Sad",
+      "sektor": "Komunalne usluge",
+      "nivo": "Lokalni",
+      "vrsta": "Sajber napad",
+      "posledica": "Prekid usluge",
+      "potvrda": "Organizacija civilnog društva",
+      "poklapanje": "postojeći",
+      "redovi": [
+        284
+      ],
+      "sazetak": "Napad na JKP Informatika izazvao je zastoj rada gradske uprave i drugih javnih službi čiji su sistemi bili kod tog preduzeća.",
+      "izvori": [
+        "novi-sad-2020-1"
+      ],
+      "forum": [
+        {
+          "red": 284,
+          "url": "https://bezbedanbalkan.net/thread-2109.html"
+        }
+      ],
+      "mesto": "Novi Sad",
+      "uticaj": "Širok dokumentovan uticaj",
+      "mera": "Uvežbati povratak servisa iz rezervne kopije i unapred odrediti redosled obnove usluga.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Više službi ili grupa",
+        "razlog": "Posledice su osetile i gradska uprava i druge javne službe koje su koristile infrastrukturu JKP Informatika.",
+        "izvor": "novi-sad-2020-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "javni-dug-2021",
+      "datum": "2021-07",
+      "naslov": "Izmenjen sadržaj sajta Uprave za javni dug",
+      "institucija": "Uprava za javni dug",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Sajber napad",
+      "posledica": "Izmenjen sadržaj",
+      "potvrda": "Organizacija civilnog društva",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Freedom House opisuje napad u kojem je početna stranica Uprave za javni dug izmenjena i prikazivala poruku napadača.",
+      "izvori": [
+        "javni-dug-2021-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uvežbati povratak servisa iz rezervne kopije i unapred odrediti redosled obnove usluga.",
+      "procena": {
+        "tip": "Integritet sadržaja",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Izmenjen je sadržaj naslovne stranice. Izvor ne utvrđuje izmene službenih evidencija.",
+        "izvor": "javni-dug-2021-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "privatizacija-2014",
+      "datum": "2014",
+      "naslov": "Imena i matični brojevi dobitnika besplatnih akcija bili su javno dostupni",
+      "institucija": "Agencija za privatizaciju",
+      "sektor": "Privreda",
+      "nivo": "Republički",
+      "vrsta": "Privatnost",
+      "posledica": "Izlaganje podataka",
+      "potvrda": "Javni izvor",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "U javno dostupnom fajlu bila je evidencija nosilaca prava na besplatne akcije. RTS je posle nadzora Poverenika izvestio o deset meseci izloženosti.",
+      "izvori": [
+        "privatizacija-2014-0",
+        "privatizacija-2014-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Širok dokumentovan uticaj",
+      "mera": "Ograničiti pristup evidenciji, beležiti izvoz i proveravati obim podataka pre deljenja.",
+      "brojOsoba": 5190396,
+      "trajanje": "10 meseci javne dostupnosti (RTS)",
+      "uzrok": "Evidencija je objavljena na javno dostupnom delu sajta. Odgovornost pojedinca nije utvrđena u navedenim izvorima.",
+      "procena": {
+        "tip": "Privatnost",
+        "kriterijum": "Masovna izloženost",
+        "razlog": "Evidencija sa imenima i matičnim brojevima obuhvatala je 5.190.396 osoba.",
+        "izvor": "privatizacija-2014-0",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "dnevnik-2026",
+      "datum": "2026-12",
+      "naslov": "Nastavnici beležili ocene i izostanke na papiru",
+      "institucija": "Ministarstvo prosvete",
+      "sektor": "Obrazovanje",
+      "nivo": "Republički",
+      "vrsta": "Tehnička nadogradnja",
+      "posledica": "Prekid usluge",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        401
+      ],
+      "sazetak": "Ministarstvo je navelo nadogradnju i dodatne mere zaštite. N1 je trećeg dana izvestio da nastavnici i roditelji još nemaju pristup.",
+      "izvori": [
+        "dnevnik-2026-0",
+        "dnevnik-2026-1"
+      ],
+      "forum": [
+        {
+          "red": 401,
+          "url": "https://bezbedanbalkan.net/thread-2847.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Širok dokumentovan uticaj",
+      "mera": "Testirati kritičan korisnički postupak pre izmene i objaviti rezervni način rada tokom zastoja.",
+      "trajanje": "Najmanje tri dana do izveštaja N1.",
+      "uzrok": "Prema Ministarstvu, nadogradnja i primena dodatnih mera zaštite.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Više službi ili grupa",
+        "razlog": "Nastavnici su ocene i izostanke beležili ručno, a roditelji nisu mogli da im pristupe. N1 beleži posledice i trećeg dana.",
+        "izvor": "dnevnik-2026-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "purs-2026",
+      "datum": "2026-10",
+      "naslov": "Lažna poreska obaveštenja stigla elektronskom poštom",
+      "institucija": "Poreska uprava",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        393
+      ],
+      "sazetak": "Poreska uprava upozorila je da se pošiljaoci predstavljaju u njeno ime i pozivaju primaoce da otvore prilog ili postupe po instrukcijama.",
+      "izvori": [
+        "purs-2026-0",
+        "purs-2026-1"
+      ],
+      "forum": [
+        {
+          "red": 393,
+          "url": "https://bezbedanbalkan.net/thread-2786.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru svake poruke kroz zvanični portal i prijavu sumnjive poruke jednim korakom.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Poreska uprava potvrđuje slanje lažnih poruka. Broj žrtava i eventualne uplate ostaju nepoznati.",
+        "izvor": "purs-2026-0",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "stedionica-2026",
+      "datum": "2026-12",
+      "naslov": "SMS poruke tražile lažnu verifikaciju računa",
+      "institucija": "Banka Poštanska štedionica",
+      "sektor": "Bankarstvo",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        402
+      ],
+      "sazetak": "Banka je upozorila da SMS poruke upućuju korisnike na lažnu stranicu radi navodne potvrde identiteta. Broj oštećenih i iznos gubitaka nisu utvrđeni u izvorima.",
+      "izvori": [
+        "stedionica-2026-0",
+        "stedionica-2026-1"
+      ],
+      "forum": [
+        {
+          "red": 402,
+          "url": "https://bezbedanbalkan.net/thread-2848.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru svake poruke kroz zvanični portal i prijavu sumnjive poruke jednim korakom.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Banka je prijavila lažnu verifikaciju računa. Potvrđen iznos skinut sa računa nije naveden.",
+        "izvor": "stedionica-2026-0",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "sertifikat-2021",
+      "datum": "2021-11",
+      "naslov": "Fišing poruke nudile digitalni zeleni sertifikat",
+      "institucija": "Kancelarija za IT i eUpravu",
+      "sektor": "Javna uprava",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        178
+      ],
+      "sazetak": "Nacionalni CERT zabeležio je kampanju koja je zloupotrebila naziv sertifikata o vakcinaciji i upozorio građane na lažne poruke.",
+      "izvori": [
+        "sertifikat-2021-0"
+      ],
+      "forum": [
+        {
+          "red": 178,
+          "url": "https://bezbedanbalkan.net/thread-1368.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru svake poruke kroz zvanični portal i prijavu sumnjive poruke jednim korakom.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "CERT je registrovao kampanju. U izvoru nema podatka o uspešnim prevarama.",
+        "izvor": "sertifikat-2021-0",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "eporezi-2017-2019",
+      "datum": "2017",
+      "naslov": "ePorezi · deset pomeranja roka za prijavu PDV-a",
+      "institucija": "Poreska uprava",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Tehnički problem",
+      "posledica": "Pomeranje rokova",
+      "potvrda": "Medijski izvor",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "sazetak": "Startit je u aprilu 2019. izvestio da je tokom prethodne dve godine rok za prijavu PDV-a pomeren deset puta zbog problema sa portalom. Računovođe su posebno ukazivale na otežano podnošenje prijava pred istek roka.",
+      "trajanje": "Ponavljani zastoji tokom 2017–2019. Trajanje pojedinačnih prekida nije utvrđeno.",
+      "mera": "Pred svaki rok testirati očekivani vršni broj prijava i unapred objaviti pravilo o produženju roka pri zastoju.",
+      "izvori": [
+        "eporezi-startit"
+      ],
+      "uzrok": "Problemi su se ponavljali pri povećanom opterećenju. Izvor ne utvrđuje konkretno tehničko usko grlo.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Deset pomeranja rokova pokazuje ponavljanje problema. Taj broj ne govori koliko je prijava kasnilo.",
+        "izvor": "eporezi-startit",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "apr-2023",
+      "datum": "2023-03-26",
+      "naslov": "Napad otežao pristup elektronskim servisima APR-a",
+      "institucija": "Agencija za privredne registre",
+      "sektor": "Privreda",
+      "nivo": "Republički",
+      "vrsta": "Sajber napad",
+      "posledica": "Otežan pristup",
+      "potvrda": "Medijski izvor",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "sazetak": "Tokom 26. i 27. marta korisnici su imali poteškoće sa pristupom. APR je 27. marta prijavio incident CERT-u. Narednog dana Agencija je saopštila da sistem radi nesmetano.",
+      "trajanje": "Napadi zabeleženi tokom dva dana, sa povremenim prekidima. Stabilan rad prijavljen 28. marta.",
+      "mera": "Sa mrežnim operaterom uvežbati odgovor na nagli porast saobraćaja i obezbediti odvojenu stranicu za status servisa.",
+      "izvori": [
+        "apr-rse",
+        "apr-tanjug"
+      ],
+      "uzrok": "APR je potvrdio distribuirani napad uskraćivanjem usluge (DDoS).",
+      "obim": "Prema saopštenju APR-a, baze podataka nisu bile ugrožene.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Zabeleženi su prekidi pristupa elektronskim servisima. APR je saopštio da su baze podataka ostale zaštićene.",
+        "izvor": "apr-tanjug",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "einspektor-revizija",
+      "datum": "2026-12-01",
+      "naslov": "eInspektor · kroz sistem vođeno oko 11% nadzora u 2024.",
+      "institucija": "Ministarstvo državne uprave i lokalne samouprave",
+      "sektor": "Javna uprava",
+      "nivo": "Republički",
+      "vrsta": "Problem pri uvođenju",
+      "posledica": "Ograničena primena",
+      "potvrda": "Medijski izvor",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Širok dokumentovan uticaj",
+      "sazetak": "Prema nalazima DRI koje prenose Tanjug i N1, za sistem je izdvojeno blizu 350 miliona dinara sa PDV-om. Krajem 2025. od 50 republičkih inspekcija njih 20 nije koristilo sistem, 11 ga je koristilo delimično, a 19 u potpunosti.",
+      "trajanje": "Nalazi se odnose na upotrebu tokom 2024. i stanje krajem 2025. Tačka na vremenskoj liniji označava objavu nalaza revizije.",
+      "mera": "Sa inspekcijama koje slabo koriste sistem proveriti gde postupak zapinje i pratiti udeo završenih nadzora po inspekciji.",
+      "izvori": [
+        "einspektor-dri",
+        "einspektor-tanjug",
+        "einspektor-n1"
+      ],
+      "obim": "Revizija meri korišćenje sistema. Udeo od 11% odnosi se na sve inspekcijske nadzore u 2024.",
+      "procena": {
+        "tip": "Primena sistema",
+        "kriterijum": "Više službi ili grupa",
+        "razlog": "Na kraju 2025. godine 20 od 50 inspekcija nije koristilo sistem, a 11 ga je koristilo delimično. Izdvojena sredstva su trošak projekta; iznos izgubljenog novca nije utvrđen.",
+        "izvor": "einspektor-tanjug",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "eps-lazni-racuni",
+      "datum": "2026-09",
+      "naslov": "Lažni računi za struju slati elektronskom poštom",
+      "institucija": "EPS",
+      "sektor": "Energetika",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "verovatno poklapanje",
+      "redovi": [
+        387
+      ],
+      "sazetak": "EPS je 29. septembra upozorio da primaoci dobijaju mejlove predstavljene kao računi za električnu energiju.",
+      "izvori": [
+        "eps-lazni-racuni-1",
+        "eps-lazni-racuni-2"
+      ],
+      "forum": [
+        {
+          "red": 387,
+          "url": "https://bezbedanbalkan.net/thread-2756.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "eps-lazni-racuni-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "parking-sms-bg",
+      "datum": "2026-09",
+      "naslov": "Poruke o neizmirenom parkiranju tražile uplatu",
+      "institucija": "JKP Parking servis Beograd",
+      "sektor": "Komunalne usluge",
+      "nivo": "Lokalni",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "postojeći",
+      "redovi": [
+        378
+      ],
+      "sazetak": "Pošiljaoci su se predstavljali kao gradski Parking servis i tražili da se navodni dug plati preko linka. Grad je upozorenje objavio 4. septembra.",
+      "izvori": [
+        "parking-sms-bg-1",
+        "parking-sms-bg-2"
+      ],
+      "forum": [
+        {
+          "red": 378,
+          "url": "https://bezbedanbalkan.net/thread-2715.html"
+        }
+      ],
+      "mesto": "Beograd",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "parking-sms-bg-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "rgz-mejlovi-uplata",
+      "datum": "2026-07",
+      "naslov": "Lažna specifikacija u ime katastra tražila uplatu",
+      "institucija": "RGZ",
+      "sektor": "Katastar",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "verovatno poklapanje",
+      "redovi": [
+        367
+      ],
+      "sazetak": "MUP je upozorio građane i firme na poruke u kojima se pošiljalac predstavlja kao RGZ i traži uplatu pozivajući se na specifikaciju iz ugovora.",
+      "izvori": [
+        "rgz-mejlovi-uplata-1",
+        "rgz-mejlovi-uplata-2"
+      ],
+      "forum": [
+        {
+          "red": 367,
+          "url": "https://bezbedanbalkan.net/thread-2652.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "rgz-mejlovi-uplata-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "rfzo-obnova",
+      "datum": "2026-06",
+      "naslov": "SMS poruke nudile obnovu zdravstvene kartice",
+      "institucija": "RFZO",
+      "sektor": "Zdravstvo",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "postojeći",
+      "redovi": [
+        336
+      ],
+      "sazetak": "Građanima su stizala obaveštenja o navodnom isteku kartice sa pozivom da podnesu zahtev za novu. MUP je upozorio da je cilj prikupljanje ličnih i finansijskih podataka.",
+      "izvori": [
+        "rfzo-obnova-1",
+        "rfzo-obnova-2"
+      ],
+      "forum": [
+        {
+          "red": 336,
+          "url": "https://bezbedanbalkan.net/thread-2555.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "rfzo-obnova-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "mup-kazne-april",
+      "datum": "2026-04",
+      "naslov": "Lažne poruke o izrečenoj saobraćajnoj kazni",
+      "institucija": "Uprava saobraćajne policije",
+      "sektor": "Unutrašnji poslovi",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "postojeći",
+      "redovi": [
+        313
+      ],
+      "sazetak": "Uprava saobraćajne policije je u aprilu prijavila SMS poruke koje koriste naziv državnog organa kako bi građane uverile da im je izrečena kazna.",
+      "izvori": [
+        "mup-kazne-april-1",
+        "mup-kazne-april-2"
+      ],
+      "forum": [
+        {
+          "red": 313,
+          "url": "https://bezbedanbalkan.net/thread-2408.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "mup-kazne-april-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "putarina-sms-februar",
+      "datum": "2025-02",
+      "naslov": "Lažna naplata putarine u ime Toll4All",
+      "institucija": "Putevi Srbije",
+      "sektor": "Saobraćaj",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "postojeći",
+      "redovi": [
+        251
+      ],
+      "sazetak": "Građani su dobijali SMS poruke o navodnom dugu za putarinu. Putevi Srbije upozorili su korisnike da poruke zloupotrebljavaju naziv njihove platforme.",
+      "izvori": [
+        "putarina-sms-februar-1",
+        "putarina-sms-februar-2"
+      ],
+      "forum": [
+        {
+          "red": 251,
+          "url": "https://bezbedanbalkan.net/thread-1833.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "putarina-sms-februar-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "mup-lazni-pozivi",
+      "datum": "2025-11",
+      "naslov": "Lažni sudski nalozi i pozivi slati mejlom",
+      "institucija": "MUP i tužilaštvo za visokotehnološki kriminal",
+      "sektor": "Unutrašnji poslovi",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "postojeći",
+      "redovi": [
+        289
+      ],
+      "sazetak": "Nacionalni CERT i MUP upozorili su da građani dobijaju lažne službene mejlove i dokumente koji se predstavljaju kao prepiska policije i tužilaštva.",
+      "izvori": [
+        "mup-lazni-pozivi-1",
+        "mup-lazni-pozivi-2"
+      ],
+      "forum": [
+        {
+          "red": 289,
+          "url": "https://bezbedanbalkan.net/thread-2153.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "mup-lazni-pozivi-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "airserbia-nadoknada",
+      "datum": "2025-10",
+      "naslov": "Putnicima nuđena lažna nadoknada troškova",
+      "institucija": "Air Serbia",
+      "sektor": "Saobraćaj",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "postojeći",
+      "redovi": [
+        288
+      ],
+      "sazetak": "Nacionalni CERT dokumentovao je stranicu koja je koristila ime avio-kompanije i putnicima nudila navodnu nadoknadu troškova.",
+      "izvori": [
+        "airserbia-nadoknada-1"
+      ],
+      "forum": [
+        {
+          "red": 288,
+          "url": "https://bezbedanbalkan.net/thread-2147.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "airserbia-nadoknada-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "sef-lazna-posta",
+      "datum": "2022-11",
+      "naslov": "Korisnici eFaktura upozoreni na zlonamernu poruku",
+      "institucija": "Ministarstvo finansija",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javno upozorenje",
+      "poklapanje": "postojeći",
+      "redovi": [
+        23
+      ],
+      "sazetak": "Ministarstvo je 24. novembra obavestilo korisnike da poruka prikazana kao obaveštenje eFaktura nije poslata sa njegovog naloga.",
+      "izvori": [
+        "sef-lazna-posta-1",
+        "sef-lazna-posta-2"
+      ],
+      "forum": [
+        {
+          "red": 23,
+          "url": "https://bezbedanbalkan.net/thread-280.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Omogućiti proveru obaveštenja preko zvaničnog kanala institucije i objaviti postupak za prijavu sumnjive poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno upozorenje dokumentuje pokušaj obmane. Broj oštećenih i ostvareni gubitak nisu utvrđeni u citiranim izvorima.",
+        "izvor": "sef-lazna-posta-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "telekom-msat",
+      "datum": "2026-03",
+      "naslov": "Objavljeni podaci iz evidencije m:SAT TV-a",
+      "institucija": "Telekom Srbija",
+      "sektor": "Telekomunikacije",
+      "nivo": "Republički",
+      "vrsta": "Privatnost",
+      "posledica": "Izlaganje podataka",
+      "potvrda": "Analiza podataka",
+      "poklapanje": "postojeći",
+      "redovi": [
+        305
+      ],
+      "sazetak": "SHARE je u objavljenoj bazi izbrojao 338.934 različita matična broja. N1 prenosi da baza ima 688.884 unosa iz 151 grada i opštine. RSE je izvestio o pokretanju postupaka tužilaštva i Poverenika.",
+      "izvori": [
+        "telekom-msat-1",
+        "telekom-msat-2",
+        "telekom-msat-3"
+      ],
+      "forum": [
+        {
+          "red": 305,
+          "url": "https://bezbedanbalkan.net/thread-2344.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Širok dokumentovan uticaj",
+      "mera": "Ograničiti pristup istoriji intervencija i ukloniti nepotrebne identifikatore iz beleški operatera.",
+      "procena": {
+        "tip": "Privatnost",
+        "kriterijum": "Masovna izloženost",
+        "razlog": "Analiza pokazuje masovnu izloženost prema broju različitih matičnih brojeva. Više unosa može da se odnosi na istu osobu.",
+        "izvor": "telekom-msat-1",
+        "utvrdjenaStetaRSD": null
+      },
+      "brojOsoba": 338934
+    },
+    {
+      "id": "stipendije-2026",
+      "datum": "2026-08-28",
+      "naslov": "Portal za kredite i stipendije prikazivao obaveštenje umesto usluge",
+      "institucija": "Ministarstvo prosvete",
+      "sektor": "Obrazovanje",
+      "nivo": "Republički",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Prekid usluge",
+      "potvrda": "Medijski izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        377
+      ],
+      "sazetak": "Nakon prijave sumnje na napad, Ministarstvo je saopštilo da je preduzelo zaštitne mere i da smatra podatke bezbednim. Novinari su 28. avgusta na portalu zatekli obaveštenje o unapređenju sistema.",
+      "izvori": [
+        "stipendije-n1",
+        "stipendije-ne"
+      ],
+      "forum": [
+        {
+          "red": 377,
+          "url": "https://bezbedanbalkan.net/thread-2705.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Objaviti status dostupnosti i rezervni način podnošenja zahteva dok je portal van funkcije.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "U trenutku provere portal je prikazivao obaveštenje o privremenoj nedostupnosti. Tvrdnja o broju kompromitovanih dosijea ostaje sporna.",
+        "izvor": "stipendije-ne",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "air-srbija-jul",
+      "datum": "2025-07",
+      "naslov": "Napad odložio izdavanje junskih obračunskih listića",
+      "institucija": "Air Serbia",
+      "sektor": "Saobraćaj",
+      "nivo": "Republički",
+      "vrsta": "Sajber napad",
+      "posledica": "Odložena usluga",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        278
+      ],
+      "sazetak": "Kompanija je za RSE potvrdila sajber napad. Prema internim dopisima o kojima izveštavaju mediji, zaposlenima je odloženo izdavanje obračunskih listića za jun. Nema potvrde da su zbog ovog zastoja kasnile zarade ili otkazani letovi.",
+      "izvori": [
+        "air-srbija-jul-1",
+        "air-srbija-jul-2"
+      ],
+      "forum": [
+        {
+          "red": 278,
+          "url": "https://bezbedanbalkan.net/thread-2022.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Obezbediti rezervni kanal za distribuciju obračunskih listića.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Interni dopis potvrđuje odlaganje listića. Nema dokaza da su zarade kasnile.",
+        "izvor": "air-srbija-jul-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "fss-gosti",
+      "datum": "2026-04",
+      "naslov": "Objavljeni identifikacioni podaci gostiju sportskog centra",
+      "institucija": "Fudbalski savez Srbije",
+      "sektor": "Sport",
+      "nivo": "Nacionalni sportski savez",
+      "vrsta": "Privatnost",
+      "posledica": "Izlaganje podataka",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        310
+      ],
+      "sazetak": "BBC je pregledao bazu gostiju hotela sportskog centra FSS i proverio deo podataka sa pogođenim osobama. Zabeleženo je skoro 47.000 unosa i više od 11.400 različitih identifikatora. FSS je potvrdio prijavu nadležnima i osporio da je napadnut njegov server. Savez je ovde obuhvaćen kao nacionalni sportski savez čiji je projekat centra podržala država.",
+      "izvori": [
+        "fss-gosti-1",
+        "fss-gosti-2"
+      ],
+      "forum": [
+        {
+          "red": 310,
+          "url": "https://bezbedanbalkan.net/thread-2397.html"
+        }
+      ],
+      "mesto": "Stara Pazova",
+      "uticaj": "Širok dokumentovan uticaj",
+      "mera": "Preispitati rok čuvanja isprava gostiju i obezbediti da gosti dobiju obaveštenje o povredi podataka.",
+      "procena": {
+        "tip": "Privatnost",
+        "kriterijum": "Masovna izloženost",
+        "razlog": "BBC je proverio deo podataka sa pogođenim ljudima. Broj različitih vrsta identifikatora nije precizan broj osoba.",
+        "izvor": "fss-gosti-1",
+        "utvrdjenaStetaRSD": null
+      },
+      "obim": "Više od 11.000 ljudi prema BBC-ju. U bazi je skoro 47.000 unosa i preko 11.400 različitih identifikatora."
+    },
+    {
+      "id": "prevoz-terminali",
+      "datum": "2026-05-24",
+      "naslov": "Neovlašćene poruke prikazane u vozilima gradskog prevoza",
+      "institucija": "Beogradski javni prevoz",
+      "sektor": "Saobraćaj",
+      "nivo": "Lokalni",
+      "vrsta": "Promena sadržaja ili domena",
+      "posledica": "Izmenjen sadržaj",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        331
+      ],
+      "sazetak": "Dnevnik.hr je zabeležio pojavu neuobičajenih poruka sa potpisom grupe INF na ekranima vozila u Beogradu. Nema potvrde o prekidu vožnje ili broju zahvaćenih vozila.",
+      "izvori": [
+        "prevoz-terminali-1",
+        "prevoz-terminali-2"
+      ],
+      "forum": [
+        {
+          "red": 331,
+          "url": "https://bezbedanbalkan.net/thread-2484.html"
+        }
+      ],
+      "mesto": "Beograd",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Ograničiti prava za slanje poruka terminalima i čuvati evidenciju svakog slanja.",
+      "procena": {
+        "tip": "Integritet sadržaja",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Prikaz poruka u vozilima potvrđen je izvan foruma. Obustava saobraćaja nije utvrđena.",
+        "izvor": "prevoz-terminali-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "filozofski-nis-napadi",
+      "datum": "2026-06",
+      "naslov": "Na sajtu fakulteta prikazan kladioničarski sadržaj",
+      "institucija": "Filozofski fakultet Univerziteta u Nišu",
+      "sektor": "Obrazovanje",
+      "nivo": "Republički",
+      "vrsta": "Sajber napad",
+      "posledica": "Izmenjen sadržaj",
+      "potvrda": "Javni izvor",
+      "poklapanje": "moguće poklapanje",
+      "redovi": [
+        381
+      ],
+      "sazetak": "Istraživač fakulteta rekao je agenciji Beta da je prvi od pet napada izmenio sadržaj sajta, a da su naredni ugrozili službenu poštu i opremu. Forumski naslov opisuje sličnu promenu na istom domenu; tačan odnos dve objave ostaje otvoren.",
+      "izvori": [
+        "filozofski-nis-napadi-1"
+      ],
+      "forum": [
+        {
+          "red": 381,
+          "url": "https://bezbedanbalkan.net/thread-2725.html"
+        }
+      ],
+      "mesto": "Niš",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uspostaviti nadzor promena zvaničnih stranica i postupak vraćanja proverene verzije.",
+      "procena": {
+        "tip": "Integritet sadržaja",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Izjava zaposlenog fakulteta potvrđuje vidljivu izmenu sadržaja sajta.",
+        "izvor": "filozofski-nis-napadi-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "nbs-dina-2022",
+      "datum": "2022-11-22",
+      "naslov": "Lažna nagradna igra za korisnike Dina kartice",
+      "institucija": "Narodna banka Srbije",
+      "sektor": "Bankarstvo",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        22
+      ],
+      "sazetak": "NBS je identifikovala lažnu stranicu koja je koristila njen naziv i logo i od korisnika tražila finansijske podatke. Oštećeni korisnici i gubitak nisu utvrđeni u navedenim izvorima.",
+      "izvori": [
+        "nbs-dina-2022-1",
+        "nbs-dina-2022-2"
+      ],
+      "forum": [
+        {
+          "red": 22,
+          "url": "https://bezbedanbalkan.net/thread-279.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Prijavljivati lažne profile platformi i korisnicima omogućiti proveru promocija na zvaničnom kanalu.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Izvor potvrđuje obmanjujuću kampanju. Iznos štete i broj žrtava nisu utvrđeni.",
+        "izvor": "nbs-dina-2022-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "eps-fising-mart",
+      "datum": "2025-03",
+      "naslov": "Mejlovi upućivali korisnike na lažnu stranicu EPS-a",
+      "institucija": "EPS",
+      "sektor": "Energetika",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Javni izvor",
+      "poklapanje": "postojeći",
+      "redovi": [
+        259
+      ],
+      "sazetak": "EPS i Nacionalni CERT evidentirali su kampanju prikupljanja ličnih i finansijskih podataka. Upozorenje iz marta 2025. vremenski je odvojeno od lažnih računa prijavljenih u septembru 2026.",
+      "izvori": [
+        "eps-fising-mart-1",
+        "eps-fising-mart-2"
+      ],
+      "forum": [
+        {
+          "red": 259,
+          "url": "https://bezbedanbalkan.net/thread-1861.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "U korisničkom portalu objaviti način provere primljene poruke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Izvor potvrđuje obmanjujuću kampanju. Iznos štete i broj žrtava nisu utvrđeni.",
+        "izvor": "eps-fising-mart-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "posta-carina-gubitak",
+      "datum": "2022-12",
+      "naslov": "Lažna naplata carine dovela do terećenja od 340.000 dinara",
+      "institucija": "Pošta Srbije (zloupotreba imena)",
+      "sektor": "Poštanske usluge",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Terećenje računa",
+      "potvrda": "Javni izvor",
+      "poklapanje": "tematska veza",
+      "redovi": [
+        21
+      ],
+      "sazetak": "RTS i Novosti beleže slučaj Beograđanina kome je posle SMS poruke o carini skinuto 340.000 dinara. Iznos se odnosi na račun jednog korisnika. Forumska tema opisuje obrazac prevare, a identitet konkretnog događaja nije utvrđen iz tabele.",
+      "izvori": [
+        "posta-carina-gubitak-1",
+        "posta-carina-gubitak-2"
+      ],
+      "forum": [
+        {
+          "red": 21,
+          "url": "https://bezbedanbalkan.net/thread-250.html"
+        }
+      ],
+      "mesto": "Beograd",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Omogućiti proveru svih naknada za pošiljku kroz zvanično praćenje i brzo osporavanje transakcije kod banke.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Mediji dokumentuju terećenje računa jedne osobe. Konačan gubitak nakon eventualne nadoknade nije poznat.",
+        "izvor": "posta-carina-gubitak-1",
+        "utvrdjenaStetaRSD": null
+      },
+      "finansijskiPodatak": "340.000 RSD skinuto sa jednog računa prema medijskom izveštaju; eventualan povraćaj nije utvrđen."
+    },
+    {
+      "id": "gsp-pracenje-maj",
+      "datum": "2026-05",
+      "naslov": "Sporni obračun polazaka GSP-a posle problema sa praćenjem vozila",
+      "institucija": "GSP Beograd",
+      "sektor": "Saobraćaj",
+      "nivo": "Lokalni",
+      "vrsta": "Problem u radu sistema",
+      "posledica": "Nepriznati polasci",
+      "potvrda": "Navod CLS koji prenose mediji",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Prema Centru za lokalnu samoupravu, usled nepouzdanog praćenja vozila deo obavljenih polazaka nije priznat u majskom obračunu. CLS procenjuje uskraćene isplate na oko 70 miliona dinara. Iznos nije nezavisno potvrđen konačnim obračunom.",
+      "izvori": [
+        "gsp-pracenje-maj-1",
+        "gsp-pracenje-maj-2"
+      ],
+      "forum": [],
+      "mesto": "Beograd",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uporediti zapise praćenja sa nezavisnom evidencijom polazaka i dokumentovati rešene prigovore.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Prema Centru za lokalnu samoupravu, usled nepouzdanog praćenja vozila deo obavljenih polazaka nije priznat u majskom obračunu. CLS procenjuje uskraćene isplate na oko 70 miliona dinara. Iznos nije nezavisno potvrđen konačnim obračunom.",
+        "izvor": "gsp-pracenje-maj-1",
+        "utvrdjenaStetaRSD": null
+      },
+      "finansijskiPodatak": "Oko 70 miliona RSD nepriznatih isplata prema proceni CLS za maj. Konačan obračun nije potvrđen."
+    },
+    {
+      "id": "becej-sportski-centar",
+      "datum": "2026-11",
+      "naslov": "Nedostupan sajt sportskog centra sa virtuelnom turom",
+      "institucija": "Sportski centar Đorđe Predin Badža",
+      "sektor": "Sport",
+      "nivo": "Lokalni",
+      "vrsta": "Problem u radu sistema",
+      "posledica": "Prekid usluge",
+      "potvrda": "Javni izvor",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Bečejski mozaik je više puta proverio da građani ne mogu da otvore sajt. Centar je to pripisao izmenama serverskih parametara. Za postavljanje ture plaćeno je 98.000 dinara; iznos je vrednost ugovora.",
+      "izvori": [
+        "becej-sportski-centar-1"
+      ],
+      "forum": [],
+      "mesto": "Bečej",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Posle izmene konfiguracije proveriti dostupnost sajta spolja i sačuvati prethodnu ispravnu konfiguraciju.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Bečejski mozaik je više puta proverio da građani ne mogu da otvore sajt. Centar je to pripisao izmenama serverskih parametara. Za postavljanje ture plaćeno je 98.000 dinara; iznos je vrednost ugovora.",
+        "izvor": "becej-sportski-centar-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "becej-turizam-domen",
+      "datum": "2025-07",
+      "naslov": "Turistička organizacija izgubila kontrolu nad adresom sajta",
+      "institucija": "Turistička organizacija opštine Bečej",
+      "sektor": "Turizam",
+      "nivo": "Lokalni",
+      "vrsta": "Promena sadržaja ili domena",
+      "posledica": "Gubitak kontrole nad domenom",
+      "potvrda": "Javni izvor",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Registracija je istekla u julu 2025, a u avgustu je domen registrovalo fizičko lice. Bečejski mozaik je u februaru 2026. utvrdio da opština i dalje upućuje građane na tu adresu.",
+      "izvori": [
+        "becej-turizam-domen-1"
+      ],
+      "forum": [],
+      "mesto": "Bečej",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Odrediti odgovornu osobu za obnovu domena i redovno proveravati linkove na sajtu opštine.",
+      "procena": {
+        "tip": "Integritet sadržaja",
+        "kriterijum": "Konkretna posledica",
+        "razlog": "Registracija je istekla u julu 2025, a u avgustu je domen registrovalo fizičko lice. Bečejski mozaik je u februaru 2026. utvrdio da opština i dalje upućuje građane na tu adresu.",
+        "izvor": "becej-turizam-domen-1",
+        "utvrdjenaStetaRSD": null
+      }
+    }
+  ],
+  [
+    {
+      "id": "rgz-2022-1",
+      "izdavac": "RGZ",
+      "url": "https://www.rgz.gov.rs/content/docs/000/000/006/RGZ%20info-2022-06-07.pdf#page=2",
+      "objavljeno": null
+    },
+    {
+      "id": "rgz-2022-2",
+      "izdavac": "Freedom House",
+      "url": "https://freedomhouse.org/sr/country/serbia/freedom-net/2023",
+      "objavljeno": null
+    },
+    {
+      "id": "rts-2023-1",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/5281836/otezan-rad-sajta-i-aplikacije-rts-a-zbog-napada-velikih-razmera-na-server.html",
+      "objavljeno": "2023-09-30"
+    },
+    {
+      "id": "eps-2023-1",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/5336859/na-meti-hakerskih-napada-i-velike-kompanije--kako-se-dogadjaju-i-treba-li-da-strahujemo-od-kradje-podataka.html",
+      "objavljeno": "2023-12-29"
+    },
+    {
+      "id": "eps-2023-2",
+      "izdavac": "EPS",
+      "url": "https://www.eps.rs/lat/vesti/Stranice/decembarski-racuni.aspx",
+      "objavljeno": null
+    },
+    {
+      "id": "sef-eid-2024-1",
+      "izdavac": "eFaktura",
+      "url": "https://www.efaktura.gov.rs/vest/2121",
+      "objavljeno": "2024-01-26"
+    },
+    {
+      "id": "ezdravlje-2024-1",
+      "izdavac": "eZdravlje",
+      "url": "https://hepor.e-zdravlje.gov.rs/help",
+      "objavljeno": null
+    },
+    {
+      "id": "sef-pdv-2024-1",
+      "izdavac": "Forbes Srbija",
+      "url": "https://forbes.n1info.rs/novac/sta-se-krije-iza-obavestenja-ministarstva-finansija-sef-i-dalje-bez-resenja-za-nove-obaveze/",
+      "objavljeno": "2024-10-11"
+    },
+    {
+      "id": "pravosudje-2025-1",
+      "izdavac": "Vlada Srbije",
+      "url": "https://www.srbija.gov.rs/vest/894997/ministarstvo-pravde-meta-hakerskih-napada.php",
+      "objavljeno": "2025-07-11"
+    },
+    {
+      "id": "pravosudje-2025-2",
+      "izdavac": "Vlada Srbije",
+      "url": "https://www.srbija.gov.rs/vest/898639/vracanje-pravosudnog-informacionog-sistema-u-pun-radni-rezim.php",
+      "objavljeno": "2025-07-28"
+    },
+    {
+      "id": "sef-epp-2025-1",
+      "izdavac": "eFaktura",
+      "url": "https://www.efaktura.gov.rs/vest/9028/obavestenje-za-korisnike.php",
+      "objavljeno": "2025-10-08"
+    },
+    {
+      "id": "mala-matura-2026-1",
+      "izdavac": "Radar",
+      "url": "https://radar.nova.rs/drustvo/mala-matura-obmana-javnosti-tacnim-podacima/",
+      "objavljeno": null
+    },
+    {
+      "id": "rfzo-2026-1",
+      "izdavac": "Radio Slobodna Evropa",
+      "url": "https://www.slobodnaevropa.org/a/hakeri-licni-podaci-gradjani-lekari-srbija-pacijenti-/33875756.html",
+      "objavljeno": "2026-10-13"
+    },
+    {
+      "id": "subotica-2024-1",
+      "izdavac": "Grad Subotica",
+      "url": "https://hr.subotica.ls.gov.rs/priopcenje-za-javnost/",
+      "objavljeno": null
+    },
+    {
+      "id": "novi-sad-2020-1",
+      "izdavac": "Freedom House",
+      "url": "https://freedomhouse.org/sr/country/serbia/freedom-net/2022",
+      "objavljeno": null
+    },
+    {
+      "id": "javni-dug-2021-1",
+      "izdavac": "Freedom House",
+      "url": "https://freedomhouse.org/sr/country/serbia/freedom-net/2022",
+      "objavljeno": null
+    },
+    {
+      "id": "subotica-2024-2",
+      "izdavac": "RTV",
+      "url": "https://www.rtv.rs/sr_ci/vojvodina/backa/hakeri-napali-informacioni-sistem-gradske-kuce-u-subotici_1514534.html",
+      "objavljeno": "2024-02-05"
+    },
+    {
+      "id": "privatizacija-2014-0",
+      "izdavac": "OEBS / SHARE",
+      "url": "https://cdn.osce.org/sites/default/files/f/documents/b/b/272206.pdf#page=19",
+      "objavljeno": null
+    },
+    {
+      "id": "privatizacija-2014-1",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/2562344/.html?print=true",
+      "objavljeno": "2016-12-15"
+    },
+    {
+      "id": "dnevnik-2026-0",
+      "izdavac": "Ministarstvo prosvete",
+      "url": "https://prosveta.gov.rs/vesti/tehnicka-nadogradnja-esdnevnika/?pismo=lat",
+      "objavljeno": "2026-12-03"
+    },
+    {
+      "id": "dnevnik-2026-1",
+      "izdavac": "N1",
+      "url": "https://n1info.rs/vesti/elektronski-dnevnik-i-dalje-ne-radi-kraj-polugodista-se-blizi-nastavnici-zabrinuti-ministarstvo-bez-odgovora/",
+      "objavljeno": "2026-12-05"
+    },
+    {
+      "id": "purs-2026-0",
+      "izdavac": "Poreska uprava",
+      "url": "https://www.purs.gov.rs/odnosi-s-javnoscu/Strana2/Strana6/4608685/obavestenje-o-pokusajima-zloupotrebe-elektronske-poste-u-ime-poreske-uprave-republike-srbije.html",
+      "objavljeno": "2026-10-19"
+    },
+    {
+      "id": "purs-2026-1",
+      "izdavac": "GENGE",
+      "url": "https://genge.rs/vesti/poreska-uprava-upozorenje-lazni-mejlovi-oktobar-2026",
+      "objavljeno": null
+    },
+    {
+      "id": "stedionica-2026-0",
+      "izdavac": "Poštanska štedionica",
+      "url": "https://www.posted.co.rs/o-nama/prevarne-radnje.html",
+      "objavljeno": null
+    },
+    {
+      "id": "stedionica-2026-1",
+      "izdavac": "Euronews Srbija",
+      "url": "https://www.euronews.rs/srbija/drustvo/254882/postanska-stedionica-upozorila-na-sms-fising-prevare/vest",
+      "objavljeno": "2026-12-03"
+    },
+    {
+      "id": "sertifikat-2021-0",
+      "izdavac": "Nacionalni CERT",
+      "url": "https://www.cert.rs/obavestenje/744-Fi%C5%A1ing-kampanja-kojom-se-zloupotrebljava-pandemija-COVID-19.html",
+      "objavljeno": null
+    },
+    {
+      "id": "rgz-oporavak",
+      "izdavac": "RTS · povratak službi u pun kapacitet",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/4881701/katastar.html",
+      "objavljeno": null
+    },
+    {
+      "id": "eporezi-startit",
+      "izdavac": "Startit",
+      "url": "https://startit.rs/u-dve-godine-poreska-uprava-10-puta-pomerala-rok-za-prijavu-pdv-a-zbog-pada-portala-eporezi/",
+      "objavljeno": "2019-04-01"
+    },
+    {
+      "id": "apr-rse",
+      "izdavac": "Radio Slobodna Evropa",
+      "url": "https://www.slobodnaevropa.org/a/sajt-apr-sajber-napad/32336304.html",
+      "objavljeno": "2023-03-27"
+    },
+    {
+      "id": "apr-tanjug",
+      "izdavac": "Tanjug · oporavak servisa",
+      "url": "https://www.tanjug.rs/ekonomija/srbija/21702/ponovo-je-omogucen-pristup-veb-servisu-apr-nakon-distibutivnog-napada-na-njega/vest",
+      "objavljeno": "2023-03-28"
+    },
+    {
+      "id": "einspektor-dri",
+      "izdavac": "DRI · izveštaj (direktan link nedostupan pri proveri)",
+      "url": "https://www.dri.rs/izvestaj/16714",
+      "objavljeno": null
+    },
+    {
+      "id": "einspektor-tanjug",
+      "izdavac": "Tanjug",
+      "url": "https://www.tanjug.rs/ekonomija/srbija/302650/dri-oko-350-miliona-dinara-izdvojeno-za-sistem-e-inspektor-vodeno-11-odsto-inspekcijskih-nadzora/vest",
+      "objavljeno": "2026-12-01"
+    },
+    {
+      "id": "einspektor-n1",
+      "izdavac": "N1",
+      "url": "https://n1info.rs/biznis/dri-za-sistem-e-inspektor-izdvojeno-oko-350-miliona-dinara-a-kroz-njega-vodjeno-samo-11-odsto-svih-nadzora/",
+      "objavljeno": "2026-12-01"
+    },
+    {
+      "id": "rgz-rts-zastoj",
+      "izdavac": "RTS · obustava rada",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/4851416/katastar-do-daljeg-ne-radi-zbog-hakerskih-napada.html",
+      "objavljeno": null
+    },
+    {
+      "id": "rgz-birn",
+      "izdavac": "BIRN · istraga",
+      "url": "https://birn.rs/hakeri-imali-pristup-mejlovima-zaposlenih-u-katastru-srbije-strucnjaci-kazu-da-opasnost-jos-nije-prosla/",
+      "objavljeno": null
+    },
+    {
+      "id": "eps-rse-ucena",
+      "izdavac": "Radio Slobodna Evropa · ucena",
+      "url": "https://www.slobodnaevropa.org/a/srbija-elektroprivreda-hakeri-ucena/32751103.html",
+      "objavljeno": null
+    },
+    {
+      "id": "pravosudje-rgz",
+      "izdavac": "RGZ · obaveštenje Ministarstva pravde",
+      "url": "https://www.rgz.gov.rs/vesti/obave%C5%A1tenje-ministarstvo-pravde-intenzivno-radi-na-vra%C4%87anju-ikt-sistema-u-rad",
+      "objavljeno": null
+    },
+    {
+      "id": "pravosudje-euronews",
+      "izdavac": "Euronews Srbija",
+      "url": "https://www.euronews.rs/srbija/drustvo/181299/pravosudni-sistem-pod-napadom-rad-otezan-danima/vest",
+      "objavljeno": null
+    },
+    {
+      "id": "eps-lazni-racuni-1",
+      "izdavac": "EPS",
+      "url": "https://www.eps.rs/lat/vesti/Stranice/lazne-elektronske-poruke.aspx",
+      "objavljeno": null
+    },
+    {
+      "id": "eps-lazni-racuni-2",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/6051246/.html?print=true",
+      "objavljeno": null
+    },
+    {
+      "id": "parking-sms-bg-1",
+      "izdavac": "Grad Beograd",
+      "url": "https://www.beograd.rs/lat/beoinfo-vesti/a115526/Upozorenje-Parking-servisa-na-prevaru.html",
+      "objavljeno": null
+    },
+    {
+      "id": "parking-sms-bg-2",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/6032692/.html?print=true",
+      "objavljeno": null
+    },
+    {
+      "id": "rgz-mejlovi-uplata-1",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/hronika/6008850/elektronske-prevare-apel-mup-poruke-rgz.html",
+      "objavljeno": null
+    },
+    {
+      "id": "rgz-mejlovi-uplata-2",
+      "izdavac": "Blic",
+      "url": "https://www.blic.rs/biznis/vesti/mup-upozorava-na-lazne-mejlove-u-ime-rgz-gradjanima-i-firmama-traze-uplatu-novca/fpztx7b",
+      "objavljeno": null
+    },
+    {
+      "id": "rfzo-obnova-1",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/5979793/sms-prevare-fising-rfzo.html",
+      "objavljeno": null
+    },
+    {
+      "id": "rfzo-obnova-2",
+      "izdavac": "RTV",
+      "url": "https://rtv.rs/sr_lat/drustvo/mup-upozorava-na-novu-sms-prevaru-sa-zdravstvenim-karticama-rfzo_1724118.html",
+      "objavljeno": null
+    },
+    {
+      "id": "mup-kazne-april-1",
+      "izdavac": "Tanjug",
+      "url": "https://www.tanjug.rs/srbija/drustvo/245883/uprava-saobracajne-policije-upozorava-na-lazne-sms-poruke-o-navodnim-kaznama/vest",
+      "objavljeno": null
+    },
+    {
+      "id": "mup-kazne-april-2",
+      "izdavac": "RTV",
+      "url": "https://www.rtv.rs/sr_lat/drustvo/uprava-saobracajne-policije-upozorava-na-lazne-sms-poruke-o-navodnim-kaznama_1708321.html",
+      "objavljeno": null
+    },
+    {
+      "id": "putarina-sms-februar-1",
+      "izdavac": "24sedam",
+      "url": "https://24sedam.rs/biznis/privreda/370839/fising-prevara-sms-za-dug-za-putarinu/vest",
+      "objavljeno": null
+    },
+    {
+      "id": "putarina-sms-februar-2",
+      "izdavac": "Informacija.rs",
+      "url": "https://www.informacija.rs/Vesti/JP-Putevi-Srbije-upozorava-na-pokusaje-prevare-putem-SMS-poruka.html",
+      "objavljeno": null
+    },
+    {
+      "id": "mup-lazni-pozivi-1",
+      "izdavac": "Nacionalni CERT",
+      "url": "https://www.cert.rs/rs/obavestenje/1476-Aktuelna-fi%C5%A1ing-kampanja-u-kojoj-se-gra%C4%91anima-%C5%A1alju-la%C5%BEni-mejlovi-kao-zvani%C4%8Dna-prepiska-dr%C5%BEavnih-organa.html",
+      "objavljeno": null
+    },
+    {
+      "id": "mup-lazni-pozivi-2",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/hronika/5822909/.html?print=true",
+      "objavljeno": null
+    },
+    {
+      "id": "airserbia-nadoknada-1",
+      "izdavac": "Nacionalni CERT",
+      "url": "https://www.cert.rs/obavestenje/1453-Fi%C5%A1ing-kampanja-koja-zloupotrebljava-naziv-kompanije-Air-Serbia.html",
+      "objavljeno": null
+    },
+    {
+      "id": "sef-lazna-posta-1",
+      "izdavac": "eFaktura",
+      "url": "https://www.efaktura.gov.rs/vest/1483/vazno-obavestenje-maliciozna-poruka-elektronske-poste.php",
+      "objavljeno": null
+    },
+    {
+      "id": "sef-lazna-posta-2",
+      "izdavac": "Paragraf",
+      "url": "https://www.paragraf.rs/dnevne-vesti/241122/241122-vest16.html",
+      "objavljeno": null
+    },
+    {
+      "id": "telekom-msat-1",
+      "izdavac": "SHARE fondacija",
+      "url": "https://sharefoundation.info/podaci-u-magli-ugrozavanje-privatnosti-bez-odgovornosti/",
+      "objavljeno": null
+    },
+    {
+      "id": "telekom-msat-2",
+      "izdavac": "N1",
+      "url": "https://n1info.rs/biznis/pogodjena-cela-srbija-kompromitovani-podaci-338934-korisnika-iz-151-grada-sta-jos-pise-u-analizi-share-fondacije-o-slucaju-telekom/",
+      "objavljeno": null
+    },
+    {
+      "id": "telekom-msat-3",
+      "izdavac": "Radio Slobodna Evropa",
+      "url": "https://www.slobodnaevropa.org/a/srbija-hakovanje-telekom-licni-podaci/33710015.html",
+      "objavljeno": null
+    },
+    {
+      "id": "stipendije-n1",
+      "izdavac": "N1",
+      "url": "https://n1info.rs/vesti/ministarstvo-za-n1-o-hakerskom-napadu-podaci-ucenika-i-studenata-koji-su-podneli-zahteve-za-kredite-ili-stipendije-bezbedni/",
+      "objavljeno": "2026-08-28"
+    },
+    {
+      "id": "stipendije-ne",
+      "izdavac": "Nova ekonomija",
+      "url": "https://novaekonomija.rs/vesti-iz-zemlje/potencijalno-hakovanje-portala-za-studentske-kredite-i-stipendije-ministarstvo-tvrdi-da-su-podaci-bezbedni",
+      "objavljeno": "2026-08-28"
+    },
+    {
+      "id": "air-srbija-jul-1",
+      "izdavac": "Netokracija",
+      "url": "https://www.netokracija.rs/er-srbija-hakerski-napad-224047",
+      "objavljeno": null
+    },
+    {
+      "id": "air-srbija-jul-2",
+      "izdavac": "Radio Slobodna Evropa",
+      "url": "https://www.slobodnaevropa.org/a/er-srbija-sajber-napad/33476939.html",
+      "objavljeno": "2025-07-17"
+    },
+    {
+      "id": "fss-gosti-1",
+      "izdavac": "BBC na srpskom / Danas",
+      "url": "https://www.danas.rs/bbc-news-serbian/bbc-istrazuje-iz-baze-fudbalskog-saveza-srbije-ukradeni-licni-podaci-vise-od-11-000-ljudi/",
+      "objavljeno": null
+    },
+    {
+      "id": "fss-gosti-2",
+      "izdavac": "RTS / vesti.rs · veza centra sa državom",
+      "url": "https://www.vesti.rs/Sport/Potpisan-ugovor-o-izgradnji-Sportskog-centra-FSS-2.html",
+      "objavljeno": "2008-12-26"
+    },
+    {
+      "id": "prevoz-terminali-1",
+      "izdavac": "Dnevnik.hr",
+      "url": "https://dnevnik.hr/vijesti/hrvatska/hakirana-stranica-ministarstva-smrt-ustasama-zivela-velika-srbija---982050.html",
+      "objavljeno": "2026-05-25"
+    },
+    {
+      "id": "prevoz-terminali-2",
+      "izdavac": "Euronews Srbija · naknadno policijsko saopštenje",
+      "url": "https://www.euronews.rs/srbija/aktuelno/240220/klik-i-hakeri-su-unutra-mup-otkriva-kako-da-sprecite-napad/vest",
+      "objavljeno": null
+    },
+    {
+      "id": "filozofski-nis-napadi-1",
+      "izdavac": "Beta / Serbian News Media",
+      "url": "https://snm.rs/sajt-filozofskog-fakulteta-u-nisu-na-meti-hakerskih-napada-posle-odluke-upravnog-suda/",
+      "objavljeno": "2026-06-19"
+    },
+    {
+      "id": "nbs-dina-2022-1",
+      "izdavac": "Narodna banka Srbije",
+      "url": "https://nbs.rs/sr/scripts/showcontent/index.html?id=18562",
+      "objavljeno": "2022-11-22"
+    },
+    {
+      "id": "nbs-dina-2022-2",
+      "izdavac": "021",
+      "url": "https://www.021.rs/info/srbija/323618/narodna-banka-srbije-upozorila-na-prevaru-na-fejsbuku-cilja-korisnike-dina-kartice",
+      "objavljeno": null
+    },
+    {
+      "id": "eps-fising-mart-1",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/5665914/eps-pokusaj-prevare-ne-unosite-licne-podatke-na-laznom-sajtu-.html",
+      "objavljeno": "2025-03-04"
+    },
+    {
+      "id": "eps-fising-mart-2",
+      "izdavac": "Nacionalni CERT",
+      "url": "https://cert.rs/rs/obavestenje/1350-Fi%C5%A1ing-kampanja-poku%C5%A1aj-zloupotrebe-imena-%E2%80%9EElektroprivreda-Srbije%E2%80%9C.html",
+      "objavljeno": null
+    },
+    {
+      "id": "posta-carina-gubitak-1",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/5046420/.html?print=true",
+      "objavljeno": "2022-12-14"
+    },
+    {
+      "id": "posta-carina-gubitak-2",
+      "izdavac": "Novosti",
+      "url": "https://www.novosti.rs/amp/ekonomija/vesti/1178379/upecan-lazne-stranice-poste-beogradjaninu-fising-prevaranti-interneta-skinuli-bankovne-kartice-340-000-dinara",
+      "objavljeno": null
+    },
+    {
+      "id": "gsp-pracenje-maj-1",
+      "izdavac": "N1 · saopštenje CLS",
+      "url": "https://n1info.rs/vesti/cls-gsp-beograd-70-miliona-dinara-sistem-pracenje-vozila/",
+      "objavljeno": "2026-06-13"
+    },
+    {
+      "id": "gsp-pracenje-maj-2",
+      "izdavac": "Danas · saopštenje CLS",
+      "url": "https://www.danas.rs/vesti/ekonomija/centar-za-lokalnu-samoupravu-gsp-beograd-ostecen-za-70-miliona-dinara-u-maju/",
+      "objavljeno": null
+    },
+    {
+      "id": "becej-sportski-centar-1",
+      "izdavac": "Bečejski mozaik",
+      "url": "https://becejski-mozaik.co.rs/virtuelna-tura-placena-98-000-dinara-sajt-ustanove-trenutno-nedostupan/",
+      "objavljeno": null
+    },
+    {
+      "id": "becej-turizam-domen-1",
+      "izdavac": "Bečejski mozaik",
+      "url": "https://becejski-mozaik.co.rs/fizicko-lice-preuzeo-domen-javnost-nije-obavestena/",
+      "objavljeno": null
+    },
+    {
+      "id": "eps-rse-bajina-basta",
+      "izdavac": "RSE · pregled objavljene dokumentacije",
+      "url": "https://www.slobodnaevropa.org/a/hidroelektrana-bajina-basta-hakerski-napad/33026495.html",
+      "objavljeno": "2024-07-09"
+    },
+    {
+      "id": "eps-danas-salteri",
+      "izdavac": "Danas · posledice po zaposlene i šaltere",
+      "url": "https://www.danas.rs/vesti/ekonomija/zbog-popravke-opreme-ostecene-u-hakerskom-napadu-deo-zaposlenih-u-eps-u-poslat-kuci-salteri-i-dalje-ne-rade-u-funkciji-za-koji-dan/",
+      "objavljeno": null
+    }
+  ]
+];
