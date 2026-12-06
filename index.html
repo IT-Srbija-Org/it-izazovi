@@ -59,10 +59,8 @@
 </dialog>
 <header>
   <div class="wrap">
-    <nav class="project-links" aria-label="Zajednice i repozitorijum">
-      <a href="https://itsrbija.org/"><span aria-hidden="true">🌐</span> ITsrbija.org</a>
-      <a href="https://bezbedanbalkan.net/"><span aria-hidden="true">💬</span> Forum Bezbedan Balkan</a>
-      <a href="https://github.com/IT-Srbija-Org/it-izazovi"><span aria-hidden="true">&lt;/&gt;</span> GitHub repozitorijum</a>
+    <nav class="project-links" aria-label="Repozitorijum">
+      <a class="github-link" href="https://github.com/IT-Srbija-Org/it-izazovi" aria-label="GitHub repozitorijum" title="GitHub repozitorijum"><img src="./assets/github.svg" alt="" width="24" height="24"></a>
     </nav>
     <h1>Javni sistemi pod lupom</h1>
     <p>Dokumentovani zastoji, sajber napadi i problemi sa podacima u javnom sektoru Srbije.</p>
@@ -102,10 +100,16 @@
     <h2 id="about-title">Zašto postoji ovaj izveštaj</h2>
     <p>Želimo da na jednom mestu okupimo važne, javno dokumentovane probleme sa IT sistemima u javnom sektoru Srbije. Iz tih slučajeva možemo da učimo, unapredimo način na koji planiramo i održavamo sisteme i posvetimo više pažnje i resursa njihovoj pouzdanosti i bezbednosti. To je sve važnije kako primena veštačke inteligencije raste.</p>
     <p>Pozivamo sve da dopune izveštaj. Ako znaš za slučaj koji nedostaje ili imaš ispravku, pošalji kratak opis, datum i link do javnog izvora. <a href="https://github.com/IT-Srbija-Org/it-izazovi/issues/new">Predloži dopunu na GitHubu</a>.</p>
-    <p>Hvala IT Zajednici Srbije i zajednici Bezbedan Balkan što daju prostor za razgovor o ovim temama. <a href="https://itsrbija.org/">IT Zajednica Srbije</a> · <a href="https://bezbedanbalkan.net/">Bezbedan Balkan</a></p>
     <p>Izvorni kod izveštaja je otvoren pod MIT licencom. <a href="./LICENSE">Tekst licence</a></p>
   </section>
 </main>
+<footer class="wrap project-footer">
+  <p>Hvala IT Zajednici Srbije i zajednici Bezbedan Balkan što daju prostor za razgovor o ovim temama.</p>
+  <nav class="project-links" aria-label="Zajednice">
+    <a href="https://itsrbija.org/" title="IT Zajednica Srbije"><img src="./assets/it-srbija.webp" alt="IT Zajednica Srbije" width="48" height="48"></a>
+    <a href="https://bezbedanbalkan.net/" title="Forum Bezbedan Balkan"><img src="./assets/bezbedan-balkan.png" alt="Forum Bezbedan Balkan" width="139" height="39"></a>
+  </nav>
+</footer>
 <script defer src="./lokalni-podaci.js"></script>
 <script defer src="./vendor/dist/d3.min.js"></script>
 <script defer src="./vendor/karta.js"></script>
