@@ -55,6 +55,12 @@ main { padding-block:20px 65px; }
 .mast-actions button { white-space:nowrap; }
 .community { color:#f2cc9c; font-weight:750; }
 #menu-open { background:#283f4e; color:white; border-color:#667881; }
+#sections-open { background:#283f4e; color:white; border-color:#667881; min-width:44px; min-height:44px; }
+#sections-menu { width:min(90vw, 26rem); border:1px solid var(--line); border-radius:.75rem; }
+#sections-menu::backdrop { background:#12232cb3; }
+.section-links { display:grid; padding:.5rem 0; }
+.section-links a { display:flex; align-items:center; min-height:44px; padding:.35rem .8rem; }
+main h2[id] { scroll-margin-top:80px; }
 button,input,select { min-height:44px; }
 #view-menu { padding:0; color:var(--ink); background:var(--paper); border:0; border-radius:16px; width:min(94vw,540px); max-height:90dvh; }
 #view-menu[open] { display:flex; flex-direction:column; }

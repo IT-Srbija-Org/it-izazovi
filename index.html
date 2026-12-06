@@ -43,7 +43,8 @@
   <span class="community">IT Zajednica Srbije</span>
   <div class="project-links mast-actions">
     <a class="github-link" href="https://github.com/IT-Srbija-Org/it-izazovi" aria-label="GitHub repozitorijum" title="GitHub repozitorijum"><img src="./assets/github.svg" alt="" width="24" height="24"></a>
-    <button id="menu-open" aria-haspopup="dialog" aria-controls="view-menu"><span aria-hidden="true">☰</span> Prikaz <span id="filter-total"></span></button>
+    <button id="menu-open" aria-haspopup="dialog" aria-controls="view-menu">Prikaz <span id="filter-total"></span></button>
+    <button id="sections-open" type="button" aria-haspopup="dialog" aria-controls="sections-menu" aria-label="Odeljci izveštaja"><span aria-hidden="true">☰</span></button>
   </div>
 </div></div>
 <dialog id="view-menu" aria-labelledby="menu-title">
@@ -60,6 +61,20 @@
   </div>
   <div class="menu-foot"><button id="clear" type="button">Poništi filtere</button><button id="menu-show">Prikaži rezultate</button></div>
 </dialog>
+<dialog id="sections-menu" aria-labelledby="sections-title">
+  <div class="menu-head">
+    <h2 id="sections-title">Odeljci izveštaja</h2>
+    <form method="dialog"><button type="submit">Zatvori</button></form>
+  </div>
+  <nav class="section-links" aria-label="Odeljci izveštaja">
+    <a href="#atlas-title">Vremenska linija</a>
+    <a href="#impact-title">Mapa dokumentovanih posledica</a>
+    <a href="#chart-title">Događaji po kategorijama</a>
+    <a href="#geo-title">Lokalni slučajevi</a>
+    <a href="#list-title">Dosijei događaja</a>
+    <a href="#about-title">Zašto postoji ovaj izveštaj</a>
+  </nav>
+</dialog>
 <header>
   <div class="wrap">
     <h1>Javni sistemi pod lupom</h1>
@@ -68,7 +83,7 @@
 </header>
 <main class="wrap">
   <section class="atlas" aria-labelledby="atlas-title">
-    <div class="atlas-head"><div><h2 id="atlas-title">Trag posledica kroz godine</h2>
+    <div class="atlas-head"><div><h2 id="atlas-title" tabindex="-1">Trag posledica kroz godine</h2>
     <p>Svaka tačka predstavlja jedan događaj. Izaberi je za izvore i posledice.</p></div><span id="period"></span></div>
     <div id="timeline" aria-label="Događaji po godini i uticaju"></div>
     <div class="story" id="spotlight" aria-live="polite"></div>
@@ -79,25 +94,25 @@
       <p>Metodološki oslonac za proveru kvaliteta podataka i ograničenja uzorka: <a href="https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf">Best Practices for Data Journalism</a>. <a href="./data/dogadjaji.json">Podaci i razlozi za svaku ocenu (JSON)</a>.</p>
     </details>
   </section>
-  <section class="chart impact"><h2>Mapa dokumentovanih posledica</h2>
+  <section class="chart impact"><h2 id="impact-title" tabindex="-1">Mapa dokumentovanih posledica</h2>
     <p>Broj događaja prema vrsti posledice i utvrđenom obimu. Izaberi broj za odgovarajuće dosijee. Ponovni izbor uklanja tu podelu.</p>
     <table><thead><tr><th scope="col">Posledica</th><th scope="col"><span aria-hidden="true">▰</span> Širok uticaj</th><th scope="col"><span aria-hidden="true">◆</span> Dokumentovana posledica</th><th scope="col"><span aria-hidden="true">○</span> Pokušaj</th></tr></thead><tbody id="impact-rows"></tbody></table>
   </section>
   <div class="comparison"><section class="chart" aria-labelledby="chart-title">
-    <div class="chart-head"><h2 id="chart-title">Događaji u zbirci</h2>
+    <div class="chart-head"><h2 id="chart-title" tabindex="-1">Događaji u zbirci</h2>
     </div>
     <div class="bars" id="bars"></div>
   </section>
-  <section class="chart geo"><h2>Lokalni slučajevi</h2><div id="map"></div><p class="muted">Tačke označavaju mesto događaja. Izaberi grad za filtriranje.</p><small>Podloga · Natural Earth</small></section></div>
+  <section class="chart geo"><h2 id="geo-title" tabindex="-1">Lokalni slučajevi</h2><div id="map"></div><p class="muted">Tačke označavaju mesto događaja. Izaberi grad za filtriranje.</p><small>Podloga · Natural Earth</small></section></div>
   <section aria-labelledby="list-title">
-    <div class="chart-head"><h2 id="list-title">Dosijei događaja</h2></div>
+    <div class="chart-head"><h2 id="list-title" tabindex="-1">Dosijei događaja</h2></div>
     <div class="listing">
       <span id="count" class="muted" role="status">Učitavanje podataka…</span>
     </div>
     <div id="events"></div>
   </section>
   <section class="chart" aria-labelledby="about-title">
-    <h2 id="about-title">Zašto postoji ovaj izveštaj</h2>
+    <h2 id="about-title" tabindex="-1">Zašto postoji ovaj izveštaj</h2>
     <p>Želimo da na jednom mestu okupimo važne, javno dokumentovane probleme sa IT sistemima u javnom sektoru Srbije. Iz tih slučajeva možemo da učimo, unapredimo način na koji planiramo i održavamo sisteme i posvetimo više pažnje i resursa njihovoj pouzdanosti i bezbednosti. To je sve važnije kako primena veštačke inteligencije raste.</p>
     <p>Pozivamo sve da dopune izveštaj. Ako znaš za slučaj koji nedostaje ili imaš ispravku, pošalji kratak opis, datum i link do javnog izvora. <a href="https://github.com/IT-Srbija-Org/it-izazovi/issues/new">Predloži dopunu na GitHubu</a>.</p>
     <p>Izvorni kod izveštaja je otvoren pod MIT licencom. <a href="./LICENSE">Tekst licence</a></p>

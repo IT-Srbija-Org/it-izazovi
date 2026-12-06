@@ -32,6 +32,14 @@ const controls = {};
 const menu = get("view-menu");
 get("menu-open").onclick = () => menu.showModal();
 get("menu-close").onclick = get("menu-show").onclick = () => menu.close();
+const sectionsMenu = get("sections-menu");
+get("sections-open").onclick = () => sectionsMenu.showModal();
+sectionsMenu.querySelectorAll("nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    sectionsMenu.close();
+    get(link.hash.slice(1)).focus({ preventScroll: true });
+  });
+});
 const normalize = value => value.toLocaleLowerCase("sr-Latn").replaceAll("đ", "dj")
   .normalize("NFD").replace(/\p{M}/gu, "");
 const compare = (a, b) => a.localeCompare(b, "sr-Latn");
