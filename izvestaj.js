@@ -33,12 +33,24 @@ const menu = get("view-menu");
 get("menu-open").onclick = () => menu.showModal();
 get("menu-close").onclick = get("menu-show").onclick = () => menu.close();
 const sectionsMenu = get("sections-menu");
-get("sections-open").onclick = () => sectionsMenu.showModal();
-sectionsMenu.querySelectorAll("nav a").forEach(link => {
+const sectionsButton = get("sections-open");
+const sectionsOpen = () => sectionsButton.getAttribute("aria-expanded") === "true";
+const setSectionsOpen = open => sectionsButton.setAttribute("aria-expanded", String(open));
+sectionsButton.onclick = () => setSectionsOpen(!sectionsOpen());
+sectionsMenu.querySelectorAll("a").forEach(link => {
   link.addEventListener("click", () => {
-    sectionsMenu.close();
+    setSectionsOpen(false);
     get(link.hash.slice(1)).focus({ preventScroll: true });
   });
+});
+document.addEventListener("click", event => {
+  if (!sectionsButton.parentElement.contains(event.target)) setSectionsOpen(false);
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && sectionsOpen()) {
+    setSectionsOpen(false);
+    sectionsButton.focus();
+  }
 });
 const normalize = value => value.toLocaleLowerCase("sr-Latn").replaceAll("đ", "dj")
   .normalize("NFD").replace(/\p{M}/gu, "");

@@ -38,13 +38,23 @@
   .detail p { margin:.4em 0; }
   a { color:var(--green); text-underline-offset:3px; }
 </style>
-<link rel="stylesheet" href="./atlas.css">
+<link rel="stylesheet" href="./atlas.css?v=2">
 <div class="mast"><div class="wrap mast-row">
   <span class="community">IT Zajednica Srbije</span>
+  <div class="section-navigation">
+    <button id="sections-open" type="button" aria-expanded="false" aria-controls="sections-menu" aria-label="Odeljci izveštaja"><span aria-hidden="true">☰</span></button>
+    <nav id="sections-menu" class="section-links" aria-label="Odeljci izveštaja">
+      <a href="#atlas-title">Vremenska linija</a>
+      <a href="#impact-title">Posledice</a>
+      <a href="#chart-title">Kategorije</a>
+      <a href="#geo-title">Lokacije</a>
+      <a href="#list-title">Dosijei</a>
+      <a href="#about-title">O izveštaju</a>
+    </nav>
+  </div>
   <div class="project-links mast-actions">
     <a class="github-link" href="https://github.com/IT-Srbija-Org/it-izazovi" aria-label="GitHub repozitorijum" title="GitHub repozitorijum"><img src="./assets/github.svg" alt="" width="24" height="24"></a>
     <button id="menu-open" aria-haspopup="dialog" aria-controls="view-menu">Prikaz <span id="filter-total"></span></button>
-    <button id="sections-open" type="button" aria-haspopup="dialog" aria-controls="sections-menu" aria-label="Odeljci izveštaja"><span aria-hidden="true">☰</span></button>
   </div>
 </div></div>
 <dialog id="view-menu" aria-labelledby="menu-title">
@@ -60,20 +70,6 @@
     <h3>Filteri</h3><div class="filters" id="filters"><label>Pretraga <input id="query" type="search" placeholder="Institucija ili pojam"></label></div>
   </div>
   <div class="menu-foot"><button id="clear" type="button">Poništi filtere</button><button id="menu-show">Prikaži rezultate</button></div>
-</dialog>
-<dialog id="sections-menu" aria-labelledby="sections-title">
-  <div class="menu-head">
-    <h2 id="sections-title">Odeljci izveštaja</h2>
-    <form method="dialog"><button type="submit">Zatvori</button></form>
-  </div>
-  <nav class="section-links" aria-label="Odeljci izveštaja">
-    <a href="#atlas-title">Vremenska linija</a>
-    <a href="#impact-title">Mapa dokumentovanih posledica</a>
-    <a href="#chart-title">Događaji po kategorijama</a>
-    <a href="#geo-title">Lokalni slučajevi</a>
-    <a href="#list-title">Dosijei događaja</a>
-    <a href="#about-title">Zašto postoji ovaj izveštaj</a>
-  </nav>
 </dialog>
 <header>
   <div class="wrap">
@@ -128,5 +124,5 @@
 <script defer src="./lokalni-podaci.js"></script>
 <script defer src="./vendor/dist/d3.min.js"></script>
 <script defer src="./vendor/karta.js"></script>
-<script defer src="./izvestaj.js"></script>
+<script defer src="./izvestaj.js?v=2"></script>
 </html>
