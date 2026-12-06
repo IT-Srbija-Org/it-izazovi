@@ -78,7 +78,7 @@
   </section>
   <section class="chart impact"><h2>Mapa dokumentovanih posledica</h2>
     <p>Broj događaja prema vrsti posledice i utvrđenom obimu. Izaberi broj za odgovarajuće dosijee. Ponovni izbor uklanja tu podelu.</p>
-    <table><thead><tr><th scope="col">Posledica</th><th scope="col">Širok uticaj</th><th scope="col">Dokumentovana posledica</th><th scope="col">Pokušaj</th></tr></thead><tbody id="impact-rows"></tbody></table>
+    <table><thead><tr><th scope="col">Posledica</th><th scope="col"><span aria-hidden="true">▰</span> Širok uticaj</th><th scope="col"><span aria-hidden="true">◆</span> Dokumentovana posledica</th><th scope="col"><span aria-hidden="true">○</span> Pokušaj</th></tr></thead><tbody id="impact-rows"></tbody></table>
   </section>
   <div class="comparison"><section class="chart" aria-labelledby="chart-title">
     <div class="chart-head"><h2 id="chart-title">Događaji u zbirci</h2>
@@ -92,6 +92,13 @@
       <span id="count" class="muted" role="status">Učitavanje podataka…</span>
     </div>
     <div id="events"></div>
+  </section>
+  <section class="chart" aria-labelledby="about-title">
+    <h2 id="about-title">Zašto postoji ovaj izveštaj</h2>
+    <p>Želimo da na jednom mestu okupimo važne, javno dokumentovane probleme sa IT sistemima u javnom sektoru Srbije. Iz tih slučajeva možemo da učimo, unapredimo način na koji planiramo i održavamo sisteme i posvetimo više pažnje i resursa njihovoj pouzdanosti i bezbednosti. To je sve važnije kako primena veštačke inteligencije raste.</p>
+    <p>Pozivamo sve da dopune izveštaj. Ako znaš za slučaj koji nedostaje ili imaš ispravku, pošalji kratak opis, datum i link do javnog izvora. <a href="https://github.com/IT-Srbija-Org/it-izazovi/issues/new">Predloži dopunu na GitHubu</a>.</p>
+    <p>Hvala IT Zajednici Srbije i zajednici Bezbedan Balkan što daju prostor za razgovor o ovim temama. <a href="https://itsrbija.org/">IT Zajednica Srbije</a> · <a href="https://bezbedanbalkan.net/">Bezbedan Balkan</a></p>
+    <p>Izvorni kod izveštaja je otvoren pod MIT licencom. <a href="./LICENSE">Tekst licence</a></p>
   </section>
 </main>
 <script defer src="./lokalni-podaci.js"></script>

@@ -81,3 +81,25 @@ body:has(#view-menu[open]) { overflow:hidden; }
 .impact button:disabled { background:transparent; color:#626c69; border-color:transparent; cursor:default; }
 .impact button[aria-pressed=true] { color:white; background:#165d65; }
 @media(max-width:500px) { .impact th,.impact td { padding:2px; font-size:.76rem; } }
+.incident-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-block: .45rem;
+}
+
+.incident-label {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .35rem;
+  padding: .2rem .55rem;
+  border-radius: .55rem;
+  background: #e7efec;
+  color: #183e3b;
+  font-size: .82rem;
+}
+
+.incident-label + .incident-label {
+  background: #f4e9d8;
+  color: #624118;
+}

@@ -16,3 +16,9 @@ Klik na traku u grafikonu uključuje filter za tu vrednost, a ponovni klik ga uk
 Otvori `index.html` direktno sa diska za lokalni pregled. Posle izmene JSON podataka pokreni `node osvezi-lokalne-podatke.cjs` da osvežiš kopiju za lokalni prikaz.
 
 Stranica može da se servira i preko statičkog HTTP hostinga, gde učitava podatke iz direktorijuma `data/`. Putanje su relativne i rade i kada je GitHub Pages projekat u poddirektorijumu domena.
+
+## Doprinos i licenca
+
+Novi slučajevi i ispravke su dobrodošli. U [GitHub prijavi](https://github.com/IT-Srbija-Org/it-izazovi/issues/new) navedi instituciju, datum, opis, dokumentovane posledice i javne izvore.
+
+Izvorni kod projekta je pod [MIT licencom](./LICENSE). Priložene biblioteke imaju sopstvene licence, uključujući [D3](./vendor/LICENSE). Prava na sadržaj citiranih izvora pripadaju njihovim nosiocima.

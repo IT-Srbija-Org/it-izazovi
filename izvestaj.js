@@ -12,6 +12,22 @@ const fields = {
 };
 
 const get = id => document.getElementById(id);
+const problemIcons = {
+  "Sajber napad": "⚡",
+  "Tehnički problem": "⚙",
+  "Problem pri uvođenju": "⚑",
+  "Zastoj nepoznatog uzroka": "⏸",
+  "Privatnost": "🔒",
+  "Tehnička nadogradnja": "⬆",
+  "Fišing": "✉",
+  "Promena sadržaja ili domena": "⇄",
+  "Problem u radu sistema": "⚠",
+};
+const impactIcons = {
+  "Širok dokumentovan uticaj": "▰",
+  "Dokumentovana posledica": "◆",
+  "Dokumentovan pokušaj": "○",
+};
 const controls = {};
 const menu = get("view-menu");
 get("menu-open").onclick = () => menu.showModal();
@@ -30,6 +46,21 @@ async function read(path) {
   const response = await fetch(path);
   if (!response.ok) throw new Error(path);
   return response.json();
+}
+
+function incidentLabels(event) {
+  const labels = node("div", undefined, "incident-labels");
+  for (const [label, icon] of [[event.vrsta, problemIcons[event.vrsta]], [event.uticaj, impactIcons[event.uticaj]]]) {
+    const badge = node("span", undefined, "incident-label");
+    if (icon) {
+      const symbol = node("span", icon);
+      symbol.setAttribute("aria-hidden", "true");
+      badge.append(symbol);
+    }
+    badge.append(label);
+    labels.append(badge);
+  }
+  return labels;
 }
 
 function start(events, sources) {
@@ -57,7 +88,7 @@ function start(events, sources) {
     details.id = "dosije-" + event.id;
     const summary = node("summary");
     summary.append(node("h3", event.naslov));
-    summary.append(node("span", [event.datum, event.institucija, event.vrsta].join(" · "), "meta"));
+    summary.append(node("span", [event.datum, event.institucija].join(" · "), "meta"), incidentLabels(event));
     const body = node("div", undefined, "detail");
     body.append(node("p", event.sazetak));
     body.append(node("p", [event.posledica, event.potvrda].join(" · "), "muted"));
@@ -240,7 +271,7 @@ function start(events, sources) {
     const story = node("div");
     const open = node("button", "Otvori dosije i izvore ↓");
     open.onclick = () => { const detail = get("dosije-" + chosen.id); detail.open = true; detail.querySelector("summary").focus(); detail.scrollIntoView({block:"start"}); };
-    story.append(node("b", chosen.naslov), node("p", chosen.datum + " · " + chosen.institucija), open);
+    story.append(node("b", chosen.naslov), node("p", chosen.datum + " · " + chosen.institucija), incidentLabels(chosen), open);
     panel.append(node("strong",metric),story);
   }
 
