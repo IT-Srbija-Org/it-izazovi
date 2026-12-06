@@ -1701,6 +1701,65 @@ globalThis.lokalniPodaci = [
         "izvor": "iskra-nezavisnost",
         "utvrdjenaStetaRSD": null
       }
+    },
+    {
+      "id": "mts-lazni-poeni-2025",
+      "datum": "2025-06-27",
+      "naslov": "Lažne nagradne poruke u ime MTS-a",
+      "institucija": "Telekom Srbija",
+      "sektor": "Telekomunikacije",
+      "nivo": "Republički",
+      "mesto": "Širi obuhvat",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Nacionalni CERT",
+      "poklapanje": "postojeći",
+      "redovi": [
+        276
+      ],
+      "forum": [],
+      "izvori": [
+        "mts-poeni-cert"
+      ],
+      "uticaj": "Dokumentovan pokušaj",
+      "sazetak": "Nacionalni CERT je dokumentovao SMS poruke koje se predstavljaju kao obaveštenja MTS-a o iskorišćavanju bodova. Poruke su vodile na lažnu stranicu koja je tražila lične i platne podatke.",
+      "mera": "Obaveštenja o bodovima prikazivati u korisničkoj aplikaciji i jasno navesti kako korisnici mogu da provere njihovu autentičnost.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Potvrđena kampanja",
+        "razlog": "CERT potvrđuje kampanju. Javni izvori ne utvrđuju poreklo svih poruka, broj oštećenih ni štetu.",
+        "izvor": "mts-poeni-cert",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "posta-lazne-posiljke-praznici-2023",
+      "datum": "2023-12",
+      "naslov": "Praznični talas lažnih obaveštenja o pošiljkama",
+      "institucija": "Pošta Srbije",
+      "sektor": "Poštanske usluge",
+      "nivo": "Republički",
+      "mesto": "Širi obuhvat",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Nacionalni CERT i mediji",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "posta-praznici-cert",
+        "posta-praznici-boom93"
+      ],
+      "uticaj": "Dokumentovan pokušaj",
+      "sazetak": "CERT je upozorio na lažna obaveštenja o neuspelim isporukama, a prema podacima Pošte koje prenosi Boom93, tokom decembra je zabeleženo oko 500 prijava. Broj prijava nije broj oštećenih.",
+      "mera": "Povezati obaveštenja o statusu pošiljke sa pretragom u zvaničnoj aplikaciji i objavljivati aktuelne primere lažnih poruka.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Potvrđena kampanja",
+        "razlog": "CERT je dokumentovao kampanju, a Pošta prijave pokušaja. Šteta ovog talasa nije kvantifikovana.",
+        "izvor": "posta-praznici-cert",
+        "utvrdjenaStetaRSD": null
+      }
     }
   ],
   [
@@ -2267,6 +2326,24 @@ globalThis.lokalniPodaci = [
       "izdavac": "GS ZSZ Nezavisnost",
       "url": "https://www.gszsz-nezavisnost.org/novosti/iskra-informcioni-sistem-za-obracun-zarada/",
       "objavljeno": "2024-03-09"
+    },
+    {
+      "id": "mts-poeni-cert",
+      "izdavac": "Nacionalni CERT",
+      "url": "https://cert.rs/en/obavestenje/1404-Aktuelna-smi%C5%A1ing-kampanja-kojom-zlonamerni-napada%C4%8D-zloupotrebljava-naziv-MTS.html",
+      "objavljeno": "2025-06-27"
+    },
+    {
+      "id": "posta-praznici-cert",
+      "izdavac": "Nacionalni CERT",
+      "url": "https://cert.rs/rs/obavestenje/1146-Aktuelne-sajber-prevare-tokom-praznika.html",
+      "objavljeno": "2023-12-15"
+    },
+    {
+      "id": "posta-praznici-boom93",
+      "izdavac": "Boom93",
+      "url": "https://boom93.rs/article/27731/za-novogodisnje-praznike-znatno-povecan-broj-pokusaja-prevare-sms-porukama-u-ime-poste",
+      "objavljeno": null
     }
   ],
   [
@@ -2844,8 +2921,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažne poruke u ime Pošte Srbije preko Vibera",
           "forumOtvoren": false,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+          "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+          "dosije": "posta-lazne-posiljke-praznici-2023"
         }
       ]
     },
@@ -3312,8 +3390,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažna poruka Pošte Srbije o pošiljci",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+          "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+          "dosije": "posta-lazne-posiljke-praznici-2023"
         }
       ]
     },
@@ -3325,8 +3404,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažan mejl o potvrdi uputstava za pošiljku",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+          "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+          "dosije": "posta-lazne-posiljke-praznici-2023"
         }
       ]
     },
@@ -3494,8 +3574,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažne poruke Pošte Srbije preko iMessage-a",
           "forumOtvoren": false,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+          "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+          "dosije": "posta-lazne-posiljke-praznici-2023"
         }
       ]
     },
@@ -3637,8 +3718,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažna poruka o tek poslatoj pošiljci",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+          "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+          "dosije": "posta-lazne-posiljke-praznici-2023"
         }
       ]
     },
@@ -3650,8 +3732,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažna stranica za praćenje pošiljke Pošte Srbije",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+          "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+          "dosije": "posta-lazne-posiljke-praznici-2023"
         }
       ]
     },
@@ -5831,8 +5914,10 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažne SMS poruke predstavljene kao zvanična obaveštenja MTS-a",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "Nacionalni CERT potvrdio je kampanju sa lažnim MTS porukama o bodovima.",
+          "nedostaje": "Potvrda da je korišćen zvanični kratki broj i kolika je šteta.",
+          "dosije": "mts-lazni-poeni-2025",
+          "potvrdjenDosije": true
         }
       ]
     },

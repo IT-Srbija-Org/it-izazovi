@@ -573,8 +573,9 @@
         "vrsta": "Prevare",
         "naslov": "Lažne poruke u ime Pošte Srbije preko Vibera",
         "forumOtvoren": false,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+        "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+        "dosije": "posta-lazne-posiljke-praznici-2023"
       }
     ]
   },
@@ -1041,8 +1042,9 @@
         "vrsta": "Prevare",
         "naslov": "Lažna poruka Pošte Srbije o pošiljci",
         "forumOtvoren": true,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+        "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+        "dosije": "posta-lazne-posiljke-praznici-2023"
       }
     ]
   },
@@ -1054,8 +1056,9 @@
         "vrsta": "Prevare",
         "naslov": "Lažan mejl o potvrdi uputstava za pošiljku",
         "forumOtvoren": true,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+        "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+        "dosije": "posta-lazne-posiljke-praznici-2023"
       }
     ]
   },
@@ -1223,8 +1226,9 @@
         "vrsta": "Prevare",
         "naslov": "Lažne poruke Pošte Srbije preko iMessage-a",
         "forumOtvoren": false,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+        "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+        "dosije": "posta-lazne-posiljke-praznici-2023"
       }
     ]
   },
@@ -1366,8 +1370,9 @@
         "vrsta": "Prevare",
         "naslov": "Lažna poruka o tek poslatoj pošiljci",
         "forumOtvoren": true,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+        "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+        "dosije": "posta-lazne-posiljke-praznici-2023"
       }
     ]
   },
@@ -1379,8 +1384,9 @@
         "vrsta": "Prevare",
         "naslov": "Lažna stranica za praćenje pošiljke Pošte Srbije",
         "forumOtvoren": true,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "Nacionalni CERT dokumentovao je srodne lažne poruke o neuspelim isporukama tokom decembra 2023.",
+        "nedostaje": "Dokaz da ova konkretna poruka pripada prazničnom talasu i potvrda eventualne štete.",
+        "dosije": "posta-lazne-posiljke-praznici-2023"
       }
     ]
   },
@@ -3560,8 +3566,10 @@
         "vrsta": "Prevare",
         "naslov": "Lažne SMS poruke predstavljene kao zvanična obaveštenja MTS-a",
         "forumOtvoren": true,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "Nacionalni CERT potvrdio je kampanju sa lažnim MTS porukama o bodovima.",
+        "nedostaje": "Potvrda da je korišćen zvanični kratki broj i kolika je šteta.",
+        "dosije": "mts-lazni-poeni-2025",
+        "potvrdjenDosije": true
       }
     ]
   },

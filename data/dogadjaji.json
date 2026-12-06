@@ -1700,5 +1700,64 @@
       "izvor": "iskra-nezavisnost",
       "utvrdjenaStetaRSD": null
     }
+  },
+  {
+    "id": "mts-lazni-poeni-2025",
+    "datum": "2025-06-27",
+    "naslov": "Lažne nagradne poruke u ime MTS-a",
+    "institucija": "Telekom Srbija",
+    "sektor": "Telekomunikacije",
+    "nivo": "Republički",
+    "mesto": "Širi obuhvat",
+    "vrsta": "Fišing",
+    "posledica": "Pokušaj prevare",
+    "potvrda": "Nacionalni CERT",
+    "poklapanje": "postojeći",
+    "redovi": [
+      276
+    ],
+    "forum": [],
+    "izvori": [
+      "mts-poeni-cert"
+    ],
+    "uticaj": "Dokumentovan pokušaj",
+    "sazetak": "Nacionalni CERT je dokumentovao SMS poruke koje se predstavljaju kao obaveštenja MTS-a o iskorišćavanju bodova. Poruke su vodile na lažnu stranicu koja je tražila lične i platne podatke.",
+    "mera": "Obaveštenja o bodovima prikazivati u korisničkoj aplikaciji i jasno navesti kako korisnici mogu da provere njihovu autentičnost.",
+    "procena": {
+      "tip": "Prevara",
+      "kriterijum": "Potvrđena kampanja",
+      "razlog": "CERT potvrđuje kampanju. Javni izvori ne utvrđuju poreklo svih poruka, broj oštećenih ni štetu.",
+      "izvor": "mts-poeni-cert",
+      "utvrdjenaStetaRSD": null
+    }
+  },
+  {
+    "id": "posta-lazne-posiljke-praznici-2023",
+    "datum": "2023-12",
+    "naslov": "Praznični talas lažnih obaveštenja o pošiljkama",
+    "institucija": "Pošta Srbije",
+    "sektor": "Poštanske usluge",
+    "nivo": "Republički",
+    "mesto": "Širi obuhvat",
+    "vrsta": "Fišing",
+    "posledica": "Pokušaj prevare",
+    "potvrda": "Nacionalni CERT i mediji",
+    "poklapanje": "nov",
+    "redovi": [],
+    "forum": [],
+    "izvori": [
+      "posta-praznici-cert",
+      "posta-praznici-boom93"
+    ],
+    "uticaj": "Dokumentovan pokušaj",
+    "sazetak": "CERT je upozorio na lažna obaveštenja o neuspelim isporukama, a prema podacima Pošte koje prenosi Boom93, tokom decembra je zabeleženo oko 500 prijava. Broj prijava nije broj oštećenih.",
+    "mera": "Povezati obaveštenja o statusu pošiljke sa pretragom u zvaničnoj aplikaciji i objavljivati aktuelne primere lažnih poruka.",
+    "procena": {
+      "tip": "Prevara",
+      "kriterijum": "Potvrđena kampanja",
+      "razlog": "CERT je dokumentovao kampanju, a Pošta prijave pokušaja. Šteta ovog talasa nije kvantifikovana.",
+      "izvor": "posta-praznici-cert",
+      "utvrdjenaStetaRSD": null
+    }
   }
 ]

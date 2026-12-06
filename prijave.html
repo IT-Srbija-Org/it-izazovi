@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prijave za proveru | Javni sistemi pod lupom</title>
-<link rel="stylesheet" href="./atlas.css?v=8">
+<link rel="stylesheet" href="./atlas.css?v=9">
 <body class="topic-page">
   <nav class="topic-page-nav" aria-label="Glavna navigacija">
     <a href="./index.html">← Glavni izveštaj</a>
@@ -16,10 +16,12 @@
     <p>Javni opis sažima tehničke detalje. Direktan link do originalne teme prikazan je uz prijave za koje je proveren.</p>
     <div class="open-topic-filters">
       <label>Pretraga <input id="open-topics-query" type="search" placeholder="Naziv, godina ili oznaka prijave"></label>
+      <label>Godina <select id="open-topics-year"><option value="">Sve godine</option></select></label>
       <label>Vrsta prijave <select id="open-topics-type"><option value="">Sve vrste</option></select></label>
       <label>Ishod <select id="open-topics-status">
         <option value="">Svi ishodi</option>
         <option value="context">Sa dodatnim izvorom</option>
+        <option value="confirmed">Povezano sa potvrđenim dosijeom</option>
         <option value="unconfirmed">Samo forumska prijava</option>
         <option value="grouped">Grupisani redovi</option>
       </select></label>
@@ -29,7 +31,7 @@
     <button id="open-topics-more" type="button" hidden>Prikaži još</button>
   </section>
   </main>
-<script defer src="./lokalni-podaci.js?v=3"></script>
-<script defer src="./prijave.js?v=1"></script>
+<script defer src="./lokalni-podaci.js?v=4"></script>
+<script defer src="./prijave.js?v=2"></script>
 </body>
 </html>

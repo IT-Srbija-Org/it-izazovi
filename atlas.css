@@ -104,6 +104,9 @@ main { padding-block:20px 65px; }
 .open-topic-entry article + article { border-block-start:1px solid var(--line); }
 .open-topic-entry h3, .open-topic-entry p { margin:.3rem 0; }
 #open-topics-more { margin-top:.85rem; }
+#open-topics-toggle > summary { cursor:pointer; padding:.6rem 0; font-weight:700; }
+#open-topics-toggle[open] > summary { margin-bottom:.75rem; }
+#open-topics-title { scroll-margin-top:5rem; }
 .topic-page {
   --line:#cdd8ce;
   box-sizing:border-box;

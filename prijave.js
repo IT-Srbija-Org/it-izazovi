@@ -11,14 +11,21 @@ const node = (tag, text, className) => {
 
 function showOpenTopics(groups) {
   const query = get("open-topics-query");
+  const year = get("open-topics-year");
   const type = get("open-topics-type");
   const status = get("open-topics-status");
   const list = get("open-topics-list");
   const more = get("open-topics-more");
+  query.value = new URLSearchParams(location.search).get("q") || "";
   const pageSize = 24;
   const rowCount = groups.reduce((sum, group) => sum + group.redovi.length, 0);
-  const types = new Set(groups.flatMap(group => group.redovi.map(row => row.vrsta)));
-  [...types].sort(compare).forEach(label => type.add(new Option(label, label)));
+  const allRows = groups.flatMap(group => group.redovi);
+  const typeCounts = new Map();
+  for (const row of allRows) typeCounts.set(row.vrsta, (typeCounts.get(row.vrsta) || 0) + 1);
+  [...typeCounts.keys()].sort(compare).forEach(label => type.add(new Option(label + " (" + typeCounts.get(label) + ")", label)));
+  [...new Set(allRows.map(row => row.godina))].sort((a, b) => b - a).forEach(value => {
+    year.add(new Option(String(value), String(value)));
+  });
 
   function topic(group) {
     const entry = node("details", undefined, "open-topic-entry");
@@ -28,6 +35,7 @@ function showOpenTopics(groups) {
     for (const row of group.redovi) {
       const article = node("article");
       const heading = node("h3", "Prijava " + row.red + (group.veza ? " · " + row.naslov : ""));
+      if (row.potvrdjenDosije) heading.append(node("small", " · potkrepljeno javnim izvorima"));
       const found = node("p", "Utvrđeno — " + row.nalaz);
       const missing = node("p", "Nedostaje — " + row.nedostaje);
       const provenance = node("p", "Izvor prijave — forum Bezbedan Balkan, oznaka " + row.red +
@@ -81,7 +89,9 @@ function showOpenTopics(groups) {
       return group.redovi.some(row => {
         const context = Boolean(row.izvori?.length || row.dosije || row.dodatniIzvor);
         if (type.value && row.vrsta !== type.value) return false;
-        if (status.value === "context" && !context || status.value === "unconfirmed" && context) return false;
+        if (year.value && String(row.godina) !== year.value) return false;
+        if ((status.value === "context" && !context) || (status.value === "unconfirmed" && context)) return false;
+        if (status.value === "confirmed" && !row.potvrdjenDosije) return false;
         const text = normalize([row.red, row.godina, row.naslov, row.nalaz, row.nedostaje].join(" "));
         return words.every(word => text.includes(word));
       });
@@ -94,18 +104,27 @@ function showOpenTopics(groups) {
   }
 
   query.addEventListener("input", update);
+  year.addEventListener("change", update);
   type.addEventListener("change", update);
   status.addEventListener("change", update);
   more.addEventListener("click", () => appendPage(true));
   update();
 }
 
-const openTopics = location.protocol === "file:"
-  ? Promise.resolve(globalThis.lokalniPodaci?.[2])
-  : fetch("./data/otvorene-teme.json").then(response => {
-    if (!response.ok) throw new Error("Prijave");
-    return response.json();
+function loadOpenTopics() {
+  const data = location.protocol === "file:"
+    ? Promise.resolve(globalThis.lokalniPodaci?.[2])
+    : fetch("./data/otvorene-teme.json").then(response => {
+      if (!response.ok) throw new Error("Prijave");
+      return response.json();
+    });
+  data.then(showOpenTopics).catch(() => {
+    get("open-topics-count").textContent = "Prijave trenutno nisu dostupne.";
   });
-openTopics.then(showOpenTopics).catch(() => {
-  get("open-topics-count").textContent = "Prijave trenutno nisu dostupne.";
-});
+}
+
+const toggle = get("open-topics-toggle");
+if (toggle) {
+  if (toggle.open) loadOpenTopics();
+  else toggle.addEventListener("toggle", loadOpenTopics, { once: true });
+} else loadOpenTopics();

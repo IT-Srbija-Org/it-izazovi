@@ -562,5 +562,23 @@
     "izdavac": "GS ZSZ Nezavisnost",
     "url": "https://www.gszsz-nezavisnost.org/novosti/iskra-informcioni-sistem-za-obracun-zarada/",
     "objavljeno": "2024-03-09"
+  },
+  {
+    "id": "mts-poeni-cert",
+    "izdavac": "Nacionalni CERT",
+    "url": "https://cert.rs/en/obavestenje/1404-Aktuelna-smi%C5%A1ing-kampanja-kojom-zlonamerni-napada%C4%8D-zloupotrebljava-naziv-MTS.html",
+    "objavljeno": "2025-06-27"
+  },
+  {
+    "id": "posta-praznici-cert",
+    "izdavac": "Nacionalni CERT",
+    "url": "https://cert.rs/rs/obavestenje/1146-Aktuelne-sajber-prevare-tokom-praznika.html",
+    "objavljeno": "2023-12-15"
+  },
+  {
+    "id": "posta-praznici-boom93",
+    "izdavac": "Boom93",
+    "url": "https://boom93.rs/article/27731/za-novogodisnje-praznike-znatno-povecan-broj-pokusaja-prevare-sms-porukama-u-ime-poste",
+    "objavljeno": null
   }
 ]
