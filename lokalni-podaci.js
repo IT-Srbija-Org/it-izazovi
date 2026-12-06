@@ -1821,6 +1821,530 @@ globalThis.lokalniPodaci = [
         "izvor": "notari-2026-rts",
         "utvrdjenaStetaRSD": null
       }
+    },
+    {
+      "id": "dz-novi-sad-2024",
+      "datum": "2024-09-05",
+      "naslov": "Ambulante Doma zdravlja Novi Sad ostale bez pristupa kartonima",
+      "institucija": "Dom zdravlja Novi Sad",
+      "sektor": "Zdravstvo",
+      "nivo": "Lokalni",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Prekid usluge",
+      "potvrda": "Saopštenje ustanove u medijima",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Dom zdravlja potvrdio je pad sistema u svojim objektima. Lekari u većini ambulanti nisu mogli da pristupe elektronskim kartonima. Limanska ambulanta mogla je da nastavi rad u sistemu.",
+      "izvori": [
+        "dz-novi-sad-2024-1",
+        "dz-novi-sad-2024-2"
+      ],
+      "forum": [],
+      "mesto": "Novi Sad",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uvežbati privremeni režim rada i obezbediti rezervnu mrežnu vezu za ambulante.",
+      "uzrok": "Prema lokalnom izveštaju, problem je bio u gradskoj telekomunikacionoj mreži.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "Pad je uticao na rad više ambulanti i pristup dokumentaciji pacijenata. Broj odloženih usluga nije utvrđen.",
+        "izvor": "dz-novi-sad-2024-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "nis-validatori-2025",
+      "datum": "2025-02-01",
+      "naslov": "Novi validatori u niškom gradskom prevozu nisu očitavali karte",
+      "institucija": "Direkcija za javni prevoz Niš",
+      "sektor": "Saobraćaj",
+      "nivo": "Lokalni",
+      "vrsta": "Problem pri uvođenju",
+      "posledica": "Prekid usluge",
+      "potvrda": "Medijski izveštaj",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Na početku primene novog sistema naplate putnici su prijavili da validatori na pojedinim linijama nisu mogli da očitaju karte. Na nekim vožnjama vozači su dozvolili putnicima da nastave bez validacije.",
+      "izvori": [
+        "nis-validatori-2025-1"
+      ],
+      "forum": [],
+      "mesto": "Niš",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Pre punog uvođenja testirati uređaje na reprezentativnim linijama i objaviti pravila za vožnju ako validacija ne radi.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "Južne vesti dokumentovale su konkretne probleme pri očitavanju na više vožnji. Broj pogođenih linija i ukupni gubici nisu utvrđeni.",
+        "izvor": "nis-validatori-2025-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "nisavski-okrug-sajt-2023",
+      "datum": "2023-07-28",
+      "naslov": "Višemesečna nedostupnost sajta Nišavskog upravnog okruga",
+      "institucija": "Nišavski upravni okrug",
+      "sektor": "Javna uprava",
+      "nivo": "Upravni okrug",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Prekid usluge",
+      "potvrda": "Upravni okrug i mediji",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Građani nisu mogli da pronađu kontakte, podatke o taksama i druga administrativna uputstva na sajtu okruga. Okrug je Južnim vestima potvrdio da sajt ne radi.",
+      "izvori": [
+        "nisavski-okrug-sajt-2023-1"
+      ],
+      "forum": [],
+      "mesto": "Niš",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Držati zasebnu rezervnu stranicu sa kontaktima i najtraženijim uputstvima.",
+      "trajanje": "Građani su 28. jula prijavili oko pet meseci nedostupnosti. Datum oporavka nije utvrđen.",
+      "uzrok": "Upravni okrug naveo je tehnički problem kod provajdera.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "Potvrđena nedostupnost javnih informacija i opisan uticaj na administrativne poslove.",
+        "izvor": "nisavski-okrug-sajt-2023-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "lazarevac-sajt-2026",
+      "datum": "2026-04-10",
+      "naslov": "Nedostupan sajt Gradske opštine Lazarevac",
+      "institucija": "Gradska opština Lazarevac",
+      "sektor": "Lokalna uprava",
+      "nivo": "Lokalni",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Prekid usluge",
+      "potvrda": "Medijski izveštaj",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Lokalni portal dokumentovao je da je zvanični sajt nedostupan od prethodnog dana i da građani preko njega nisu mogli da pristupe ranije dostupnim javnim dokumentima.",
+      "izvori": [
+        "lazarevac-sajt-2026-1"
+      ],
+      "forum": [],
+      "mesto": "Beograd",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Čuvati javnu dokumentaciju u odvojenoj arhivi i obaveštavati građane o privremenim kanalima pristupa.",
+      "trajanje": "Nedostupnost prijavljena od 10. aprila i zabeležena 11. aprila. Datum ponovnog rada nije utvrđen.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "Redakcija je zabeležila nedostupnost sajta i javne dokumentacije. Uzrok nije potvrđen.",
+        "izvor": "lazarevac-sajt-2026-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "sef-usporenje-decembar-2025",
+      "datum": "2025-12-04",
+      "naslov": "Usporenje SEF-a odložilo razmenu elektronskih faktura",
+      "institucija": "Ministarstvo finansija",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Tehnički problem",
+      "posledica": "Otežana razmena faktura",
+      "potvrda": "Obaveštenje sistema i razgovori sa korisnicima",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Posle nadogradnje krajem novembra, korisnici su prijavljivali spor rad i nemogućnost slanja ili preuzimanja faktura. Na portalu SEF objavljeno je upozorenje o povremenom usporenju.",
+      "izvori": [
+        "sef-usporenje-decembar-2025-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Objavljivati status razmene faktura i testirati opterećenje pre puštanja nadogradnje.",
+      "trajanje": "Poteškoće su prijavljivane više dana, sa izraženim problemima 4. decembra. Neprekidni zastoj tokom celog perioda nije utvrđen.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Otežana razmena faktura",
+        "razlog": "Forbes je dokumentovao operativne posledice kod korisnika. Iznos odloženih plaćanja nije utvrđen.",
+        "izvor": "sef-usporenje-decembar-2025-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "sozis-beograd-2025",
+      "datum": "2025-02-27",
+      "naslov": "SOZIS otežavao obradu predmeta u socijalnom radu",
+      "institucija": "Gradski centar za socijalni rad Beograd",
+      "sektor": "Socijalna zaštita",
+      "nivo": "Lokalni",
+      "vrsta": "Problem pri uvođenju",
+      "posledica": "Usporena obrada predmeta",
+      "potvrda": "Iskazi zaposlenih i podaci o nabavkama u medijima",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Zaposleni su naveli da im platforma SOZIS usporava rad i da se od njih očekuje da tokom primene otkrivaju probleme. Zastoj rada zaposlenih imao je više razloga, uključujući uslove rada i manjak kadra.",
+      "izvori": [
+        "sozis-beograd-2025-1"
+      ],
+      "forum": [],
+      "mesto": "Beograd",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uključiti socijalne radnike u probno uvođenje i meriti vreme obrade najčešćih predmeta.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Usporena obrada predmeta",
+        "razlog": "Dokumentovane su teškoće pri korišćenju softvera. Njegov pojedinačni doprinos obustavi rada i iznos štete nisu utvrđeni.",
+        "izvor": "sozis-beograd-2025-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "aerodrom-prijava-let-2024-08",
+      "datum": "2024-08",
+      "naslov": "Ponovljeni prekidi prijave na let na beogradskom aerodromu",
+      "institucija": "Aerodrom Nikola Tesla",
+      "sektor": "Saobraćaj",
+      "nivo": "Javna infrastruktura",
+      "vrsta": "Tehnički problem",
+      "posledica": "Prekid usluge",
+      "potvrda": "Saopštenja aerodroma u medijima",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Aerodrom je potvrdio više prekida softvera za prijavu putnika na let početkom avgusta. Evidentirani su odvojeni prekidi 5. i 10. avgusta u istom sistemu, prikazani u zajedničkom dosijeu.",
+      "izvori": [
+        "aerodrom-prijava-let-2024-08-1",
+        "aerodrom-prijava-let-2024-08-2"
+      ],
+      "forum": [],
+      "mesto": "Beograd",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Testirati rezervni postupak prijave na let i objavljivati očekivano vreme čekanja.",
+      "trajanje": "Za 5. avgust aerodrom navodi oko 15 minuta, a Blic oko pola sata. Trajanje svih prekida nije utvrđeno.",
+      "uzrok": "Aerodrom je naveo kvar kod dobavljača softvera, koji je uticao i na druge aerodrome.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "Privremeno je prekinut sistem prijave na let. Ukupan broj putnika ili letova sa kašnjenjem nije utvrđen.",
+        "izvor": "aerodrom-prijava-let-2024-08-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "vojska-sajt-2023",
+      "datum": "2023-01-05",
+      "naslov": "Prekid dostupnosti javnog sajta Vojske Srbije",
+      "institucija": "Vojska Srbije",
+      "sektor": "Odbrana",
+      "nivo": "Republički",
+      "vrsta": "Sajber napad",
+      "posledica": "Prekid usluge",
+      "potvrda": "Medijski izveštaj",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Radio Slobodna Evropa je zabeležio da javni sajt nije bio dostupan tokom jutra. Odgovornost je javno preuzela grupa koja se predstavljala kao Anonymous.",
+      "izvori": [
+        "vojska-sajt-2023-1",
+        "vojska-sajt-2023-2"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uvežbati zaštitu javnog sajta od preopterećenja i komunikaciju preko alternativnog javnog kanala.",
+      "trajanje": "Zastoj tokom jutra. Pristup iz Srbije normalizovan je istog dana.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "Novinari su dokumentovali prekid rada javnog sajta. Pristup internim sistemima ili gubitak podataka nisu potvrđeni.",
+        "izvor": "vojska-sajt-2023-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "carina-teretni-prekid-2017",
+      "datum": "2017-09-25",
+      "naslov": "Pad carinskog sistema zaustavio teretni saobraćaj na granicama",
+      "institucija": "Uprava carina i Uprava granične policije",
+      "sektor": "Saobraćaj",
+      "nivo": "Republički",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Prekid usluge",
+      "potvrda": "Saopštenje Puteva Srbije preneto u medijima",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Pad carinskog sistema zaustavio je prelazak teretnih vozila na graničnim prelazima u Srbiji. Putevi Srbije su potom objavili da je propuštanje teretnih vozila ponovo uspostavljeno.",
+      "izvori": [
+        "carina-teretni-prekid-2017-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Testirati rezervnu obradu carinskih zahteva i redovno obaveštavati prevoznike o stanju na prelazima.",
+      "trajanje": "Od 20.15 do 21.40 prema vremenima iz saopštenja, oko 85 minuta.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "U izveštaju su utvrđeni obustava teretnog prometa i vreme ponovnog uspostavljanja usluge. Novčana šteta nije utvrđena.",
+        "izvor": "carina-teretni-prekid-2017-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "covid-pristup-2020",
+      "datum": "2020-04",
+      "naslov": "Izloženi pristupni podaci za zdravstveni informacioni sistem COVID-19",
+      "institucija": "Javne zdravstvene ustanove",
+      "sektor": "Zdravstvo",
+      "nivo": "Republički",
+      "vrsta": "Privatnost",
+      "posledica": "Izlaganje pristupnih podataka",
+      "potvrda": "Dokumentovana prijava SHARE Fondacije",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "SHARE Fondacija je u aprilu 2020. ustanovila da su pristupni podaci za centralni sistem bili dostupni javnosti na stranici jedne zdravstvene ustanove i prijavila nalaz nadležnima.",
+      "izvori": [
+        "covid-pristup-2020-1"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Uvesti pravila za objavljivanje sadržaja, skenirati javne objave na tajne i po prijavi odmah opozvati izložene pristupe.",
+      "trajanje": "Osam dana, prema SHARE Fondaciji.",
+      "procena": {
+        "tip": "Privatnost",
+        "kriterijum": "Izlaganje pristupnih podataka",
+        "razlog": "Potvrđeno je izlaganje pristupnih podataka. Iz toga se ne može utvrditi da je neko pristupio evidencijama pacijenata.",
+        "izvor": "covid-pristup-2020-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "socijalna-karta-prava-2023",
+      "datum": "2023",
+      "naslov": "Odluke na osnovu Socijalne karte uticale na isplatu pomoći",
+      "institucija": "Ministarstvo za rad i centri za socijalni rad",
+      "sektor": "Socijalna zaštita",
+      "nivo": "Republički",
+      "vrsta": "Problem u radu sistema",
+      "posledica": "Gubitak socijalne pomoći",
+      "potvrda": "Istraživanje Amnesty International i naknadna revizija",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Amnesty International je razgovorima i dokumentacijom zabeležio pojedinačne slučajeve prestanka socijalne pomoći nakon uvođenja registra. Revizori su naknadno utvrdili probleme sa obuhvatom i ukrštanjem podataka. Ukupan broj odluka neposredno izazvanih sistemskim greškama nije utvrđen.",
+      "izvori": [
+        "socijalna-karta-prava-2023-1",
+        "socijalna-karta-prava-2023-2",
+        "socijalna-karta-prava-2023-3"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Pre odbijanja pomoći proveriti sporne podatke sa korisnikom i učiniti razloge i žalbu pristupačnim.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Gubitak socijalne pomoći",
+        "razlog": "Izvori dokumentuju pojedinačne posledice i sistemske nedostatke. Iz njih se ne može izračunati ukupna novčana šteta.",
+        "izvor": "socijalna-karta-prava-2023-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "rudarski-otpad-katastar-2026",
+      "datum": "2026-06",
+      "naslov": "Nedostupan katastar rudarskog otpada",
+      "institucija": "Ministarstvo rudarstva i energetike",
+      "sektor": "Energetika",
+      "nivo": "Republički",
+      "vrsta": "Zastoj nepoznatog uzroka",
+      "posledica": "Prekid usluge",
+      "potvrda": "Medijski izveštaj",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "N1 je više dana nalazio nedostupan sajt, odnosno vidljivu naslovnicu bez podataka o rudarskom otpadu. Mediji navode da je za projekat izdvojeno oko 2,1 milion evra.",
+      "izvori": [
+        "rudarski-otpad-katastar-2026-1",
+        "rudarski-otpad-katastar-2026-2"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Objaviti periodični izvoz registra na portalu otvorenih podataka i održavati rezervnu lokaciju.",
+      "trajanje": "Više dana početkom juna prema N1. Datum ponovnog pristupa podacima nije utvrđen.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "U izveštajima je dokumentovana nedostupnost podataka. Vrednost projekta je trošak izrade, a utvrđeni iznos štete nije objavljen.",
+        "izvor": "rudarski-otpad-katastar-2026-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "eagrar-katastar-subotica-2024",
+      "datum": "2024-02-08",
+      "naslov": "Neslaganje evidencija otežalo prijave za subvencije u eAgraru",
+      "institucija": "Ministarstvo poljoprivrede i RGZ",
+      "sektor": "Poljoprivreda",
+      "nivo": "Republički",
+      "vrsta": "Problem u radu sistema",
+      "posledica": "Otežano podnošenje zahteva",
+      "potvrda": "Iskazi korisnika u medijima",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Beta je dokumentovala slučajeve poljoprivrednika u okolini Subotice koji nisu mogli da unesu stvarno stanje parcela u prijave jer elektronske i katastarske evidencije nisu bile usklađene.",
+      "izvori": [
+        "eagrar-katastar-subotica-2024-1"
+      ],
+      "forum": [],
+      "mesto": "Subotica",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Omogućiti da korisnik prijavi razliku u evidenciji i sačuva zahtev dok se sporni podatak proverava.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Otežano podnošenje zahteva",
+        "razlog": "Dokumentovane su konkretne teškoće pri prijavi. Gubitak subvencija u opisanim primerima nije potvrđen.",
+        "izvor": "eagrar-katastar-subotica-2024-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "svoj-na-svome-pocetak-2025",
+      "datum": "2025-12-08",
+      "naslov": "Problemi sa prijavama prvih dana rada portala Svoj na svome",
+      "institucija": "Agencija za prostorno planiranje i urbanizam i RGZ",
+      "sektor": "Katastar",
+      "nivo": "Republički",
+      "vrsta": "Problem pri uvođenju",
+      "posledica": "Otežano podnošenje zahteva",
+      "potvrda": "Medijski izveštaj",
+      "poklapanje": "nov",
+      "redovi": [],
+      "sazetak": "Vreme je izvestilo o problemima sa onlajn prijavama prva dva dana nakon pokretanja portala i postepenoj normalizaciji. RGZ je u kasnijem preseku potvrdio da je od 8. do 25. decembra ipak podneto više od 420.000 prijava.",
+      "izvori": [
+        "svoj-na-svome-pocetak-2025-1",
+        "svoj-na-svome-pocetak-2025-2"
+      ],
+      "forum": [],
+      "mesto": "Širi obuhvat",
+      "uticaj": "Dokumentovana posledica",
+      "mera": "Sprovesti testove pod vršnim opterećenjem i obezbediti drugi kanal za predaju zahteva tokom tehničkog zastoja.",
+      "trajanje": "Problemi tokom prva dva dana prema Vremenu. Trajanje svake pojedinačne smetnje nije utvrđeno.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Otežano podnošenje zahteva",
+        "razlog": "Zabeleženi su početni problemi pri podnošenju prijava. Broj neuspelih prijava nije utvrđen.",
+        "izvor": "svoj-na-svome-pocetak-2025-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "aerodrom-pasosi-2025",
+      "datum": "2025-11-12",
+      "naslov": "Ručna provera pasoša posle zastoja na beogradskom aerodromu",
+      "institucija": "MUP i Aerodrom Nikola Tesla",
+      "sektor": "Saobraćaj",
+      "mesto": "Beograd",
+      "vrsta": "Tehnički problem",
+      "sazetak": "Zastoj sistema za očitavanje pasoša izazvao je redove u zoni pasoške kontrole. MUP je prešao na ručnu proveru. Posle delimičnog oporavka šaltera elektronske kapije su još bile van funkcije.",
+      "mera": "Proveravati kapacitet ručnog režima pri vršnom prometu i obaveštavati putnike o čekanju.",
+      "nivo": "Republički",
+      "posledica": "Prekid usluge",
+      "potvrda": "Medijski izveštaj",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "aerodrom-pasosi-2025-1"
+      ],
+      "uticaj": "Dokumentovana posledica",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "Dokumentovani su prekid automatizovane provere i ručni režim. Tačno trajanje i broj pogođenih putnika nisu utvrđeni.",
+        "izvor": "aerodrom-pasosi-2025-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "aerodrom-pasosi-2026",
+      "datum": "2026-11-11",
+      "naslov": "Ponovni prekid očitavanja pasoša na beogradskom aerodromu",
+      "institucija": "MUP i Aerodrom Nikola Tesla",
+      "sektor": "Saobraćaj",
+      "mesto": "Beograd",
+      "vrsta": "Tehnički problem",
+      "sazetak": "Putnici su čekali u redu posle kvara sistema za očitavanje pasoša. Prema Blicu, pasoši su privremeno očitavani ručno, a sistem je potom vraćen u rad.",
+      "trajanje": "Oko 42 minuta, od 12.18 do 13.00, prema Blicu.",
+      "mera": "Pregledati evidenciju kvarova i testirati prelazak na ručnu proveru bez nepotrebnog čekanja.",
+      "nivo": "Republički",
+      "posledica": "Prekid usluge",
+      "potvrda": "Medijski izveštaj",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "aerodrom-pasosi-2026-1"
+      ],
+      "uticaj": "Dokumentovana posledica",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Prekid usluge",
+        "razlog": "Potvrđen je prekid očitavanja i nastavak rada. Nema potvrde da je ovaj kvar imao isti uzrok kao prekid iz novembra 2025.",
+        "izvor": "aerodrom-pasosi-2026-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "nbs-lazni-zahtevi-2024",
+      "datum": "2024-11-20",
+      "naslov": "Lažni zahtevi za finansijske podatke u ime Narodne banke Srbije",
+      "institucija": "Narodna banka Srbije",
+      "sektor": "Bankarstvo",
+      "mesto": "Širi obuhvat",
+      "vrsta": "Fišing",
+      "sazetak": "Nacionalni CERT je dokumentovao kampanju koja se širila elektronskom poštom i društvenim mrežama. Pošiljaoci su se predstavljali kao Narodna banka i tražili lične i finansijske podatke.",
+      "mera": "Objavljivati upozorenja sa pouzdanim kanalima za proveru komunikacije i prijavu prevare.",
+      "nivo": "Republički",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Nacionalni CERT",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "nbs-lazni-zahtevi-2024-1"
+      ],
+      "uticaj": "Dokumentovan pokušaj",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj prevare",
+        "razlog": "Potvrđena je konkretna kampanja iz novembra 2024. Broj pogođenih računa i iznos štete nisu objavljeni.",
+        "izvor": "nbs-lazni-zahtevi-2024-1",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "purs-lazni-povracaj-2025",
+      "datum": "2025-10",
+      "naslov": "Lažne poruke o povraćaju poreza",
+      "institucija": "Poreska uprava",
+      "sektor": "Javne finansije",
+      "mesto": "Širi obuhvat",
+      "vrsta": "Fišing",
+      "sazetak": "Nacionalni CERT je upozorio na mejlove i SMS poruke koji u ime Poreske uprave traže ažuriranje bankovnih podataka pod izgovorom povraćaja poreza.",
+      "mera": "Objavljivati uputstvo za proveru poruka u zvaničnom poreskom sandučetu i upozoravati na lažne zahteve za bankovne podatke.",
+      "nivo": "Republički",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Nacionalni CERT",
+      "poklapanje": "nov",
+      "redovi": [],
+      "forum": [],
+      "izvori": [
+        "purs-lazni-povracaj-2025-1"
+      ],
+      "uticaj": "Dokumentovan pokušaj",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj prevare",
+        "razlog": "Potvrđena je kampanja iz oktobra 2025. Broj oštećenih i iznos finansijske štete nisu utvrđeni.",
+        "izvor": "purs-lazni-povracaj-2025-1",
+        "utvrdjenaStetaRSD": null
+      }
     }
   ],
   [
@@ -2435,6 +2959,156 @@ globalThis.lokalniPodaci = [
       "izdavac": "RTS",
       "url": "https://rts.rs/lat/vesti/drustvo/5773168/katastar-ponovo-radi.html",
       "objavljeno": null
+    },
+    {
+      "id": "dz-novi-sad-2024-1",
+      "izdavac": "021",
+      "url": "https://www.021.rs/novi-sad/vesti/386741/dom-zdravlja-pao-sistem-u-ambulantama-molimo-za-strpljenje",
+      "objavljeno": "2024-09-05"
+    },
+    {
+      "id": "dz-novi-sad-2024-2",
+      "izdavac": "NoviSad.com",
+      "url": "https://novisad.com/vesti/gotovo-ceo-dom-zdravlja-nije-radio-zbog-problema-u-gradskoj-telekomunikacionoj-mrezi-lekari-bili-bez-pristupa-kartonima-pacijenata-13158",
+      "objavljeno": "2024-09-05"
+    },
+    {
+      "id": "nis-validatori-2025-1",
+      "izdavac": "Južne vesti",
+      "url": "https://www.juznevesti.com/drustvo/pad-sistema-u-nisu-validatori-ne-rade-na-pojedinim-relacijama-gradskog-prevoza/",
+      "objavljeno": "2025-02-01"
+    },
+    {
+      "id": "nisavski-okrug-sajt-2023-1",
+      "izdavac": "Južne vesti",
+      "url": "https://www.juznevesti.com/drustvo/od-svih-sajtova-okruga-u-srbiji-jedino-sajt-nisavskog-ne-radi-mesecima-a-potreban-gradjanima/",
+      "objavljeno": "2023-07-28"
+    },
+    {
+      "id": "lazarevac-sajt-2026-1",
+      "izdavac": "Pravo u CENTAR",
+      "url": "https://pravoucentar.rs/sajt-go-lazarevac-ne-radi-gradani-bez-informacija/",
+      "objavljeno": "2026-04-11"
+    },
+    {
+      "id": "sef-usporenje-decembar-2025-1",
+      "izdavac": "Forbes Srbija",
+      "url": "https://forbes.n1info.rs/biznis/poslednjih-dana-problemi-sa-elektronskim-fakturama-sef-usporio-skoro-stao/",
+      "objavljeno": "2025-12-05"
+    },
+    {
+      "id": "sozis-beograd-2025-1",
+      "izdavac": "Nova ekonomija",
+      "url": "https://novaekonomija.rs/vesti-iz-zemlje/radnici-gradskog-centra-za-socijalni-rad-obustavili-rad-manjak-zaposlenih-i-milionski-softver-koji-otezava-rad",
+      "objavljeno": "2025-02-27"
+    },
+    {
+      "id": "aerodrom-prijava-let-2024-08-1",
+      "izdavac": "Blic",
+      "url": "https://www.blic.rs/biznis/vesti/ponovo-pao-sistem-na-aerodromu-nikola-tesla-kvar-trajao-pola-sata/s85p24l",
+      "objavljeno": "2024-08-05"
+    },
+    {
+      "id": "aerodrom-prijava-let-2024-08-2",
+      "izdavac": "Espreso",
+      "url": "https://www.espreso.co.rs/vesti/drustvo/1479129/opet-pao-sistem-na-beogradskom-aerodromu",
+      "objavljeno": "2024-08-10"
+    },
+    {
+      "id": "vojska-sajt-2023-1",
+      "izdavac": "Radio Slobodna Evropa",
+      "url": "https://www.slobodnaevropa.org/a/anonimus-pretnje-srbija-kosovo/32210917.html",
+      "objavljeno": "2023-01-05"
+    },
+    {
+      "id": "vojska-sajt-2023-2",
+      "izdavac": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/5092669/hakerski-napadi-srbija-anonimusi.html",
+      "objavljeno": "2023-01-18"
+    },
+    {
+      "id": "carina-teretni-prekid-2017-1",
+      "izdavac": "Beta / Kurir",
+      "url": "https://www.kurir.rs/vesti/drustvo/2914591/uprava-granicne-policije-na-batrovcima-pao-carinski-sistem-teretnjaci-ne-mogu-preko-granice",
+      "objavljeno": "2017-09-25"
+    },
+    {
+      "id": "covid-pristup-2020-1",
+      "izdavac": "SHARE Fondacija",
+      "url": "https://sharefoundation.info/en/a-password-pandemic-how-did-a-covid-19-password-end-up-online/",
+      "objavljeno": "2020-04-20"
+    },
+    {
+      "id": "socijalna-karta-prava-2023-1",
+      "izdavac": "Amnesty International",
+      "url": "https://www.amnesty.org/en/latest/research/2023/12/trapped-by-automation-poverty-and-discrimination-in-serbias-welfare-state/",
+      "objavljeno": "2023-12-04"
+    },
+    {
+      "id": "socijalna-karta-prava-2023-2",
+      "izdavac": "N1 · nalaz DRI",
+      "url": "https://n1info.rs/biznis/dri-o-socijalnoj-karti-nisu-ukljuceni-svi-korisnici-problem-sa-it-bezbednosti-sistema-nema-ukrstenih-podataka/",
+      "objavljeno": "2024-08-30"
+    },
+    {
+      "id": "socijalna-karta-prava-2023-3",
+      "izdavac": "DRI · odazivni izveštaj",
+      "url": "https://dri.rs/izvestaj/14308",
+      "objavljeno": "2025-02-10"
+    },
+    {
+      "id": "rudarski-otpad-katastar-2026-1",
+      "izdavac": "N1",
+      "url": "https://n1info.rs/zeleni-kutak/nestao-katastar-rudarskog-otpada-u-srbiji/",
+      "objavljeno": "2026-06-06"
+    },
+    {
+      "id": "rudarski-otpad-katastar-2026-2",
+      "izdavac": "Nova ekonomija",
+      "url": "https://novaekonomija.rs/vesti-iz-zemlje/srbija-dala-vise-od-dva-miliona-evra-na-katastar-rudarskog-otpada-a-on-ne-radi",
+      "objavljeno": "2026-06-08"
+    },
+    {
+      "id": "eagrar-katastar-subotica-2024-1",
+      "izdavac": "Beta / N1",
+      "url": "https://n1info.rs/vesti/poljoprivrednici-srbije-zbog-neslaganja-podataka-e-agrara-i-katastra-preti-nam-kazna/",
+      "objavljeno": "2024-02-08"
+    },
+    {
+      "id": "svoj-na-svome-pocetak-2025-1",
+      "izdavac": "Vreme",
+      "url": "https://vreme.com/drustvo/zasto-je-kolabirao-sistema-za-onlajn-legalizaciju-objekata/",
+      "objavljeno": null
+    },
+    {
+      "id": "svoj-na-svome-pocetak-2025-2",
+      "izdavac": "RGZ",
+      "url": "https://www.rgz.gov.rs/vesti/vi%C5%A1e-od-420000-prijava-za-svoj-na-svome-od-8-do-25-decembra-%E2%80%93-besplatno-masovno-i-potpuno-digitalno",
+      "objavljeno": "2025-12-25"
+    },
+    {
+      "id": "aerodrom-pasosi-2025-1",
+      "izdavac": "B92 / Blic",
+      "url": "https://b92.cmsassets.com/putovanja/aktuelno/aktuelno/180914/pao-sistem-za-pasose-na-aerodromu-nikola-tesla-pocelo-manuelno-ocitavanje/vest",
+      "objavljeno": "2025-11-12"
+    },
+    {
+      "id": "aerodrom-pasosi-2026-1",
+      "izdavac": "Blic",
+      "url": "https://www.blic.rs/biznis/vesti/proradio-sistem-za-ocitavanje-pasosa-na-aerodromu-nikola-tesla-nakon-zastoja/1pvg60x",
+      "objavljeno": "2026-11-11"
+    },
+    {
+      "id": "nbs-lazni-zahtevi-2024-1",
+      "izdavac": "Nacionalni CERT",
+      "url": "https://www.cert.rs/rs/obavestenje/1308-Aktuelna-nova-internet-prevara-koja-zloupotrebljava-naziv-Narodne-banke-Srbije.html",
+      "objavljeno": "2024-11-20"
+    },
+    {
+      "id": "purs-lazni-povracaj-2025-1",
+      "izdavac": "Nacionalni CERT",
+      "url": "https://www.cert.rs/rs/obavestenje/1444-Aktuelna-nova-fi%C5%A1ing-kampanja-koja-zloupotrebljava-naziv-Poreske-uprave-Republike-Srbije.html",
+      "objavljeno": null
     }
   ],
   [
@@ -2739,8 +3413,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Sumnjiva aktivnost",
           "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
           "forumOtvoren": false,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+          "nalaz": "Južne vesti potvrđuju da sajt okruga nije radio u julu 2023.",
+          "nedostaje": "Veza između dužeg prekida iz 2023. i neželjenog sadržaja iz prijave iz 2022. nije utvrđena.",
+          "dosije": "nisavski-okrug-sajt-2023"
         }
       ]
     },
@@ -2778,8 +3453,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Ostalo",
           "naslov": "Prijava promene sadržaja sajta Doma zdravlja Novi Sad",
           "forumOtvoren": false,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+          "nalaz": "Ustanova je potvrdila pad sistema u ambulantama u septembru 2024.",
+          "nedostaje": "Veza sa prijavom o sadržaju sajta iz 2022. nije utvrđena.",
+          "dosije": "dz-novi-sad-2024"
         }
       ]
     },
@@ -3535,8 +4211,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Javni sajtovi",
           "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
           "forumOtvoren": false,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+          "nalaz": "Lokalni medij je 2026. dokumentovao nefunkcionalan sajt Gradske opštine Lazarevac.",
+          "nedostaje": "Ta potvrda se odnosi na opštinu. Potrebna je posebna potvrda prijave o sajtu doma zdravlja.",
+          "dosije": "lazarevac-sajt-2026"
         }
       ]
     },
@@ -5537,8 +6214,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažni profili NBS i Poštanske štedionice",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "CERT je potvrdio kampanju u ime NBS u novembru 2024.",
+          "nedostaje": "Veza sa konkretnim profilima i zasebnim navodom o Poštanskoj štedionici iz prijave nije potvrđena.",
+          "dosije": "nbs-lazni-zahtevi-2024"
         }
       ]
     },
@@ -6072,8 +6750,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Prevare",
           "naslov": "Lažna potvrda obrade poreske prijave",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+          "nalaz": "CERT je potvrdio kampanju lažnih zahteva za ažuriranje podataka radi povraćaja poreza u oktobru 2025.",
+          "nedostaje": "Potvrda da je konkretna lažna poruka o uspešnoj obradi prijave deo iste kampanje.",
+          "dosije": "purs-lazni-povracaj-2025"
         }
       ]
     },
@@ -7041,8 +7720,9 @@ globalThis.lokalniPodaci = [
           "vrsta": "Sumnjiva aktivnost",
           "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · lokalna samouprava, Beogradu",
           "forumOtvoren": true,
-          "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-          "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+          "nalaz": "Zaposleni su javno prijavili poteškoće sa obradom predmeta u SOZIS-u 2025.",
+          "nedostaje": "Nema potvrde da su problemi sa obradom povezani sa kasnijom prijavom o javnom sajtu Centra.",
+          "dosije": "sozis-beograd-2025"
         }
       ]
     },

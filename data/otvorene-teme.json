@@ -300,8 +300,9 @@
         "vrsta": "Sumnjiva aktivnost",
         "naslov": "Prijava neželjenog sadržaja na javnom sajtu",
         "forumOtvoren": false,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+        "nalaz": "Južne vesti potvrđuju da sajt okruga nije radio u julu 2023.",
+        "nedostaje": "Veza između dužeg prekida iz 2023. i neželjenog sadržaja iz prijave iz 2022. nije utvrđena.",
+        "dosije": "nisavski-okrug-sajt-2023"
       }
     ]
   },
@@ -339,8 +340,9 @@
         "vrsta": "Ostalo",
         "naslov": "Prijava promene sadržaja sajta Doma zdravlja Novi Sad",
         "forumOtvoren": false,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+        "nalaz": "Ustanova je potvrdila pad sistema u ambulantama u septembru 2024.",
+        "nedostaje": "Veza sa prijavom o sadržaju sajta iz 2022. nije utvrđena.",
+        "dosije": "dz-novi-sad-2024"
       }
     ]
   },
@@ -1096,8 +1098,9 @@
         "vrsta": "Javni sajtovi",
         "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
         "forumOtvoren": false,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+        "nalaz": "Lokalni medij je 2026. dokumentovao nefunkcionalan sajt Gradske opštine Lazarevac.",
+        "nedostaje": "Ta potvrda se odnosi na opštinu. Potrebna je posebna potvrda prijave o sajtu doma zdravlja.",
+        "dosije": "lazarevac-sajt-2026"
       }
     ]
   },
@@ -3098,8 +3101,9 @@
         "vrsta": "Prevare",
         "naslov": "Lažni profili NBS i Poštanske štedionice",
         "forumOtvoren": true,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "CERT je potvrdio kampanju u ime NBS u novembru 2024.",
+        "nedostaje": "Veza sa konkretnim profilima i zasebnim navodom o Poštanskoj štedionici iz prijave nije potvrđena.",
+        "dosije": "nbs-lazni-zahtevi-2024"
       }
     ]
   },
@@ -3633,8 +3637,9 @@
         "vrsta": "Prevare",
         "naslov": "Lažna potvrda obrade poreske prijave",
         "forumOtvoren": true,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+        "nalaz": "CERT je potvrdio kampanju lažnih zahteva za ažuriranje podataka radi povraćaja poreza u oktobru 2025.",
+        "nedostaje": "Potvrda da je konkretna lažna poruka o uspešnoj obradi prijave deo iste kampanje.",
+        "dosije": "purs-lazni-povracaj-2025"
       }
     ]
   },
@@ -4602,8 +4607,9 @@
         "vrsta": "Sumnjiva aktivnost",
         "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema · lokalna samouprava, Beogradu",
         "forumOtvoren": true,
-        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
-        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+        "nalaz": "Zaposleni su javno prijavili poteškoće sa obradom predmeta u SOZIS-u 2025.",
+        "nedostaje": "Nema potvrde da su problemi sa obradom povezani sa kasnijom prijavom o javnom sajtu Centra.",
+        "dosije": "sozis-beograd-2025"
       }
     ]
   },

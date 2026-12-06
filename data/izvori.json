@@ -610,5 +610,155 @@
     "izdavac": "RTS",
     "url": "https://rts.rs/lat/vesti/drustvo/5773168/katastar-ponovo-radi.html",
     "objavljeno": null
+  },
+  {
+    "id": "dz-novi-sad-2024-1",
+    "izdavac": "021",
+    "url": "https://www.021.rs/novi-sad/vesti/386741/dom-zdravlja-pao-sistem-u-ambulantama-molimo-za-strpljenje",
+    "objavljeno": "2024-09-05"
+  },
+  {
+    "id": "dz-novi-sad-2024-2",
+    "izdavac": "NoviSad.com",
+    "url": "https://novisad.com/vesti/gotovo-ceo-dom-zdravlja-nije-radio-zbog-problema-u-gradskoj-telekomunikacionoj-mrezi-lekari-bili-bez-pristupa-kartonima-pacijenata-13158",
+    "objavljeno": "2024-09-05"
+  },
+  {
+    "id": "nis-validatori-2025-1",
+    "izdavac": "Južne vesti",
+    "url": "https://www.juznevesti.com/drustvo/pad-sistema-u-nisu-validatori-ne-rade-na-pojedinim-relacijama-gradskog-prevoza/",
+    "objavljeno": "2025-02-01"
+  },
+  {
+    "id": "nisavski-okrug-sajt-2023-1",
+    "izdavac": "Južne vesti",
+    "url": "https://www.juznevesti.com/drustvo/od-svih-sajtova-okruga-u-srbiji-jedino-sajt-nisavskog-ne-radi-mesecima-a-potreban-gradjanima/",
+    "objavljeno": "2023-07-28"
+  },
+  {
+    "id": "lazarevac-sajt-2026-1",
+    "izdavac": "Pravo u CENTAR",
+    "url": "https://pravoucentar.rs/sajt-go-lazarevac-ne-radi-gradani-bez-informacija/",
+    "objavljeno": "2026-04-11"
+  },
+  {
+    "id": "sef-usporenje-decembar-2025-1",
+    "izdavac": "Forbes Srbija",
+    "url": "https://forbes.n1info.rs/biznis/poslednjih-dana-problemi-sa-elektronskim-fakturama-sef-usporio-skoro-stao/",
+    "objavljeno": "2025-12-05"
+  },
+  {
+    "id": "sozis-beograd-2025-1",
+    "izdavac": "Nova ekonomija",
+    "url": "https://novaekonomija.rs/vesti-iz-zemlje/radnici-gradskog-centra-za-socijalni-rad-obustavili-rad-manjak-zaposlenih-i-milionski-softver-koji-otezava-rad",
+    "objavljeno": "2025-02-27"
+  },
+  {
+    "id": "aerodrom-prijava-let-2024-08-1",
+    "izdavac": "Blic",
+    "url": "https://www.blic.rs/biznis/vesti/ponovo-pao-sistem-na-aerodromu-nikola-tesla-kvar-trajao-pola-sata/s85p24l",
+    "objavljeno": "2024-08-05"
+  },
+  {
+    "id": "aerodrom-prijava-let-2024-08-2",
+    "izdavac": "Espreso",
+    "url": "https://www.espreso.co.rs/vesti/drustvo/1479129/opet-pao-sistem-na-beogradskom-aerodromu",
+    "objavljeno": "2024-08-10"
+  },
+  {
+    "id": "vojska-sajt-2023-1",
+    "izdavac": "Radio Slobodna Evropa",
+    "url": "https://www.slobodnaevropa.org/a/anonimus-pretnje-srbija-kosovo/32210917.html",
+    "objavljeno": "2023-01-05"
+  },
+  {
+    "id": "vojska-sajt-2023-2",
+    "izdavac": "RTS",
+    "url": "https://www.rts.rs/lat/vesti/drustvo/5092669/hakerski-napadi-srbija-anonimusi.html",
+    "objavljeno": "2023-01-18"
+  },
+  {
+    "id": "carina-teretni-prekid-2017-1",
+    "izdavac": "Beta / Kurir",
+    "url": "https://www.kurir.rs/vesti/drustvo/2914591/uprava-granicne-policije-na-batrovcima-pao-carinski-sistem-teretnjaci-ne-mogu-preko-granice",
+    "objavljeno": "2017-09-25"
+  },
+  {
+    "id": "covid-pristup-2020-1",
+    "izdavac": "SHARE Fondacija",
+    "url": "https://sharefoundation.info/en/a-password-pandemic-how-did-a-covid-19-password-end-up-online/",
+    "objavljeno": "2020-04-20"
+  },
+  {
+    "id": "socijalna-karta-prava-2023-1",
+    "izdavac": "Amnesty International",
+    "url": "https://www.amnesty.org/en/latest/research/2023/12/trapped-by-automation-poverty-and-discrimination-in-serbias-welfare-state/",
+    "objavljeno": "2023-12-04"
+  },
+  {
+    "id": "socijalna-karta-prava-2023-2",
+    "izdavac": "N1 · nalaz DRI",
+    "url": "https://n1info.rs/biznis/dri-o-socijalnoj-karti-nisu-ukljuceni-svi-korisnici-problem-sa-it-bezbednosti-sistema-nema-ukrstenih-podataka/",
+    "objavljeno": "2024-08-30"
+  },
+  {
+    "id": "socijalna-karta-prava-2023-3",
+    "izdavac": "DRI · odazivni izveštaj",
+    "url": "https://dri.rs/izvestaj/14308",
+    "objavljeno": "2025-02-10"
+  },
+  {
+    "id": "rudarski-otpad-katastar-2026-1",
+    "izdavac": "N1",
+    "url": "https://n1info.rs/zeleni-kutak/nestao-katastar-rudarskog-otpada-u-srbiji/",
+    "objavljeno": "2026-06-06"
+  },
+  {
+    "id": "rudarski-otpad-katastar-2026-2",
+    "izdavac": "Nova ekonomija",
+    "url": "https://novaekonomija.rs/vesti-iz-zemlje/srbija-dala-vise-od-dva-miliona-evra-na-katastar-rudarskog-otpada-a-on-ne-radi",
+    "objavljeno": "2026-06-08"
+  },
+  {
+    "id": "eagrar-katastar-subotica-2024-1",
+    "izdavac": "Beta / N1",
+    "url": "https://n1info.rs/vesti/poljoprivrednici-srbije-zbog-neslaganja-podataka-e-agrara-i-katastra-preti-nam-kazna/",
+    "objavljeno": "2024-02-08"
+  },
+  {
+    "id": "svoj-na-svome-pocetak-2025-1",
+    "izdavac": "Vreme",
+    "url": "https://vreme.com/drustvo/zasto-je-kolabirao-sistema-za-onlajn-legalizaciju-objekata/",
+    "objavljeno": null
+  },
+  {
+    "id": "svoj-na-svome-pocetak-2025-2",
+    "izdavac": "RGZ",
+    "url": "https://www.rgz.gov.rs/vesti/vi%C5%A1e-od-420000-prijava-za-svoj-na-svome-od-8-do-25-decembra-%E2%80%93-besplatno-masovno-i-potpuno-digitalno",
+    "objavljeno": "2025-12-25"
+  },
+  {
+    "id": "aerodrom-pasosi-2025-1",
+    "izdavac": "B92 / Blic",
+    "url": "https://b92.cmsassets.com/putovanja/aktuelno/aktuelno/180914/pao-sistem-za-pasose-na-aerodromu-nikola-tesla-pocelo-manuelno-ocitavanje/vest",
+    "objavljeno": "2025-11-12"
+  },
+  {
+    "id": "aerodrom-pasosi-2026-1",
+    "izdavac": "Blic",
+    "url": "https://www.blic.rs/biznis/vesti/proradio-sistem-za-ocitavanje-pasosa-na-aerodromu-nikola-tesla-nakon-zastoja/1pvg60x",
+    "objavljeno": "2026-11-11"
+  },
+  {
+    "id": "nbs-lazni-zahtevi-2024-1",
+    "izdavac": "Nacionalni CERT",
+    "url": "https://www.cert.rs/rs/obavestenje/1308-Aktuelna-nova-internet-prevara-koja-zloupotrebljava-naziv-Narodne-banke-Srbije.html",
+    "objavljeno": "2024-11-20"
+  },
+  {
+    "id": "purs-lazni-povracaj-2025-1",
+    "izdavac": "Nacionalni CERT",
+    "url": "https://www.cert.rs/rs/obavestenje/1444-Aktuelna-nova-fi%C5%A1ing-kampanja-koja-zloupotrebljava-naziv-Poreske-uprave-Republike-Srbije.html",
+    "objavljeno": null
   }
 ]
