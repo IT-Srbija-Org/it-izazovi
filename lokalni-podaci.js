@@ -475,7 +475,8 @@ globalThis.lokalniPodaci = [
       "sazetak": "Ministarstvo je navelo nadogradnju i dodatne mere zaštite. N1 je trećeg dana izvestio da nastavnici i roditelji još nemaju pristup.",
       "izvori": [
         "dnevnik-2026-0",
-        "dnevnik-2026-1"
+        "dnevnik-2026-1",
+        "dnevnik-2026-vlada"
       ],
       "forum": [
         {
@@ -549,7 +550,8 @@ globalThis.lokalniPodaci = [
       "sazetak": "Banka je upozorila da SMS poruke upućuju korisnike na lažnu stranicu radi navodne potvrde identiteta. Broj oštećenih i iznos gubitaka nisu utvrđeni u izvorima.",
       "izvori": [
         "stedionica-2026-0",
-        "stedionica-2026-1"
+        "stedionica-2026-1",
+        "stedionica-2026-rtv"
       ],
       "forum": [
         {
@@ -1432,6 +1434,115 @@ globalThis.lokalniPodaci = [
         "izvor": "becej-turizam-domen-1",
         "utvrdjenaStetaRSD": null
       }
+    },
+    {
+      "id": "putarina-sms-avgust-2025",
+      "datum": "2025-08",
+      "naslov": "Lažne SMS kazne i putarine u ime Puteva Srbije",
+      "institucija": "Putevi Srbije",
+      "sektor": "Saobraćaj",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Institucija i mediji",
+      "poklapanje": "postojeći",
+      "redovi": [
+        280
+      ],
+      "forum": [
+        {
+          "red": 280,
+          "url": "https://bezbedanbalkan.net/thread-2038.html"
+        }
+      ],
+      "izvori": [
+        "putevi-avgust-blic"
+      ],
+      "mesto": "Širi obuhvat",
+      "sazetak": "U avgustu su mediji preneli upozorenje Puteva Srbije na lažne poruke o neplaćenim kaznama i putarini. Poruke su vodile na stranicu koja se predstavljala kao servis za plaćanje.",
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Objavljivati upozorenja u zvaničnoj aplikaciji i jasno navesti kako korisnici mogu da provere stanje putarine.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Javno preduzeće je upozorilo na kampanju. Broj oštećenih i iznos gubitaka nisu utvrđeni.",
+        "izvor": "putevi-avgust-blic",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "stara-pazova-ddos-2026",
+      "datum": "2026-11-10",
+      "naslov": "Deo sajta opštine Stara Pazova nedostupan",
+      "institucija": "Opština Stara Pazova",
+      "sektor": "Lokalna uprava",
+      "nivo": "Lokalni",
+      "vrsta": "Sajber napad",
+      "posledica": "Prekid usluge",
+      "potvrda": "Saopštenje opštine preneto u medijima",
+      "poklapanje": "moguće poklapanje",
+      "redovi": [
+        340
+      ],
+      "forum": [
+        {
+          "red": 340,
+          "url": "https://bezbedanbalkan.net/thread-2572.html"
+        }
+      ],
+      "izvori": [
+        "pazova-ddos-pazovacke",
+        "pazova-ddos-npu"
+      ],
+      "mesto": "Stara Pazova",
+      "sazetak": "Opština je saopštila da je njen sajt od 10. novembra izložen DDoS napadima i da neke stranice nisu dostupne. Građani su upućeni na telefonski kontakt.",
+      "uticaj": "Dokumentovana posledica",
+      "trajanje": "Od 10. novembra do najmanje 13. novembra prema lokalnim medijima. Datum punog oporavka nije utvrđen.",
+      "uzrok": "Opština je navela DDoS kao uzrok nedostupnosti. Forum zasebno opisuje promenu izgleda sajta i veza između ta dva opisa nije potvrđena.",
+      "mera": "Pripremiti zaštitu od preopterećenja i javiti građanima kako da pristupe ključnim informacijama tokom prekida.",
+      "procena": {
+        "tip": "Rad usluga",
+        "kriterijum": "Utvrđen prekid",
+        "razlog": "Opština je potvrdila nedostupnost pojedinih stranica.",
+        "izvor": "pazova-ddos-pazovacke",
+        "utvrdjenaStetaRSD": null
+      }
+    },
+    {
+      "id": "purs-instagram-2025",
+      "datum": "2025-10-01",
+      "naslov": "Lažni Instagram profil Poreske uprave",
+      "institucija": "Poreska uprava",
+      "sektor": "Javne finansije",
+      "nivo": "Republički",
+      "vrsta": "Fišing",
+      "posledica": "Pokušaj prevare",
+      "potvrda": "Institucija i mediji",
+      "poklapanje": "postojeći",
+      "redovi": [
+        285
+      ],
+      "forum": [
+        {
+          "red": 285,
+          "url": "https://bezbedanbalkan.net/thread-2111.html"
+        }
+      ],
+      "mesto": "Širi obuhvat",
+      "sazetak": "Poreska uprava upozorila je da se privatni Instagram profil predstavlja kao njen zvanični nalog i poziva građane da prijavljuju neregistrovanu prodaju.",
+      "izvori": [
+        "purs-instagram-2025-n1",
+        "purs-instagram-2025-danas"
+      ],
+      "uticaj": "Dokumentovan pokušaj",
+      "mera": "Na zvaničnom sajtu objaviti ažuriran spisak naloga i jasno istaknuti kanale za podnošenje prijava.",
+      "procena": {
+        "tip": "Prevara",
+        "kriterijum": "Pokušaj",
+        "razlog": "Institucija je potvrdila lažno predstavljanje. Izvori ne utvrđuju štetu ili broj oštećenih.",
+        "izvor": "purs-instagram-2025-n1",
+        "utvrdjenaStetaRSD": null
+      }
     }
   ],
   [
@@ -1907,6 +2018,48 @@ globalThis.lokalniPodaci = [
       "id": "eps-danas-salteri",
       "izdavac": "Danas · posledice po zaposlene i šaltere",
       "url": "https://www.danas.rs/vesti/ekonomija/zbog-popravke-opreme-ostecene-u-hakerskom-napadu-deo-zaposlenih-u-eps-u-poslat-kuci-salteri-i-dalje-ne-rade-u-funkciji-za-koji-dan/",
+      "objavljeno": null
+    },
+    {
+      "id": "putevi-avgust-blic",
+      "izdavac": "Blic",
+      "url": "https://www.blic.rs/vesti/drustvo/srbi-na-meti-nove-prevare-masovno-stizu-poruke-za-neplacene-kazne-i-putarinu/qgx9xys",
+      "objavljeno": "2025-08-02"
+    },
+    {
+      "id": "pazova-ddos-pazovacke",
+      "izdavac": "Pazovačke",
+      "url": "https://pazovacke.rs/opstina-stara-pazova-sajt-izlozen-ddos-napadima-pojedine-stranice-nedostupne/",
+      "objavljeno": null
+    },
+    {
+      "id": "pazova-ddos-npu",
+      "izdavac": "Nova Pazova Uživo",
+      "url": "https://novapazovauzivo.rs/hakerski-napadi-na-sajt-opstine-stara-pazova-gradjani-informacije-mogu-dobiti-telefonom/",
+      "objavljeno": "2026-11-13"
+    },
+    {
+      "id": "stedionica-2026-rtv",
+      "izdavac": "Radio-televizija Vojvodine",
+      "url": "https://www.rtv.rs/sr_lat/drustvo/banka-postanska-stedionica-upozorila-na-sve-cesce-prevarne-radnje-putem-laznog-predstavljanja_1763439.html",
+      "objavljeno": "2026-12-03"
+    },
+    {
+      "id": "dnevnik-2026-vlada",
+      "izdavac": "Vlada Srbije",
+      "url": "https://www.srbija.gov.rs/vest/1012959",
+      "objavljeno": "2026-12-04"
+    },
+    {
+      "id": "purs-instagram-2025-n1",
+      "izdavac": "N1",
+      "url": "https://n1info.rs/biznis/lazni-nalog-poreske-uprave-na-instagramu/",
+      "objavljeno": "2025-10-01"
+    },
+    {
+      "id": "purs-instagram-2025-danas",
+      "izdavac": "Danas",
+      "url": "https://www.danas.rs/vesti/ekonomija/poreska-uprava-instagram/",
       "objavljeno": null
     }
   ]

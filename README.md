@@ -13,6 +13,8 @@ Radna zbirka dokumentovanih problema sa informacionim sistemima u javnom sektoru
 
 Klik na traku u grafikonu uključuje filter za tu vrednost, a ponovni klik ga uklanja. Ostali filteri se primenjuju istovremeno. Kartice vremenske linije otvaraju opis i izvore.
 
+U mapi i tabeli posledica površina kruga prati broj različitih URL-ova u izabranoj grupi. Brojanje zanemaruje protokol, oznaku `www`, sidra i uobičajene parametre za praćenje. Medijske objave i potvrđeno povezane forumske teme ulaze u zbir. Više objava može da prenosi isto saopštenje, pa broj predstavlja dokumentovanost slučaja i ne meri broj nezavisnih potvrda ili visinu štete.
+
 Otvori `index.html` direktno sa diska za lokalni pregled. Posle izmene JSON podataka pokreni `node osvezi-lokalne-podatke.cjs` da osvežiš kopiju za lokalni prikaz.
 
 Stranica može da se servira i preko statičkog HTTP hostinga, gde učitava podatke iz direktorijuma `data/`. Putanje su relativne i rade i kada je GitHub Pages projekat u poddirektorijumu domena.

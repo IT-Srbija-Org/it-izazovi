@@ -38,7 +38,7 @@
   .detail p { margin:.4em 0; }
   a { color:var(--green); text-underline-offset:3px; }
 </style>
-<link rel="stylesheet" href="./atlas.css?v=4">
+<link rel="stylesheet" href="./atlas.css?v=5">
 <div class="mast"><div class="wrap mast-row">
   <span class="community">IT Zajednica Srbije</span>
   <div class="section-navigation">
@@ -91,7 +91,7 @@
     </details>
   </section>
   <section class="chart impact"><h2 id="impact-title" tabindex="-1">Mapa dokumentovanih posledica</h2>
-    <p>Broj događaja prema vrsti posledice i utvrđenom obimu. Izaberi broj za odgovarajuće dosijee. Ponovni izbor uklanja tu podelu.</p>
+    <p>Broj u ćeliji pokazuje događaje. Površina kruga pokazuje broj jedinstvenih linkova do izvora u toj grupi. Izaberi ćeliju za odgovarajuće dosijee.</p>
     <table><thead><tr><th scope="col">Posledica</th><th scope="col"><span aria-hidden="true">▰</span> Širok uticaj</th><th scope="col"><span aria-hidden="true">◆</span> Dokumentovana posledica</th><th scope="col"><span aria-hidden="true">○</span> Pokušaj</th></tr></thead><tbody id="impact-rows"></tbody></table>
   </section>
   <div class="comparison"><section class="chart" aria-labelledby="chart-title">
@@ -99,7 +99,7 @@
     </div>
     <div class="bars" id="bars"></div>
   </section>
-  <section class="chart geo"><h2 id="geo-title" tabindex="-1">Lokalni slučajevi</h2><div id="map"></div><p class="muted">Tačke označavaju mesto događaja. Izaberi grad za filtriranje.</p><small>Podloga · Natural Earth</small></section></div>
+  <section class="chart geo"><h2 id="geo-title" tabindex="-1">Lokalni slučajevi</h2><div id="map"></div><p class="muted">Broj uz grad označava događaje, a površina kruga broj jedinstvenih linkova do izvora. Izaberi grad za filtriranje.</p><small>Podloga · Natural Earth</small></section></div>
   <section aria-labelledby="list-title">
     <div class="chart-head"><h2 id="list-title" tabindex="-1">Dosijei događaja</h2></div>
     <div class="listing">
@@ -124,5 +124,5 @@
 <script defer src="./lokalni-podaci.js"></script>
 <script defer src="./vendor/dist/d3.min.js"></script>
 <script defer src="./vendor/karta.js"></script>
-<script defer src="./izvestaj.js?v=3"></script>
+<script defer src="./izvestaj.js?v=4"></script>
 </html>

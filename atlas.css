@@ -129,6 +129,15 @@ body:has(#view-menu[open]) { overflow:hidden; }
 }
 .impact table { width:100%; table-layout:fixed; border-collapse:collapse; }
 .impact th,.impact td { text-align:center; padding:4px; font-size:.88rem; overflow-wrap:anywhere; }
+.impact td button small { display:block; font-size:.68rem; }
+.source-point {
+  display:block;
+  width:var(--diameter);
+  height:var(--diameter);
+  border-radius:50%;
+  margin:.15rem auto;
+  background:#237183;
+}
 .impact th:first-child { text-align:left; }
 .impact button { width:100%; background:#e5efea; }
 .impact button:disabled { background:transparent; color:#626c69; border-color:transparent; cursor:default; }

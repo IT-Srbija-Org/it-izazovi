@@ -83,13 +83,36 @@ function incidentLabels(event) {
   return labels;
 }
 
+function sourceKey(address) {
+  const url = new URL(address);
+  url.hash = "";
+  url.hostname = url.hostname.replace(/^www\./, "");
+  url.pathname = url.pathname.replace(/\/$/, "");
+  for (const key of [...url.searchParams.keys()]) {
+    if (/^(utm_|fbclid$|gclid$)/i.test(key)) url.searchParams.delete(key);
+  }
+  url.searchParams.sort();
+  return url.host + url.pathname + url.search;
+}
+
+const sourceRadius = count => 3 * Math.sqrt(count);
+
 function start(events, sources) {
   const levels = ["Širok dokumentovan uticaj", "Dokumentovana posledica", "Dokumentovan pokušaj"];
   const colors = d3.scaleOrdinal(levels, ["#ac4728", "#237183", "#88672b"]);
   let selected = events.find(e => e.brojOsoba)?.id;
-  const catalog = events.map(event => ({ ...event, tipStete: event.procena?.tip || "Neocenjeno", godina: event.datum.slice(0, 4) }))
-    .sort((a, b) => b.datum.localeCompare(a.datum));
   const sourceById = new Map(sources.map(source => [source.id, source]));
+  const catalog = events.map(event => {
+    const links = event.izvori.map(id => sourceById.get(id).url);
+    if (event.poklapanje === "postojeći") links.push(...event.forum.map(topic => topic.url));
+    return {
+      ...event,
+      tipStete: event.procena?.tip || "Neocenjeno",
+      godina: event.datum.slice(0, 4),
+      sourceKeys: new Set(links.map(sourceKey)),
+    };
+  }).sort((a, b) => b.datum.localeCompare(a.datum));
+  const countSources = rows => new Set(rows.flatMap(event => [...event.sourceKeys])).size;
   const values = field => [...new Set(catalog.map(event => event[field]))].sort(compare);
 
   for (const [field, [label, empty]] of Object.entries(fields)) {
@@ -180,13 +203,21 @@ function start(events, sources) {
       heading.scope = "row";
       tr.append(heading);
       for (const level of levels) {
-        const total = impactContext.filter(e => e.tipStete === type && e.uticaj === level).length;
+        const rows = impactContext.filter(e => e.tipStete === type && e.uticaj === level);
+        const total = rows.length;
+        const sourceTotal = countSources(rows);
         const cell = node("td");
         const button = node("button", String(total));
+        if (sourceTotal) {
+          const point = node("span", undefined, "source-point");
+          point.setAttribute("aria-hidden", "true");
+          point.style.setProperty("--diameter", 2 * sourceRadius(sourceTotal) + "px");
+          button.append(point, node("small", sourceTotal + " izv."));
+        }
         const active = controls.tipStete.value === type && controls.uticaj.value === level;
         button.disabled = !total && !active;
         button.setAttribute("aria-pressed", String(active));
-        button.setAttribute("aria-label", [type, level, total].join(" · "));
+        button.setAttribute("aria-label", [type, level, total + " događaja", sourceTotal + " izvora"].join(" · "));
         button.onclick = () => {
           controls.tipStete.value = active ? "" : type;
           controls.uticaj.value = active ? "" : level;
@@ -230,23 +261,23 @@ function start(events, sources) {
       ["Beograd",20.46,44.81,11], ["Niš",21.90,43.32,0]
     ];
     const projection = d3.geoMercator().fitExtent([[10,8],[197,200]], globalThis.obris);
-    const totals = d3.rollup(context, rows => rows.length, e => e.mesto);
+    const totals = d3.rollup(context, rows => ({ events: rows.length, sources: countSources(rows) }), e => e.mesto);
     const svg = d3.select("#map").selectAll("svg").data([null]).join("svg").attr("viewBox","27 0 174 210").attr("aria-label","Gradovi sa lokalnim događajima");
     svg.selectAll("path").data([globalThis.obris]).join("path").attr("d",d3.geoPath(projection)).attr("fill","#e4e9df").attr("stroke","#9bada8");
     const marks = svg.selectAll("g").data(locations).join("g").attr("role","button").attr("tabindex",0)
       .attr("aria-pressed", ([city]) => String(controls.mesto.value === city))
-      .attr("aria-label", ([city]) => city + ", događaji: " + (totals.get(city) || 0))
+      .attr("aria-label", ([city]) => city + ", događaji: " + (totals.get(city)?.events || 0) + ", izvori: " + (totals.get(city)?.sources || 0))
       .attr("transform", ([,lon,lat]) => "translate(" + projection([lon,lat]) + ")");
     function activate(city) { controls.mesto.value = controls.mesto.value === city ? "" : city; render(); }
     marks.on("click", (_, [city]) => activate(city)).on("keydown", (event,[city]) => {
       if (["Enter"," "].includes(event.key)) { event.preventDefault(); activate(city); }
     });
-    marks.selectAll("circle").data(d => [d]).join("circle").attr("r",6)
+    marks.selectAll("circle").data(d => [d]).join("circle").attr("r", ([city]) => sourceRadius(totals.get(city)?.sources || 0))
       .attr("fill",([city]) => controls.mesto.value === city ? "#a44628" : "#196980").attr("stroke","white");
     marks.selectAll("line").data(d => [d]).join("line").attr("x1",5).attr("x2",11)
       .attr("y2",d => d[3]).attr("stroke","#54716a");
     marks.selectAll("text").data(d => [d]).join("text").attr("x",13).attr("y",d => 4+d[3]).attr("font-size",11)
-      .text(([city]) => city + " · " + (totals.get(city) || 0));
+      .text(([city]) => city + " · " + (totals.get(city)?.events || 0));
   }
 
   function drawTimeline(visible) {
