@@ -1,7 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const files = ["dogadjaji.json", "izvori.json"];
+const files = ["dogadjaji.json", "izvori.json", "otvorene-teme.json"];
 const data = files.map(file =>
   JSON.parse(fs.readFileSync(path.join(__dirname, "data", file), "utf8")));
 

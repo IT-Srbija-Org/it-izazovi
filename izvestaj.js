@@ -413,3 +413,104 @@ data
   .catch(() => {
     get("count").textContent = "Podaci nisu učitani. Proveri da li su svi fajlovi izveštaja u istom direktorijumu.";
   });
+
+function showOpenTopics(groups) {
+  const query = get("open-topics-query");
+  const type = get("open-topics-type");
+  const status = get("open-topics-status");
+  const list = get("open-topics-list");
+  const more = get("open-topics-more");
+  const pageSize = 24;
+  const rowCount = groups.reduce((sum, group) => sum + group.redovi.length, 0);
+  const types = new Set(groups.flatMap(group => group.redovi.map(row => row.vrsta)));
+  [...types].sort(compare).forEach(label => type.add(new Option(label, label)));
+
+  function topic(group) {
+    const entry = node("details", undefined, "open-topic-entry");
+    const numbers = group.redovi.map(row => row.red).join(", ");
+    const first = group.redovi[0];
+    entry.append(node("summary", [first.naslov, first.godina, "Excel " + numbers, group.veza].filter(Boolean).join(" · ")));
+    for (const row of group.redovi) {
+      const article = node("article");
+      const heading = node("h3", "Red " + row.red + (group.veza ? " · " + row.naslov : ""));
+      const found = node("p", "Utvrđeno — " + row.nalaz);
+      const missing = node("p", "Nedostaje — " + row.nedostaje);
+      const provenance = node("p", "Izvor prijave — Bezbedan Balkan, red " + row.red +
+        (row.forumOtvoren ? ". Tema je otvorena pri proveri." : ". Tema je bila nedostupna pri proveri."));
+      article.append(heading, found, missing, provenance);
+      if (row.dodatniIzvor) article.append(node("p", "Dodatni izvor — " + row.dodatniIzvor));
+      for (const [label, href] of row.izvori || []) {
+        const link = node("a", label);
+        link.href = href;
+        const paragraph = node("p");
+        paragraph.append(link);
+        article.append(paragraph);
+      }
+      if (row.dosije) {
+        const link = node("a", "Srodni dosije i izvori");
+        link.href = "#dosije-" + row.dosije;
+        link.addEventListener("click", event => {
+          const detail = get("dosije-" + row.dosije);
+          if (detail) detail.open = true;
+          else {
+            event.preventDefault();
+            get("clear").click();
+            const resetDetail = get("dosije-" + row.dosije);
+            if (resetDetail) {
+              resetDetail.open = true;
+              resetDetail.querySelector("summary").focus();
+              resetDetail.scrollIntoView({ block: "start" });
+            }
+          }
+        });
+        const paragraph = node("p");
+        paragraph.append(link);
+        article.append(paragraph);
+      }
+      entry.append(article);
+    }
+    return entry;
+  }
+
+  let matching = [];
+  let shown = 0;
+  function appendPage(moveFocus = false) {
+    const entries = matching.slice(shown, shown + pageSize).map(topic);
+    list.append(...entries);
+    shown += entries.length;
+    more.hidden = shown >= matching.length;
+    if (moveFocus) entries[0]?.querySelector("summary").focus();
+  }
+
+  function update() {
+    const words = normalize(query.value.trim()).split(/\s+/);
+    matching = groups.filter(group => {
+      if (status.value === "grouped" && !group.veza) return false;
+      return group.redovi.some(row => {
+        const context = Boolean(row.izvori?.length || row.dosije || row.dodatniIzvor);
+        if (type.value && row.vrsta !== type.value) return false;
+        if (status.value === "context" && !context || status.value === "unconfirmed" && context) return false;
+        const text = normalize([row.red, row.godina, row.naslov, row.nalaz, row.nedostaje].join(" "));
+        return words.every(word => text.includes(word));
+      });
+    });
+    const matchedRows = matching.reduce((sum, group) => sum + group.redovi.length, 0);
+    get("open-topics-count").textContent = matchedRows + " od " + rowCount + " Excel redova";
+    list.replaceChildren();
+    shown = 0;
+    appendPage();
+  }
+
+  query.addEventListener("input", update);
+  type.addEventListener("change", update);
+  status.addEventListener("change", update);
+  more.addEventListener("click", () => appendPage(true));
+  update();
+}
+
+const openTopics = location.protocol === "file:"
+  ? Promise.resolve(globalThis.lokalniPodaci?.[2])
+  : read("./data/otvorene-teme.json");
+openTopics.then(showOpenTopics).catch(() => {
+  get("open-topics-count").textContent = "Excel teme trenutno nisu dostupne.";
+});

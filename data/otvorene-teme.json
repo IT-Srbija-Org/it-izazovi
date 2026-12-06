@@ -1,0 +1,4806 @@
+[
+  {
+    "redovi": [
+      {
+        "red": 26,
+        "godina": 2022,
+        "vrsta": "Podaci",
+        "naslov": "Navod o curenju podataka studenata u Beogradu",
+        "forumOtvoren": true,
+        "nalaz": "BIRN beleži postojanje navoda.",
+        "nedostaje": "Nezavisna potvrda sadržaja baze, njenog porekla i obima.",
+        "izvori": [
+          [
+            "BIRN · pregled informacione bezbednosti",
+            "https://birn.rs/informaciona-bezbednost-srbije/"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 67,
+        "godina": 2023,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava problema sa e-poštom Grada Smedereva",
+        "forumOtvoren": false,
+        "nalaz": "Medijski izveštaj potvrđuje višemesečnu nedostupnost gradskog sajta.",
+        "nedostaje": "Potvrda da je problem sa e-poštom iz ovog reda povezan sa nedostupnošću sajta.",
+        "dosije": "smederevo-sajt-2022"
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 108,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "Lažna stranica Narodne banke na Fejsbuku",
+        "forumOtvoren": true,
+        "nalaz": "Nacionalni CERT je dokumentovao sličnu kampanju iz novembra 2022.",
+        "nedostaje": "Identifikacija stranice iz teme i potvrda da je reč o istoj kampanji.",
+        "dosije": "nbs-dina-2022"
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 214,
+        "godina": 2024,
+        "vrsta": "Dostupnost",
+        "naslov": "Navod o prekidu sistema skladišta gasa Banatski Dvor",
+        "forumOtvoren": true,
+        "nalaz": "Javno izveštavanje beleži tvrdnju grupe o incidentu.",
+        "nedostaje": "Nezavisna potvrda prekida ključnih sistema, trajanja i obima.",
+        "dodatniIzvor": "GalaxyWarden · pregled navoda grupe"
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 258,
+        "godina": 2025,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava lažnog računa za električnu energiju",
+        "forumOtvoren": true,
+        "nalaz": "RTS je dokumentovao kampanju lažnih poruka u ime EPS-a u martu 2025.",
+        "nedostaje": "Veza sa konkretnom porukom iz teme i potvrda prisustva malvera.",
+        "dosije": "eps-fising-mart"
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 303,
+        "godina": 2026,
+        "vrsta": "Prevare",
+        "naslov": "Lažna investiciona ponuda QuantumAI",
+        "forumOtvoren": true,
+        "nalaz": "FakeNews Tragač je dokumentovao prevaru pod tim nazivom.",
+        "nedostaje": "Potvrda da je u pitanju ista stranica iz forumske prijave.",
+        "izvori": [
+          [
+            "FakeNews Tragač",
+            "https://fakenews.rs/2026/04/24/gazinvest-quantumai-immediate-growth/"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 307,
+        "godina": 2026,
+        "vrsta": "Dostupnost",
+        "naslov": "Navod o incidentu na Univerzitetu u Beogradu",
+        "forumOtvoren": true,
+        "nalaz": "Industrijski pregledi beleže da je grupa preuzela odgovornost.",
+        "nedostaje": "Nezavisna potvrda prekida ili curenja i njihovog obima.",
+        "dodatniIzvor": "RansomwareRadar i GalaxyWarden · evidencija navoda grupe"
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 322,
+        "godina": 2026,
+        "vrsta": "Dostupnost",
+        "naslov": "Prijava nedostupnosti sajta Opštine Bečej",
+        "forumOtvoren": false,
+        "nalaz": "Lokalni medij potvrđuje nedostupnost sajta drugog javnog subjekta u Bečeju.",
+        "nedostaje": "Direktna potvrda nedostupnosti opštinskog sajta u vreme prijave.",
+        "dosije": "becej-sportski-centar"
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 327,
+        "godina": 2026,
+        "vrsta": "Podaci",
+        "naslov": "Evidencije Uprave za strance pomenute kao meta",
+        "forumOtvoren": true,
+        "nalaz": "MUP je naveo evidencije Uprave za strance među metama.",
+        "nedostaje": "Potvrda da je došlo do curenja iz konkretnog reda i koliki je obim.",
+        "izvori": [
+          [
+            "RTS · izveštaj o saopštenju MUP-a",
+            "https://www.rts.rs/lat/vesti/hronika/6027954/hakeri-bia-mup.html"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 328,
+        "godina": 2026,
+        "vrsta": "Podaci",
+        "naslov": "Navod o objavi zasebne baze Telekoma Srbije",
+        "forumOtvoren": true,
+        "nalaz": "Zaseban slučaj sa podacima korisnika m:SAT TV ima javnu dokumentaciju.",
+        "nedostaje": "Potvrda da veća baza iz ove teme postoji i da potiče od Telekoma.",
+        "dosije": "telekom-msat"
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 329,
+        "godina": 2026,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Baza javnih izvršitelja pomenuta kao meta",
+        "forumOtvoren": true,
+        "nalaz": "MUP je naveo bazu javnih izvršitelja među metama.",
+        "nedostaje": "Potvrda porekla i sadržaja podataka pomenutih u konkretnom oglasu.",
+        "izvori": [
+          [
+            "N1 · izveštaj o saopštenju MUP-a",
+            "https://n1info.rs/vesti/inf-grupa-hapsenje-hakeri-krali-podatke-drzavnih-institucija-kompanija-licne-podatke-gradjana/"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 375,
+        "godina": 2026,
+        "vrsta": "Dostupnost",
+        "naslov": "Navod o incidentu na projektu SENVIBE",
+        "forumOtvoren": false,
+        "nalaz": "Izveštaji prenose tvrdnju grupe.",
+        "nedostaje": "Nezavisna potvrda porekla podataka, obima ili prekida rada.",
+        "dodatniIzvor": "DeXpose · pregled navoda grupe"
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 2,
+        "godina": 2022,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 3,
+        "godina": 2022,
+        "vrsta": "Prevare",
+        "naslov": "Phishing Test (sa lokalnim primerima)",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 4,
+        "godina": 2022,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 5,
+        "godina": 2022,
+        "vrsta": "Prevare",
+        "naslov": "Phishing sa",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 6,
+        "godina": 2022,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 7,
+        "godina": 2022,
+        "vrsta": "Prevare",
+        "naslov": "Carina phishing nagradna igra",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 8,
+        "godina": 2022,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 9,
+        "godina": 2022,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 11,
+        "godina": 2022,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 12,
+        "godina": 2022,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 13,
+        "godina": 2022,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 14,
+        "godina": 2022,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 15,
+        "godina": 2022,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 16,
+        "godina": 2022,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 17,
+        "godina": 2022,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 18,
+        "godina": 2022,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 19,
+        "godina": 2022,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 20,
+        "godina": 2022,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 24,
+        "godina": 2022,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 25,
+        "godina": 2022,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 27,
+        "godina": 2022,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 28,
+        "godina": 2022,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 29,
+        "godina": 2022,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 30,
+        "godina": 2022,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 31,
+        "godina": 2022,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 32,
+        "godina": 2022,
+        "vrsta": "Prevare",
+        "naslov": "Novi Phishing Poste Srbije (Latinica)",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 33,
+        "godina": 2023,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 34,
+        "godina": 2023,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 35,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 36,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "Pošta phishing via Viber",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 37,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 38,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 39,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 40,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 41,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 42,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 43,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 44,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 45,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 46,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 47,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 48,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 49,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 50,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 51,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 52,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 53,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 54,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 55,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 56,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 57,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 58,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 59,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 60,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 61,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "Prijava lažnog predstavljanja ili internet prevare",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 62,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 63,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 64,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 65,
+        "godina": 2023,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 66,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 68,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 69,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 70,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 71,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 72,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 73,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "Posta SMS Phishing (svinjetina)",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 74,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "Pošta e-mail scam: Pošta vas obaveštava da pošiljka još uvek čeka vaša uputstva",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 75,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "Lažne vesti o Siniši Malom i jednokratnoj pomoći",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 76,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 77,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 78,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 79,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 80,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 81,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 82,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 83,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 84,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 85,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 86,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 87,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "Pošta prevara koja cilja iphone korisnike preko iMessage",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 88,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 89,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 90,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 91,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 92,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 93,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 94,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 95,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 96,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 97,
+        "godina": 2023,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 98,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "Slučajnost ili nešto više? Pošta scam SMS stiže primaocu dan nakon slanja pošiljke",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 99,
+        "godina": 2023,
+        "vrsta": "Prevare",
+        "naslov": "pošta scam",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 100,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 101,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 102,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 103,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 104,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 105,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 106,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 107,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 109,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 110,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 111,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 112,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 113,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 114,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 115,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 116,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 117,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 118,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 119,
+        "godina": 2023,
+        "vrsta": "Dostupnost",
+        "naslov": "Prijava mogućeg prekida ili incidenta koji utiče na dostupnost",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda pogođene usluge, trajanja prekida i uzroka."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 120,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 121,
+        "godina": 2023,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 122,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 123,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 124,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 125,
+        "godina": 2023,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 126,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 127,
+        "godina": 2023,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 129,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 130,
+        "godina": 2023,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 131,
+        "godina": 2023,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 132,
+        "godina": 2023,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 133,
+        "godina": 2024,
+        "vrsta": "Prevare",
+        "naslov": "sumnjiv domen - telekom srbija nagradna igra",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 134,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 135,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 136,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 137,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 138,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 139,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 140,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 141,
+        "godina": 2024,
+        "vrsta": "Prevare",
+        "naslov": "Air Serbia pokušaj prevare kada se na twitteru zatraži pomoć od zvaničnog profila",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 142,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 143,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 144,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 145,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 146,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 147,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 148,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 149,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 150,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 151,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 153,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 154,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 155,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 156,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 157,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 158,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 159,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 160,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 161,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 162,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 163,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 164,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 165,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 166,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 167,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 168,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 169,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 170,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 171,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 172,
+        "godina": 2024,
+        "vrsta": "Prevare",
+        "naslov": "Prijava lažnog predstavljanja ili internet prevare",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 173,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 174,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 175,
+        "godina": 2024,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 176,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 177,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 179,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 180,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 181,
+        "godina": 2024,
+        "vrsta": "Prevare",
+        "naslov": "Prijava lažnog predstavljanja ili internet prevare",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 182,
+        "godina": 2024,
+        "vrsta": "Prevare",
+        "naslov": "Lažni parking servis na google maps",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 183,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 184,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 185,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 186,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 187,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 188,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "veza": "Mogući duplikat",
+    "redovi": [
+      {
+        "red": 189,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      },
+      {
+        "red": 266,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 190,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 191,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 192,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 193,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 194,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 195,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 196,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 197,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 198,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 199,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 200,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 201,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "veza": "Mogući duplikat",
+    "redovi": [
+      {
+        "red": 202,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      },
+      {
+        "red": 204,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 203,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 205,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 206,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 207,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 208,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 209,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 210,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 211,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 212,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 213,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 215,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 216,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 217,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 218,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 219,
+        "godina": 2024,
+        "vrsta": "Prevare",
+        "naslov": "pošta scam preko mejla (bonus: otkrio telegram bota od lopova)",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 220,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 221,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 222,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 223,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 224,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 225,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 226,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 227,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 228,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 229,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 230,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 231,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 232,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 233,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 234,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 235,
+        "godina": 2024,
+        "vrsta": "Prevare",
+        "naslov": "Narodna Banka Srbije - Poštanska Štedionica fišing + gomila lažnih NBS profila na FB",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 236,
+        "godina": 2024,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 237,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 238,
+        "godina": 2024,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 239,
+        "godina": 2024,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 240,
+        "godina": 2025,
+        "vrsta": "Prevare",
+        "naslov": "MTS Moj nalog SMS fišing",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 241,
+        "godina": 2025,
+        "vrsta": "Dostupnost",
+        "naslov": "Prijava mogućeg prekida ili incidenta koji utiče na dostupnost",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda pogođene usluge, trajanja prekida i uzroka."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 242,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 243,
+        "godina": 2025,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 244,
+        "godina": 2025,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 245,
+        "godina": 2025,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 246,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 247,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 249,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 250,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 252,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 253,
+        "godina": 2025,
+        "vrsta": "Prevare",
+        "naslov": "NIS prevara sa \"Akcijama NISa\"",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 254,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 255,
+        "godina": 2025,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 256,
+        "godina": 2025,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 257,
+        "godina": 2025,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 260,
+        "godina": 2025,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 261,
+        "godina": 2025,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 262,
+        "godina": 2025,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 263,
+        "godina": 2025,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 264,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 265,
+        "godina": 2025,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 267,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 268,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 269,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 270,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 271,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 272,
+        "godina": 2025,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 273,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 274,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 275,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 276,
+        "godina": 2025,
+        "vrsta": "Prevare",
+        "naslov": "Prijava lažnog predstavljanja ili internet prevare",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 277,
+        "godina": 2025,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 279,
+        "godina": 2025,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 281,
+        "godina": 2025,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 282,
+        "godina": 2025,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 283,
+        "godina": 2025,
+        "vrsta": "Prevare",
+        "naslov": "\"Vaša poreska prijava je uspešno obrađena\" - Poreska Uprava (PURS) fišing",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 286,
+        "godina": 2025,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 287,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 290,
+        "godina": 2025,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 291,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 292,
+        "godina": 2025,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 293,
+        "godina": 2025,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 294,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 295,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 296,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 297,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 298,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 299,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 300,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 301,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 302,
+        "godina": 2026,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 308,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 309,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 311,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 312,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 314,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 315,
+        "godina": 2026,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 316,
+        "godina": 2026,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 317,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 318,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 319,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 320,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 321,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 323,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 324,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 325,
+        "godina": 2026,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 326,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 330,
+        "godina": 2026,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 332,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 333,
+        "godina": 2026,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 334,
+        "godina": 2026,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 335,
+        "godina": 2026,
+        "vrsta": "Podaci",
+        "naslov": "Navod o izlaganju ili objavi podataka",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda porekla podataka, njihovog obima i pogođenih osoba."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 337,
+        "godina": 2026,
+        "vrsta": "Dostupnost",
+        "naslov": "Prijava mogućeg prekida ili incidenta koji utiče na dostupnost",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda pogođene usluge, trajanja prekida i uzroka."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 338,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 339,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 341,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 342,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 343,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 344,
+        "godina": 2026,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "veza": "Mogući duplikat",
+    "redovi": [
+      {
+        "red": 345,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      },
+      {
+        "red": 384,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 346,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "veza": "Ponovljen naslov",
+    "redovi": [
+      {
+        "red": 347,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      },
+      {
+        "red": 348,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 349,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 350,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 351,
+        "godina": 2026,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 352,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 353,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 354,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 355,
+        "godina": 2026,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 356,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 357,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 358,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 359,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 360,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 361,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 362,
+        "godina": 2026,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 363,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 364,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 365,
+        "godina": 2026,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 366,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 368,
+        "godina": 2026,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 369,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 370,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 371,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 373,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 374,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 376,
+        "godina": 2026,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 379,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 380,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 382,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 383,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 385,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 386,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 388,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 389,
+        "godina": 2026,
+        "vrsta": "Prevare",
+        "naslov": "- sumnjiv domen za fišing eID portala za elektronsku identifikaciju",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Nezavisna potvrda kampanje, njenog perioda i eventualne štete."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 390,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 391,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 392,
+        "godina": 2026,
+        "vrsta": "Ostalo",
+        "naslov": "Prijava IT ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Pouzdan javni izvor koji opisuje isti događaj, vreme i posledice."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 394,
+        "godina": 2026,
+        "vrsta": "Javni sajtovi",
+        "naslov": "Prijava moguće neovlašćene izmene ili problema sa javnim sajtom",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda izmenjenog sadržaja, vremena događaja i uticaja na uslugu."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 395,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 396,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 397,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 398,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": true,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 399,
+        "godina": 2026,
+        "vrsta": "Sumnjiva aktivnost",
+        "naslov": "Prijava sumnjive aktivnosti ili bezbednosnog problema",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Tehnička potvrda događaja i potvrda posledice po uslugu ili podatke."
+      }
+    ]
+  },
+  {
+    "redovi": [
+      {
+        "red": 400,
+        "godina": 2026,
+        "vrsta": "Nalozi i pristup",
+        "naslov": "Navod o neovlašćenom pristupu ili kompromitovanom nalogu",
+        "forumOtvoren": false,
+        "nalaz": "Evidentiran je forumski navod. U pregledanim javnim izvorima nema dovoljne potvrde istog slučaja.",
+        "nedostaje": "Potvrda vrste i obima neovlašćenog pristupa i posledica po korisnike."
+      }
+    ]
+  }
+]
