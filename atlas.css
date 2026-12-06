@@ -43,6 +43,14 @@ main { padding-block:20px 65px; }
 .geo g[role=button] { cursor:pointer; }
 @media(max-width:760px) { .comparison { grid-template-columns:1fr; } }
 .bar { grid-template-columns:minmax(80px,1fr) minmax(30px,.8fr) 24px; }
+@media (prefers-color-scheme: dark) {
+  .bar { color:#f1f8fa; background:#233944; border-color:#647f8d; }
+  .bar .track { background:#3b5564; }
+  .bar .fill { background:#a2e4f5; }
+  .bar[aria-pressed="true"] { color:#102b36; background:#c4edf6; border-color:#17647b; }
+  .bar[aria-pressed="true"] .track { background:#f1fbfd; }
+  .bar[aria-pressed="true"] .fill { background:#17647b; }
+}
 #events details { background:white; margin:7px 0; padding:0 14px; border:1px solid var(--line); border-radius:10px; }
 .detail dl { display:grid; grid-template-columns:minmax(90px,1fr) 3fr; gap:6px 12px; }
 .detail dt { font-weight:650; } .detail dd { margin:0; }
