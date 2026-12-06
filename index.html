@@ -41,7 +41,10 @@
 <link rel="stylesheet" href="./atlas.css">
 <div class="mast"><div class="wrap mast-row">
   <span class="community">IT Zajednica Srbije</span>
-  <button id="menu-open" aria-haspopup="dialog" aria-controls="view-menu"><span aria-hidden="true">☰</span> Prikaz <span id="filter-total"></span></button>
+  <div class="project-links mast-actions">
+    <a class="github-link" href="https://github.com/IT-Srbija-Org/it-izazovi" aria-label="GitHub repozitorijum" title="GitHub repozitorijum"><img src="./assets/github.svg" alt="" width="24" height="24"></a>
+    <button id="menu-open" aria-haspopup="dialog" aria-controls="view-menu"><span aria-hidden="true">☰</span> Prikaz <span id="filter-total"></span></button>
+  </div>
 </div></div>
 <dialog id="view-menu" aria-labelledby="menu-title">
   <div class="menu-head"><h2 id="menu-title">Prikaz događaja</h2><button id="menu-close" aria-label="Zatvori meni">✕</button></div>
@@ -59,9 +62,6 @@
 </dialog>
 <header>
   <div class="wrap">
-    <nav class="project-links" aria-label="Repozitorijum">
-      <a class="github-link" href="https://github.com/IT-Srbija-Org/it-izazovi" aria-label="GitHub repozitorijum" title="GitHub repozitorijum"><img src="./assets/github.svg" alt="" width="24" height="24"></a>
-    </nav>
     <h1>Javni sistemi pod lupom</h1>
     <p>Dokumentovani zastoji, sajber napadi i problemi sa podacima u javnom sektoru Srbije.</p>
   </div>

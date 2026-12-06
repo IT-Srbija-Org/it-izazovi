@@ -51,6 +51,8 @@ main { padding-block:20px 65px; }
 .mast { position:sticky; top:0; z-index:5; background:#182d3b; color:white; border-bottom:1px solid #465763; }
 .mast-row,.menu-head,.menu-foot { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 .mast-row { min-height:60px; }
+.mast-actions { flex-wrap:nowrap; flex-shrink:0; gap:.25rem; }
+.mast-actions button { white-space:nowrap; }
 .community { color:#f2cc9c; font-weight:750; }
 #menu-open { background:#283f4e; color:white; border-color:#667881; }
 button,input,select { min-height:44px; }
