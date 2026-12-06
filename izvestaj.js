@@ -113,6 +113,35 @@ function start(events, sources) {
     };
   }).sort((a, b) => b.datum.localeCompare(a.datum));
   const countSources = rows => new Set(rows.flatMap(event => [...event.sourceKeys])).size;
+  const picker = get("event-picker");
+
+  function openCase(event) {
+    const detail = get("dosije-" + event.id);
+    detail.open = true;
+    detail.querySelector("summary").focus({ preventScroll: true });
+    detail.scrollIntoView({ block: "start" });
+  }
+
+  function pickEvents(title, rows, onSelect, action) {
+    get("event-picker-title").textContent = title;
+    const list = node("ul", undefined, "event-picker-list");
+    for (const event of rows) {
+      const item = node("li");
+      const button = node("button");
+      button.type = "button";
+      button.append(node("strong", event.naslov), node("span", event.datum + " · " + event.institucija));
+      button.onclick = () => {
+        picker.close();
+        onSelect(event);
+      };
+      item.append(button);
+      list.append(item);
+    }
+    const body = get("event-picker-body");
+    body.replaceChildren(list);
+    if (action) body.append(action);
+    picker.showModal();
+  }
   const values = field => [...new Set(catalog.map(event => event[field]))].sort(compare);
 
   for (const [field, [label, empty]] of Object.entries(fields)) {
@@ -258,25 +287,44 @@ function start(events, sources) {
     const locations = [
       ["Subotica",19.67,46.10,-1], ["Bečej",20.03,45.62,0],
       ["Novi Sad",19.84,45.26,0], ["Stara Pazova",20.16,44.99,2],
-      ["Beograd",20.46,44.81,11], ["Niš",21.90,43.32,0]
+      ["Beograd",20.46,44.81,5], ["Smederevo",20.93,44.66,16],
+      ["Niš",21.90,43.32,0], ["Vladičin Han",22.06,42.71,0,-1]
     ];
     const projection = d3.geoMercator().fitExtent([[10,8],[197,200]], globalThis.obris);
-    const totals = d3.rollup(context, rows => ({ events: rows.length, sources: countSources(rows) }), e => e.mesto);
+    const byCity = d3.group(context, e => e.mesto);
+    const totals = new Map([...byCity].map(([city, rows]) => [city, { events: rows.length, sources: countSources(rows) }]));
     const svg = d3.select("#map").selectAll("svg").data([null]).join("svg").attr("viewBox","27 0 174 210").attr("aria-label","Gradovi sa lokalnim događajima");
     svg.selectAll("path").data([globalThis.obris]).join("path").attr("d",d3.geoPath(projection)).attr("fill","#e4e9df").attr("stroke","#9bada8");
-    const marks = svg.selectAll("g").data(locations).join("g").attr("role","button").attr("tabindex",0)
-      .attr("aria-pressed", ([city]) => String(controls.mesto.value === city))
+    const marks = svg.selectAll("g").data(locations.filter(([city]) => byCity.has(city)), d => d[0]).join("g").attr("role","button").attr("tabindex",0)
+      .attr("aria-haspopup", "dialog")
       .attr("aria-label", ([city]) => city + ", događaji: " + (totals.get(city)?.events || 0) + ", izvori: " + (totals.get(city)?.sources || 0))
       .attr("transform", ([,lon,lat]) => "translate(" + projection([lon,lat]) + ")");
-    function activate(city) { controls.mesto.value = controls.mesto.value === city ? "" : city; render(); }
+    function activate(city) {
+      const filter = node("button", controls.mesto.value === city ? "Prikaži sve lokacije" : "Filtriraj na " + city);
+      filter.onclick = () => {
+        picker.close();
+        controls.mesto.value = controls.mesto.value === city ? "" : city;
+        render();
+      };
+      pickEvents(city, byCity.get(city), event => {
+        if (controls.mesto.value && controls.mesto.value !== city) {
+          controls.mesto.value = city;
+          render();
+        }
+        openCase(event);
+      }, filter);
+    }
     marks.on("click", (_, [city]) => activate(city)).on("keydown", (event,[city]) => {
       if (["Enter"," "].includes(event.key)) { event.preventDefault(); activate(city); }
     });
     marks.selectAll("circle").data(d => [d]).join("circle").attr("r", ([city]) => sourceRadius(totals.get(city)?.sources || 0))
       .attr("fill",([city]) => controls.mesto.value === city ? "#a44628" : "#196980").attr("stroke","white");
-    marks.selectAll("line").data(d => [d]).join("line").attr("x1",5).attr("x2",11)
+    marks.selectAll("line").data(d => [d]).join("line")
+      .attr("x1",d => 5 * (d[4] || 1)).attr("x2",d => 11 * (d[4] || 1))
       .attr("y2",d => d[3]).attr("stroke","#54716a");
-    marks.selectAll("text").data(d => [d]).join("text").attr("x",13).attr("y",d => 4+d[3]).attr("font-size",11)
+    marks.selectAll("text").data(d => [d]).join("text").attr("x",d => 13 * (d[4] || 1))
+      .attr("text-anchor",d => d[4] === -1 ? "end" : "start")
+      .attr("y",d => 4+d[3]).attr("font-size",11)
       .text(([city]) => city + " · " + (totals.get(city)?.events || 0));
   }
 
@@ -286,7 +334,7 @@ function start(events, sources) {
     const years = d3.range(first,last+1);
     const buckets = d3.group(visible, e => e.uticaj, e => +e.godina);
     const grid = node("div", undefined, "matrix");
-    grid.style.gridTemplateColumns = "110px repeat(" + years.length + ", minmax(38px,1fr))";
+    grid.style.gridTemplateColumns = "110px repeat(" + years.length + ", minmax(44px,1fr))";
     grid.append(node("span", "Uticaj", "axis"));
     const yearRows = new Map([...new Set(visible.map(e => +e.godina))].sort((a,b) => a-b).map((year,i) => [year,i+2]));
     function mobilePosition(element, column, row) {
@@ -301,14 +349,33 @@ function start(events, sources) {
       grid.append(mobilePosition(node("span", ["Širok uticaj","Posledica","Pokušaj"][index], "label"),index+2,1));
       for (const year of years) {
         const cell = node("div", undefined, "cell");
-        for (const e of buckets.get(level)?.get(year) || []) {
-          const dot = node("button", undefined, "dot");
-          dot.id = "t-" + e.id;
-          dot.title = e.naslov + " · " + e.datum;
+        const rows = buckets.get(level)?.get(year) || [];
+        if (rows.length) {
+          const [event] = rows;
+          const grouped = rows.length > 1;
+          const dot = node("button", grouped ? String(rows.length) : undefined, grouped ? "dot dot-group" : "dot");
+          dot.type = "button";
+          dot.id = "t-" + year + "-" + index;
+          dot.title = grouped ? year + " · " + level + " · " + rows.length + " događaja" : event.naslov + " · " + event.datum;
           dot.setAttribute("aria-label", dot.title);
-          dot.setAttribute("aria-pressed", String(chosen?.id === e.id));
           dot.style.setProperty("--tone", colors(level));
-          dot.onclick = () => { selected = e.id; drawTimeline(visible); get(dot.id).focus(); };
+          function select(item) {
+            selected = item.id;
+            drawTimeline(visible);
+            get(dot.id).focus();
+          }
+          if (grouped) {
+            dot.setAttribute("aria-haspopup", "dialog");
+            dot.style.setProperty("--dot-size", Math.min(38, 14 * Math.sqrt(rows.length)) + "px");
+            dot.onclick = () => pickEvents(year + " · " + level, rows, item => {
+              selected = item.id;
+              drawTimeline(visible);
+              openCase(item);
+            });
+          } else {
+            dot.setAttribute("aria-pressed", String(chosen?.id === event.id));
+            dot.onclick = () => select(event);
+          }
           cell.append(dot);
         }
         grid.append(mobilePosition(cell,index+2,yearRows.get(year)));
@@ -321,7 +388,7 @@ function start(events, sources) {
     const metric = chosen.brojOsoba ? chosen.brojOsoba.toLocaleString("sr-Latn") + " osoba" : chosen.trajanje || chosen.posledica;
     const story = node("div");
     const open = node("button", "Otvori dosije i izvore ↓");
-    open.onclick = () => { const detail = get("dosije-" + chosen.id); detail.open = true; detail.querySelector("summary").focus(); detail.scrollIntoView({block:"start"}); };
+    open.onclick = () => openCase(chosen);
     story.append(node("b", chosen.naslov), node("p", chosen.datum + " · " + chosen.institucija), incidentLabels(chosen), open);
     panel.append(node("strong",metric),story);
   }

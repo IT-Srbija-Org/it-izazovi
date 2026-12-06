@@ -305,7 +305,8 @@
     ],
     "sazetak": "RSE je imao uvid u prijavu Fonda Povereniku koja potvrđuje curenje dela ličnih podataka. Izvor odvojeno navodi i drugi navodni incident za koji nema iste potvrde.",
     "izvori": [
-      "rfzo-2026-1"
+      "rfzo-2026-1",
+      "rfzo-2026-mup-rts"
     ],
     "forum": [
       {
@@ -1185,7 +1186,8 @@
     "sazetak": "Dnevnik.hr je zabeležio pojavu neuobičajenih poruka sa potpisom grupe INF na ekranima vozila u Beogradu. Nema potvrde o prekidu vožnje ili broju zahvaćenih vozila.",
     "izvori": [
       "prevoz-terminali-1",
-      "prevoz-terminali-2"
+      "prevoz-terminali-2",
+      "prevoz-terminali-mup-n1"
     ],
     "forum": [
       {
@@ -1292,7 +1294,8 @@
     "sazetak": "EPS i Nacionalni CERT evidentirali su kampanju prikupljanja ličnih i finansijskih podataka. Upozorenje iz marta 2025. vremenski je odvojeno od lažnih računa prijavljenih u septembru 2026.",
     "izvori": [
       "eps-fising-mart-1",
-      "eps-fising-mart-2"
+      "eps-fising-mart-2",
+      "eps-fising-mart-rts-intervju"
     ],
     "forum": [
       {
@@ -1540,6 +1543,105 @@
       "kriterijum": "Pokušaj",
       "razlog": "Institucija je potvrdila lažno predstavljanje. Izvori ne utvrđuju štetu ili broj oštećenih.",
       "izvor": "purs-instagram-2025-n1",
+      "utvrdjenaStetaRSD": null
+    }
+  },
+  {
+    "id": "vladicin-han-2025",
+    "datum": "2025-01-29",
+    "naslov": "Zamenjen sadržaj naslovne strane opštine",
+    "institucija": "Opština Vladičin Han",
+    "sektor": "Lokalna uprava",
+    "nivo": "Lokalni",
+    "mesto": "Vladičin Han",
+    "vrsta": "Promena sadržaja ili domena",
+    "posledica": "Izmenjen sadržaj",
+    "potvrda": "Medijski izveštaj",
+    "sazetak": "Novosti su objavile snimak izmenjene naslovne strane zvaničnog sajta opštine Vladičin Han. Redovni sadržaj naslovne strane bio je zamenjen drugim sadržajem.",
+    "uticaj": "Dokumentovana posledica",
+    "mera": "Uvesti automatsku proveru promena javnih stranica i redovno testirati vraćanje sajta iz rezervne kopije.",
+    "redovi": [
+      248
+    ],
+    "forum": [
+      {
+        "red": 248,
+        "url": "https://bezbedanbalkan.net/thread-1820.html"
+      }
+    ],
+    "izvori": [
+      "han-2025-novosti"
+    ],
+    "poklapanje": "postojeći",
+    "procena": {
+      "tip": "Javni sadržaj",
+      "kriterijum": "Izmena javnog sadržaja",
+      "razlog": "Medijski snimak potvrđuje izmenu naslovne strane. Trajanje i uticaj na druge usluge nisu utvrđeni.",
+      "izvor": "han-2025-novosti",
+      "utvrdjenaStetaRSD": null
+    }
+  },
+  {
+    "id": "apr-nalog-2026",
+    "datum": "2026-03-20",
+    "naslov": "Kompromitovan spoljni korisnički nalog APR-a",
+    "institucija": "Agencija za privredne registre",
+    "sektor": "Privreda",
+    "nivo": "Republički",
+    "mesto": "Širi obuhvat",
+    "vrsta": "Sajber napad",
+    "posledica": "Kompromitovan korisnički nalog",
+    "potvrda": "Saopštenje institucije u medijima",
+    "sazetak": "APR je potvrdio kompromitovanje jednog spoljnog korisničkog naloga koji je imao pristup jednom aplikativnom sistemu. Agencija je saopštila da baze i lični podaci korisnika nisu bili ugroženi i da su servisi radili.",
+    "uticaj": "Dokumentovana posledica",
+    "mera": "Za spoljne naloge uvesti višefaktorsku prijavu, ograničiti pristup i redovno pregledati ovlašćenja.",
+    "redovi": [
+      306
+    ],
+    "forum": [
+      {
+        "red": 306,
+        "url": "https://bezbedanbalkan.net/thread-2349.html"
+      }
+    ],
+    "izvori": [
+      "apr-nalog-2026-n1"
+    ],
+    "poklapanje": "postojeći",
+    "procena": {
+      "tip": "Bezbednost pristupa",
+      "kriterijum": "Potvrđen kompromitovan nalog",
+      "razlog": "APR je potvrdio incident na jednom nalogu. Prema saopštenju, usluge su radile bez prekida.",
+      "izvor": "apr-nalog-2026-n1",
+      "utvrdjenaStetaRSD": null
+    }
+  },
+  {
+    "id": "smederevo-sajt-2022",
+    "datum": "2022-11",
+    "naslov": "Gradski sajt Smedereva van funkcije više od tri meseca",
+    "institucija": "Grad Smederevo",
+    "sektor": "Lokalna uprava",
+    "nivo": "Lokalni",
+    "mesto": "Smederevo",
+    "vrsta": "Zastoj nepoznatog uzroka",
+    "posledica": "Prekid usluge",
+    "potvrda": "Medijski izveštaj",
+    "sazetak": "Novosti su početkom marta 2023. izvestile da zvanični gradski sajt ne radi od sredine novembra 2022, zbog čega građani nemaju pristup informacijama o radu lokalne uprave.",
+    "trajanje": "Više od tri meseca do 4. marta 2023. Datum ponovnog puštanja u rad nije utvrđen.",
+    "uticaj": "Dokumentovana posledica",
+    "mera": "Održavati privremenu javnu stranicu sa dokumentima i kontaktima tokom migracije ili dužeg zastoja.",
+    "redovi": [],
+    "forum": [],
+    "izvori": [
+      "smederevo-2023-novosti"
+    ],
+    "poklapanje": "nov",
+    "procena": {
+      "tip": "Rad usluga",
+      "kriterijum": "Utvrđen prekid",
+      "razlog": "Medij je dokumentovao višemesečnu nedostupnost sajta. Uzrok nije potvrđen.",
+      "izvor": "smederevo-2023-novosti",
       "utvrdjenaStetaRSD": null
     }
   }

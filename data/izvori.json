@@ -514,5 +514,41 @@
     "izdavac": "Danas",
     "url": "https://www.danas.rs/vesti/ekonomija/poreska-uprava-instagram/",
     "objavljeno": null
+  },
+  {
+    "id": "han-2025-novosti",
+    "izdavac": "Večernje novosti",
+    "url": "https://recepti.novosti.rs/vesti/politika/1455025/hakovan-zvanicni-sajt-opstine-vladicin-han-albanski-simbol-naslovnoj-strani-foto",
+    "objavljeno": "2025-01-29"
+  },
+  {
+    "id": "apr-nalog-2026-n1",
+    "izdavac": "N1",
+    "url": "https://n1info.rs/biznis/hakovana-i-agencija-za-privredne-registre-u-apr-tvrde-informacioni-sistem-potpuno-bezbedan-i-funkcionalan/",
+    "objavljeno": "2026-03-20"
+  },
+  {
+    "id": "smederevo-2023-novosti",
+    "izdavac": "Večernje novosti",
+    "url": "https://tip.rs/srbija/vesti/1210195/sajt-grada-smedereva-radi-mesecima-gradjani-bez-objasnjenja-uskraceni-informacije",
+    "objavljeno": "2023-03-04"
+  },
+  {
+    "id": "eps-fising-mart-rts-intervju",
+    "izdavac": "RTS",
+    "url": "https://www.rts.rs/lat/vesti/drustvo/5666553/eps-prevare-mejlovi-placanje.html",
+    "objavljeno": "2025-03-05"
+  },
+  {
+    "id": "rfzo-2026-mup-rts",
+    "izdavac": "RTS",
+    "url": "https://www.rts.rs/lat/vesti/hronika/6027954/hakeri-bia-mup.html",
+    "objavljeno": "2026-08-27"
+  },
+  {
+    "id": "prevoz-terminali-mup-n1",
+    "izdavac": "N1",
+    "url": "https://n1info.rs/vesti/inf-grupa-hapsenje-hakeri-krali-podatke-drzavnih-institucija-kompanija-licne-podatke-gradjana/",
+    "objavljeno": "2026-08-27"
   }
 ]

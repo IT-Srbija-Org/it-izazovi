@@ -38,7 +38,7 @@
   .detail p { margin:.4em 0; }
   a { color:var(--green); text-underline-offset:3px; }
 </style>
-<link rel="stylesheet" href="./atlas.css?v=5">
+<link rel="stylesheet" href="./atlas.css?v=6">
 <div class="mast"><div class="wrap mast-row">
   <span class="community">IT Zajednica Srbije</span>
   <div class="section-navigation">
@@ -71,6 +71,13 @@
   </div>
   <div class="menu-foot"><button id="clear" type="button">Poništi filtere</button><button id="menu-show">Prikaži rezultate</button></div>
 </dialog>
+<dialog id="event-picker" aria-labelledby="event-picker-title">
+  <div class="menu-head">
+    <h2 id="event-picker-title"></h2>
+    <form method="dialog"><button aria-label="Zatvori listu događaja">✕</button></form>
+  </div>
+  <div class="menu-body" id="event-picker-body"></div>
+</dialog>
 <header>
   <div class="wrap">
     <h1>Javni sistemi pod lupom</h1>
@@ -80,7 +87,7 @@
 <main class="wrap">
   <section class="atlas" aria-labelledby="atlas-title">
     <div class="atlas-head"><div><h2 id="atlas-title" tabindex="-1">Trag posledica kroz godine</h2>
-    <p>Svaka tačka predstavlja jedan događaj. Izaberi je za izvore i posledice.</p></div><span id="period"></span></div>
+    <p>Veća tačka sa brojem okuplja događaje iste godine i nivoa uticaja. Izaberi je za listu događaja.</p></div><span id="period"></span></div>
     <div id="timeline" aria-label="Događaji po godini i uticaju"></div>
     <div class="story" id="spotlight" aria-live="polite"></div>
     <details class="method"><summary>Kako je procenjen uticaj?</summary>
@@ -99,7 +106,7 @@
     </div>
     <div class="bars" id="bars"></div>
   </section>
-  <section class="chart geo"><h2 id="geo-title" tabindex="-1">Lokalni slučajevi</h2><div id="map"></div><p class="muted">Broj uz grad označava događaje, a površina kruga broj jedinstvenih linkova do izvora. Izaberi grad za filtriranje.</p><small>Podloga · Natural Earth</small></section></div>
+  <section class="chart geo"><h2 id="geo-title" tabindex="-1">Lokalni slučajevi</h2><div id="map"></div><p class="muted">Broj uz grad označava događaje, a površina kruga broj jedinstvenih linkova do izvora. Izaberi grad za listu njegovih događaja.</p><small>Podloga · Natural Earth</small></section></div>
   <section aria-labelledby="list-title">
     <div class="chart-head"><h2 id="list-title" tabindex="-1">Dosijei događaja</h2></div>
     <div class="listing">
@@ -124,5 +131,5 @@
 <script defer src="./lokalni-podaci.js"></script>
 <script defer src="./vendor/dist/d3.min.js"></script>
 <script defer src="./vendor/karta.js"></script>
-<script defer src="./izvestaj.js?v=4"></script>
+<script defer src="./izvestaj.js?v=5"></script>
 </html>
